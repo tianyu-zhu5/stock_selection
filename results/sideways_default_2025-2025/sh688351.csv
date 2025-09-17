@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688351,微电生理,2025-04-17,19.46,1.92%,0.0330,6.60%,8.25%,19.65,20.95,18.35,20.88,18.95,6.39%

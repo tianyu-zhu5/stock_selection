@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj872808,曙光数创,2025-07-07,57.30,2.23%,0.0601,12.01%,15.02%,56.67,63.48,49.87,62.75,50.60,4.61%
+bj872808,曙光数创,2025-08-06,60.98,2.73%,0.0595,11.90%,14.88%,60.17,67.33,53.01,60.98,56.74,3.98%
+bj872808,曙光数创,2025-08-07,61.60,1.73%,0.0595,11.90%,14.87%,61.08,68.34,53.81,61.60,56.74,3.98%

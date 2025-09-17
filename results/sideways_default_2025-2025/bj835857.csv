@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj835857,百甲科技,2025-06-19,6.72,2.04%,0.0544,10.88%,13.60%,6.79,7.53,6.05,7.41,6.06,6.48%

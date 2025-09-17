@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002812,恩捷股份,2025-06-10,27.92,1.55%,0.0277,5.53%,6.92%,28.14,29.70,26.58,29.69,26.65,4.82%

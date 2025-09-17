@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600642,申能股份,2025-05-30,8.98,2.50%,0.0177,3.55%,4.43%,9.10,9.42,8.77,9.40,8.80,3.60%

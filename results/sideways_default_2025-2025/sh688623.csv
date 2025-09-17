@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688623,双元科技,2025-07-01,62.88,1.55%,0.0199,3.98%,4.98%,62.40,64.88,59.92,64.61,59.96,4.53%

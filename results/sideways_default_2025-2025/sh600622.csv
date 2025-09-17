@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600622,光大嘉宝,2025-07-01,2.88,2.49%,0.0420,8.40%,10.49%,2.84,3.08,2.61,2.95,2.67,5.43%
+sh600622,光大嘉宝,2025-07-02,2.91,1.75%,0.0419,8.38%,10.48%,2.88,3.13,2.64,2.95,2.67,5.43%
+sh600622,光大嘉宝,2025-07-03,2.92,2.10%,0.0419,8.38%,10.47%,2.89,3.13,2.65,2.95,2.67,5.43%
+sh600622,光大嘉宝,2025-09-09,3.05,0.65%,0.0428,8.55%,10.69%,3.06,3.32,2.80,3.23,2.91,4.13%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600111,北方稀土,2025-04-07,22.77,2.11%,0.0225,4.51%,5.63%,23.02,24.05,21.98,24.05,22.37,4.93%

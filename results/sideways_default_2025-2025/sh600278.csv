@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600278,东方创业,2025-03-20,6.77,2.73%,0.0240,4.79%,5.99%,6.68,7.00,6.36,6.95,6.47,4.26%
+sh600278,东方创业,2025-03-21,6.73,2.91%,0.0239,4.79%,5.98%,6.63,6.95,6.32,6.95,6.47,4.26%
+sh600278,东方创业,2025-04-03,6.60,2.51%,0.0240,4.80%,6.00%,6.68,7.01,6.36,6.95,6.47,3.31%

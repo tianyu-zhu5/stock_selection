@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603668,天马科技,2025-07-29,13.02,1.44%,0.0217,4.33%,5.42%,13.12,13.68,12.55,13.50,12.55,3.00%

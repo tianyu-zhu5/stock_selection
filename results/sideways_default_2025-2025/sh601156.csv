@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601156,东航物流,2025-04-02,14.35,2.84%,0.0255,5.11%,6.39%,14.56,15.30,13.82,14.93,13.95,1.79%
+sh601156,东航物流,2025-07-16,13.51,2.66%,0.0226,4.52%,5.65%,13.34,13.94,12.73,13.79,12.79,3.15%
+sh601156,东航物流,2025-07-17,13.47,2.98%,0.0226,4.52%,5.65%,13.28,13.87,12.68,13.79,12.79,3.15%

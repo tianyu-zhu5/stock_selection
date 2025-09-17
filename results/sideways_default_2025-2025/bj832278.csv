@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj832278,鹿得医疗,2025-07-04,10.77,0.94%,0.0506,10.13%,12.66%,10.72,11.81,9.63,11.50,9.88,6.28%
+bj832278,鹿得医疗,2025-07-10,10.91,0.82%,0.0505,10.10%,12.63%,10.96,12.06,9.85,11.23,9.88,6.28%
+bj832278,鹿得医疗,2025-07-11,11.02,1.10%,0.0505,10.10%,12.63%,10.96,12.07,9.85,11.23,9.88,6.28%
+bj832278,鹿得医疗,2025-07-18,10.96,2.91%,0.0505,10.10%,12.63%,10.80,11.90,9.71,11.48,9.88,6.28%
+bj832278,鹿得医疗,2025-09-05,11.53,0.44%,0.0506,10.13%,12.66%,11.50,12.67,10.34,12.54,10.96,6.38%

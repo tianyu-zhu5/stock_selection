@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688600,皖仪科技,2025-08-19,23.80,0.46%,0.0327,6.54%,8.18%,23.75,25.30,22.19,24.40,22.32,5.34%
+sh688600,皖仪科技,2025-08-21,23.87,2.80%,0.0327,6.54%,8.18%,23.55,25.08,22.01,24.40,22.32,5.34%
+sh688600,皖仪科技,2025-08-22,24.20,2.98%,0.0327,6.54%,8.17%,23.85,25.41,22.29,24.40,22.32,5.34%

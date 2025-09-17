@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603700,宁水集团,2025-07-04,11.81,0.51%,0.0294,5.88%,7.35%,11.84,12.54,11.14,12.10,11.15,3.34%
+sh603700,宁水集团,2025-09-03,12.12,2.02%,0.0294,5.89%,7.36%,12.24,12.97,11.52,12.92,12.11,5.16%
+sh603700,宁水集团,2025-09-05,12.50,1.96%,0.0294,5.89%,7.36%,12.38,13.11,11.65,12.92,12.12,5.16%
+sh603700,宁水集团,2025-09-08,12.47,2.89%,0.0288,5.75%,7.19%,12.29,13.00,11.59,12.92,12.12,5.16%
+sh603700,宁水集团,2025-09-09,12.28,0.41%,0.0288,5.76%,7.19%,12.30,13.01,11.60,12.92,12.12,5.16%

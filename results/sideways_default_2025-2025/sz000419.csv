@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz000419,通程控股,2025-09-03,5.95,1.88%,0.0254,5.07%,6.34%,5.89,6.19,5.60,6.17,5.77,5.08%

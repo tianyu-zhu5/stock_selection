@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002735,王子新材,2025-03-11,9.04,2.84%,0.0380,7.60%,9.50%,8.91,9.59,8.24,9.57,8.69,4.93%

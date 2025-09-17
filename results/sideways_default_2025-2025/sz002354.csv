@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002354,天娱数科,2025-07-10,6.50,1.07%,0.0451,9.03%,11.28%,6.54,7.12,5.95,6.95,5.97,8.35%
+sz002354,天娱数科,2025-07-31,6.57,2.82%,0.0449,8.98%,11.22%,6.48,7.06,5.90,6.89,5.97,8.35%
+sz002354,天娱数科,2025-08-04,6.60,2.01%,0.0448,8.97%,11.21%,6.54,7.12,5.95,6.89,5.97,8.35%

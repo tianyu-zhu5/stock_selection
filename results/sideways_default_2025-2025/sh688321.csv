@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688321,微芯生物,2025-04-03,18.72,2.02%,0.0311,6.21%,7.77%,18.54,19.69,17.38,19.51,17.77,4.75%

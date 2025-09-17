@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301148,嘉戎技术,2025-08-28,25.23,1.73%,0.0307,6.13%,7.66%,25.02,26.55,23.48,26.09,24.07,5.27%
+sz301148,嘉戎技术,2025-08-29,24.94,0.72%,0.0298,5.96%,7.44%,25.03,26.52,23.54,26.09,24.07,5.27%
+sz301148,嘉戎技术,2025-09-05,24.98,1.26%,0.0295,5.90%,7.37%,24.83,26.29,23.36,26.09,24.07,5.27%

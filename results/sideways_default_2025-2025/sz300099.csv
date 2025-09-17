@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300099,尤洛卡,2025-07-04,7.10,1.14%,0.0352,7.04%,8.80%,7.06,7.56,6.56,7.34,6.60,5.54%
+sz300099,尤洛卡,2025-07-10,7.10,2.45%,0.0351,7.02%,8.78%,7.01,7.51,6.52,7.34,6.60,4.31%
+sz300099,尤洛卡,2025-07-11,7.10,2.75%,0.0351,7.02%,8.77%,7.00,7.50,6.51,7.34,6.60,4.31%
+sz300099,尤洛卡,2025-07-15,7.05,2.17%,0.0351,7.02%,8.78%,6.97,7.46,6.49,7.34,6.60,4.31%

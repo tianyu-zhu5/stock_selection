@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603080,新疆火炬,2025-04-01,16.32,2.51%,0.0220,4.41%,5.51%,16.12,16.83,15.41,16.74,15.47,2.51%

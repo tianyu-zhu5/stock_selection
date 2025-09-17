@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300141,和顺电气,2025-03-21,9.34,0.97%,0.0388,7.76%,9.70%,9.29,10.02,8.57,9.68,8.64,4.85%
+sz300141,和顺电气,2025-03-24,8.90,2.41%,0.0389,7.78%,9.72%,9.01,9.71,8.31,9.68,8.64,4.85%
+sz300141,和顺电气,2025-03-25,8.95,1.32%,0.0389,7.78%,9.72%,9.01,9.71,8.31,9.68,8.64,4.85%
+sz300141,和顺电气,2025-03-26,9.04,0.67%,0.0389,7.78%,9.72%,9.01,9.71,8.31,9.68,8.64,4.85%
+sz300141,和顺电气,2025-08-27,9.44,1.94%,0.0349,6.97%,8.72%,9.35,10.00,8.70,9.94,9.13,7.23%

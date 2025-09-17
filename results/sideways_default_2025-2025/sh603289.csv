@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603289,泰瑞机器,2025-07-04,9.43,2.06%,0.0263,5.27%,6.58%,9.34,9.83,8.84,9.58,8.86,3.90%

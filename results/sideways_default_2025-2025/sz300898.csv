@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300898,熊猫乳品,2025-08-11,27.11,2.20%,0.0420,8.40%,10.51%,27.41,29.72,25.11,29.64,25.58,6.27%

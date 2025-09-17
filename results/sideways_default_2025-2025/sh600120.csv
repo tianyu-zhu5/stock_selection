@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600120,浙江东方,2025-06-11,5.93,2.42%,0.0332,6.65%,8.31%,5.86,6.25,5.47,6.24,5.59,4.40%

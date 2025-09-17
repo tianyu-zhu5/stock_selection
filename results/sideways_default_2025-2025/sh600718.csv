@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600718,东软集团,2025-06-05,9.96,1.19%,0.0273,5.47%,6.83%,10.02,10.57,9.47,10.38,9.60,5.13%
+sh600718,东软集团,2025-06-09,9.98,0.60%,0.0273,5.46%,6.82%,10.01,10.56,9.46,10.38,9.60,5.13%

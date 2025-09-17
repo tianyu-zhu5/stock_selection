@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688089,嘉必优,2025-07-17,25.60,1.08%,0.0407,8.14%,10.18%,25.74,27.84,23.64,26.49,23.96,3.68%
+sh688089,嘉必优,2025-07-18,25.34,1.78%,0.0405,8.10%,10.13%,25.57,27.64,23.50,26.49,23.96,3.30%

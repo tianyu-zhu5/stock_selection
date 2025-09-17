@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600586,金晶科技,2025-06-12,4.74,0.42%,0.0228,4.55%,5.69%,4.73,4.95,4.51,4.94,4.55,2.47%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601058,赛轮轮胎,2025-08-22,13.36,1.83%,0.0204,4.09%,5.11%,13.24,13.78,12.70,13.58,12.89,2.48%

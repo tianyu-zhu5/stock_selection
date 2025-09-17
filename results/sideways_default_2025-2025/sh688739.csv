@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688739,成大生物,2025-07-04,26.13,2.91%,0.0200,4.00%,5.00%,25.76,26.79,24.73,26.73,25.22,2.05%
+sh688739,成大生物,2025-07-07,26.23,2.66%,0.0199,3.98%,4.98%,25.89,26.92,24.86,26.73,25.22,2.05%
+sh688739,成大生物,2025-07-09,26.29,2.70%,0.0197,3.95%,4.94%,25.95,26.97,24.92,26.73,25.22,2.05%

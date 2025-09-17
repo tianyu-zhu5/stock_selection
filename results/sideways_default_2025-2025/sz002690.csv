@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002690,美亚光电,2025-08-14,17.22,2.01%,0.0210,4.20%,5.25%,17.05,17.77,16.33,17.56,16.36,2.12%

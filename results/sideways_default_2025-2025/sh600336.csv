@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600336,澳柯玛,2025-03-24,6.89,2.99%,0.0370,7.40%,9.25%,6.79,7.29,6.29,7.21,6.33,6.87%
+sh600336,澳柯玛,2025-07-31,6.89,1.01%,0.0381,7.62%,9.53%,6.92,7.45,6.40,7.32,6.49,4.27%
+sh600336,澳柯玛,2025-08-04,6.97,0.72%,0.0381,7.62%,9.52%,6.95,7.47,6.42,7.32,6.49,4.27%
+sh600336,澳柯玛,2025-08-05,7.04,1.88%,0.0381,7.61%,9.52%,6.97,7.51,6.44,7.32,6.49,4.27%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603396,金辰股份,2025-06-13,24.22,1.81%,0.0269,5.37%,6.71%,24.00,25.29,22.72,25.24,22.89,3.97%

@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300352,北信源,2025-07-30,5.40,0.93%,0.0403,8.06%,10.08%,5.38,5.81,4.94,5.68,5.08,5.77%
+sz300352,北信源,2025-07-31,5.37,1.29%,0.0403,8.06%,10.08%,5.41,5.84,4.97,5.68,5.08,5.77%
+sz300352,北信源,2025-08-01,5.46,1.11%,0.0403,8.06%,10.07%,5.43,5.87,4.99,5.68,5.08,5.77%

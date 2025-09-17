@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj838402,硅烷科技,2025-06-12,9.93,2.80%,0.0478,9.57%,11.96%,9.79,10.73,8.86,10.24,8.95,5.61%
+bj838402,硅烷科技,2025-06-13,9.52,1.17%,0.0479,9.58%,11.98%,9.46,10.37,8.56,10.24,8.95,5.61%
+bj838402,硅烷科技,2025-06-18,9.52,0.31%,0.0479,9.57%,11.96%,9.54,10.45,8.62,10.24,8.95,5.61%
+bj838402,硅烷科技,2025-06-24,9.66,1.15%,0.0478,9.56%,11.96%,9.61,10.52,8.69,10.24,8.95,5.61%

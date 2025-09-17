@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300161,华中数控,2025-07-11,26.28,2.88%,0.0366,7.32%,9.15%,26.67,28.62,24.72,27.24,25.00,2.27%
+sz300161,华中数控,2025-07-14,26.49,1.23%,0.0366,7.32%,9.15%,26.66,28.61,24.70,27.24,25.00,2.27%
+sz300161,华中数控,2025-07-16,26.64,1.08%,0.0365,7.30%,9.13%,26.79,28.74,24.83,27.03,25.00,2.27%
+sz300161,华中数控,2025-07-17,27.01,1.89%,0.0365,7.30%,9.13%,26.76,28.71,24.81,27.03,25.00,2.27%
+sz300161,华中数控,2025-07-23,27.02,1.89%,0.0364,7.28%,9.10%,26.77,28.72,24.82,27.56,25.00,2.27%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301539,宏鑫科技,2025-06-30,18.52,1.09%,0.0328,6.55%,8.19%,18.42,19.63,17.21,19.55,17.22,5.46%

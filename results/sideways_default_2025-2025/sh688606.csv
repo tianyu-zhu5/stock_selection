@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688606,奥泰生物,2025-07-08,66.52,2.75%,0.0263,5.27%,6.58%,65.63,69.09,62.17,68.50,62.36,3.93%

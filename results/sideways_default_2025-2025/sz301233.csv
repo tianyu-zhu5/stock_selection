@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301233,盛帮股份,2025-03-25,48.32,0.31%,0.0332,6.65%,8.31%,48.25,51.45,45.04,51.10,45.60,4.67%

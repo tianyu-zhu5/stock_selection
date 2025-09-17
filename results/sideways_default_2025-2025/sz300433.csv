@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300433,蓝思科技,2025-07-02,21.75,2.84%,0.0382,7.64%,9.55%,21.45,23.09,19.81,22.99,20.11,7.10%

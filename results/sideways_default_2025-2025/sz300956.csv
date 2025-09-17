@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300956,英力股份,2025-07-17,16.49,1.92%,0.0450,8.99%,11.24%,16.34,17.80,14.87,16.85,14.88,4.72%
+sz300956,英力股份,2025-08-01,16.15,0.00%,0.0443,8.87%,11.08%,16.15,17.58,14.72,16.85,15.18,4.07%
+sz300956,英力股份,2025-08-04,16.38,2.37%,0.0425,8.50%,10.62%,16.19,17.57,14.81,16.85,15.18,4.07%

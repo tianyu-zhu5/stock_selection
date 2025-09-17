@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603043,广州酒家,2025-08-07,16.03,2.69%,0.0202,4.04%,5.05%,15.82,16.46,15.18,16.12,15.30,1.82%

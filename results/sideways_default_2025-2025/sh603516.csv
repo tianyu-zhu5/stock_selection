@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603516,淳中科技,2025-06-26,35.27,2.47%,0.0436,8.71%,10.89%,34.84,37.88,31.81,36.95,32.81,7.56%
+sh603516,淳中科技,2025-07-02,35.50,0.40%,0.0434,8.68%,10.86%,35.43,38.51,32.35,36.95,32.81,4.65%
+sh603516,淳中科技,2025-07-04,35.40,2.21%,0.0433,8.66%,10.82%,35.80,38.90,32.70,36.94,32.81,4.65%

@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002564,*ST天沃,2025-03-26,4.05,1.94%,0.0269,5.39%,6.74%,4.09,4.31,3.87,4.23,3.88,5.34%
+sz002564,*ST天沃,2025-03-27,4.13,1.72%,0.0269,5.39%,6.74%,4.09,4.32,3.87,4.23,3.88,5.34%
+sz002564,*ST天沃,2025-03-31,4.06,1.69%,0.0268,5.36%,6.70%,4.09,4.31,3.88,4.23,3.88,5.34%
+sz002564,天沃科技,2025-07-04,5.56,1.65%,0.0301,6.02%,7.53%,5.51,5.85,5.18,5.81,5.26,5.20%

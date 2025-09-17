@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603138,海量数据,2025-06-11,13.84,1.84%,0.0361,7.21%,9.02%,13.71,14.70,12.73,14.47,12.89,3.75%
+sh603138,海量数据,2025-06-12,13.71,0.15%,0.0361,7.22%,9.02%,13.72,14.71,12.73,14.47,12.89,3.75%
+sh603138,海量数据,2025-06-23,13.70,0.22%,0.0357,7.13%,8.92%,13.68,14.66,12.71,14.47,13.14,3.75%

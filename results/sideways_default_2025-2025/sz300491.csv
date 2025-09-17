@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300491,通合科技,2025-07-23,18.70,1.85%,0.0439,8.78%,10.98%,18.53,20.16,16.90,19.43,16.98,7.64%

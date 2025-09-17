@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600491,龙元建设,2025-06-10,3.89,2.37%,0.0300,6.00%,7.50%,3.84,4.08,3.61,4.02,3.64,4.16%
+sh600491,龙元建设,2025-06-13,3.91,2.62%,0.0299,5.97%,7.47%,3.86,4.09,3.63,4.02,3.64,4.16%
+sh600491,龙元建设,2025-06-16,3.86,2.12%,0.0299,5.98%,7.47%,3.82,4.05,3.59,4.02,3.64,4.16%
+sh600491,龙元建设,2025-06-17,3.83,1.86%,0.0298,5.97%,7.46%,3.79,4.02,3.57,4.02,3.64,4.16%
+sh600491,龙元建设,2025-06-18,3.81,0.00%,0.0298,5.97%,7.46%,3.81,4.04,3.58,4.02,3.64,4.16%

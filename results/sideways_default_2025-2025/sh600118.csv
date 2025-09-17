@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600118,中国卫星,2025-06-12,26.95,2.90%,0.0267,5.33%,6.66%,26.57,27.99,25.15,27.73,25.55,3.71%
+sh600118,中国卫星,2025-06-19,26.57,0.87%,0.0265,5.30%,6.63%,26.45,27.86,25.05,27.73,25.55,3.71%
+sh600118,中国卫星,2025-06-20,26.47,1.03%,0.0265,5.30%,6.63%,26.34,27.73,24.94,27.73,25.55,3.71%
+sh600118,中国卫星,2025-06-23,26.96,2.67%,0.0265,5.31%,6.64%,26.61,28.02,25.20,27.73,25.55,3.71%
+sh600118,中国卫星,2025-07-22,28.15,2.74%,0.0262,5.23%,6.54%,27.77,29.23,26.32,28.57,26.47,3.71%

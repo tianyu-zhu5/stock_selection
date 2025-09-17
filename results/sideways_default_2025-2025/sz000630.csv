@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz000630,铜陵有色,2025-06-19,3.25,1.88%,0.0194,3.87%,4.84%,3.22,3.34,3.10,3.31,3.14,3.91%
+sz000630,铜陵有色,2025-06-20,3.25,1.88%,0.0194,3.87%,4.84%,3.22,3.34,3.10,3.31,3.14,1.56%
+sz000630,铜陵有色,2025-06-26,3.22,1.58%,0.0193,3.87%,4.84%,3.20,3.32,3.07,3.31,3.14,1.56%

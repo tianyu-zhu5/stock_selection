@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300802,矩子科技,2025-07-02,18.59,2.37%,0.0326,6.51%,8.14%,18.38,19.57,17.18,18.88,17.60,2.98%
+sz300802,矩子科技,2025-07-03,18.73,2.52%,0.0326,6.51%,8.14%,18.50,19.70,17.30,18.88,17.60,2.98%
+sz300802,矩子科技,2025-07-07,18.51,0.05%,0.0324,6.48%,8.10%,18.52,19.71,17.32,18.88,17.60,2.98%
+sz300802,矩子科技,2025-07-08,18.92,2.71%,0.0322,6.44%,8.05%,18.67,19.87,17.47,18.92,17.60,2.98%

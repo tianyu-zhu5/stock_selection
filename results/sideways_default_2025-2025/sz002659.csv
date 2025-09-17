@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002659,凯文教育,2025-09-03,5.37,2.87%,0.0297,5.93%,7.41%,5.29,5.61,4.98,5.54,5.01,5.32%

@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300481,濮阳惠成,2025-06-13,13.79,2.15%,0.0275,5.51%,6.89%,13.64,14.40,12.89,14.15,13.08,3.31%
+sz300481,濮阳惠成,2025-06-19,13.61,0.74%,0.0274,5.48%,6.85%,13.56,14.30,12.82,14.15,13.08,3.31%
+sz300481,濮阳惠成,2025-06-20,13.87,1.69%,0.0274,5.48%,6.85%,13.75,14.51,13.00,14.15,13.08,3.31%

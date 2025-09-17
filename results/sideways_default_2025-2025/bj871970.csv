@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj871970,大禹生物,2025-09-04,10.04,1.76%,0.0521,10.43%,13.03%,10.13,11.19,9.07,10.98,9.25,10.33%

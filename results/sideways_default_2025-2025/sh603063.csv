@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603063,禾望电气,2025-06-11,29.95,1.01%,0.0418,8.36%,10.45%,29.80,32.29,27.31,32.20,27.49,8.59%

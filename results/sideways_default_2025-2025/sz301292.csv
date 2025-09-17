@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301292,海科新源,2025-08-26,20.84,2.57%,0.0420,8.39%,10.49%,21.12,22.89,19.34,21.43,19.51,4.62%
+sz301292,海科新源,2025-09-02,19.67,2.96%,0.0421,8.42%,10.52%,19.97,21.65,18.29,21.19,18.95,5.16%
+sz301292,海科新源,2025-09-03,20.19,1.03%,0.0421,8.42%,10.53%,20.30,22.00,18.59,21.19,18.95,5.16%
+sz301292,海科新源,2025-09-04,19.96,2.49%,0.0421,8.41%,10.52%,20.21,21.92,18.51,21.19,18.95,5.16%

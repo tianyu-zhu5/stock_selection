@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600340,华夏幸福,2025-07-23,2.29,0.00%,0.0442,8.84%,11.05%,2.29,2.49,2.09,2.48,2.13,10.71%
+sh600340,华夏幸福,2025-07-24,2.32,0.00%,0.0441,8.83%,11.03%,2.32,2.52,2.12,2.48,2.13,10.71%
+sh600340,华夏幸福,2025-07-25,2.27,1.30%,0.0441,8.82%,11.03%,2.29,2.49,2.08,2.48,2.13,10.71%
+sh600340,华夏幸福,2025-07-29,2.27,2.58%,0.0441,8.82%,11.03%,2.30,2.50,2.10,2.48,2.13,10.71%
+sh600340,华夏幸福,2025-09-09,2.19,1.35%,0.0442,8.83%,11.04%,2.21,2.40,2.01,2.32,2.15,4.07%

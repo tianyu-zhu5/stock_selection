@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688588,凌志软件,2025-07-04,14.24,1.57%,0.0430,8.60%,10.75%,14.13,15.35,12.91,14.57,12.93,5.88%

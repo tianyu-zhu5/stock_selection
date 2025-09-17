@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300171,东富龙,2025-04-02,13.37,2.53%,0.0285,5.71%,7.13%,13.20,13.96,12.45,13.95,12.90,5.26%
+sz300171,东富龙,2025-04-03,13.34,0.91%,0.0285,5.71%,7.13%,13.28,14.04,12.52,13.95,12.90,5.26%
+sz300171,东富龙,2025-06-13,12.01,1.69%,0.0287,5.75%,7.19%,11.91,12.59,11.23,12.38,11.54,3.17%

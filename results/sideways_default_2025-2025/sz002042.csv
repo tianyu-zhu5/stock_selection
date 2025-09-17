@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002042,华孚时尚,2025-07-21,4.69,1.88%,0.0341,6.83%,8.53%,4.74,5.06,4.41,4.98,4.46,6.62%
+sz002042,华孚时尚,2025-07-23,4.65,2.52%,0.0338,6.75%,8.44%,4.71,5.03,4.39,4.98,4.46,6.62%
+sz002042,华孚时尚,2025-07-24,4.71,2.08%,0.0338,6.76%,8.44%,4.76,5.08,4.44,4.98,4.46,6.62%
+sz002042,华孚时尚,2025-07-25,4.69,0.00%,0.0336,6.72%,8.40%,4.69,5.01,4.37,4.98,4.46,6.62%
+sz002042,华孚时尚,2025-07-29,4.76,0.00%,0.0333,6.67%,8.34%,4.76,5.08,4.44,4.98,4.46,6.62%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600439,瑞贝卡,2025-07-16,3.59,0.00%,0.0379,7.59%,9.49%,3.59,3.86,3.32,3.85,3.32,8.70%

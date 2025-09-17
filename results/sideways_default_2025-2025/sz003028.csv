@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz003028,振邦智能,2025-07-30,31.06,1.94%,0.0309,6.19%,7.74%,30.77,32.67,28.86,31.80,29.03,6.99%
+sz003028,振邦智能,2025-07-31,30.64,1.36%,0.0309,6.19%,7.73%,30.44,32.32,28.55,31.80,29.03,6.99%
+sz003028,振邦智能,2025-08-01,30.98,1.84%,0.0309,6.19%,7.73%,30.70,32.60,28.80,31.80,29.03,6.99%

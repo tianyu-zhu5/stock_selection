@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603858,步长制药,2025-03-25,15.11,1.61%,0.0154,3.09%,3.86%,14.99,15.45,14.53,15.28,14.61,1.94%
+sh603858,步长制药,2025-03-26,15.16,2.57%,0.0154,3.09%,3.86%,14.97,15.43,14.51,15.28,14.61,1.94%
+sh603858,步长制药,2025-04-02,15.26,2.55%,0.0156,3.11%,3.89%,15.07,15.54,14.60,15.36,14.78,2.54%
+sh603858,步长制药,2025-04-03,15.37,1.72%,0.0156,3.12%,3.89%,15.24,15.71,14.77,15.37,14.78,2.54%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600478,科力远,2025-08-27,5.88,0.34%,0.0282,5.63%,7.04%,5.89,6.22,5.56,6.21,5.59,4.03%

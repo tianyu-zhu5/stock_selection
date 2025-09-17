@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688345,博力威,2025-04-03,19.58,0.00%,0.0339,6.79%,8.48%,19.58,20.91,18.25,20.70,18.73,5.95%

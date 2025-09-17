@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300766,每日互动,2025-07-18,36.84,1.18%,0.0562,11.24%,14.05%,36.62,40.74,32.51,37.39,32.59,5.38%
+sz300766,每日互动,2025-07-21,36.68,0.08%,0.0562,11.24%,14.04%,36.66,40.78,32.55,37.39,32.59,5.38%
+sz300766,每日互动,2025-07-22,35.82,0.11%,0.0562,11.24%,14.05%,35.84,39.87,31.81,37.39,32.59,5.38%
+sz300766,每日互动,2025-07-30,35.49,0.22%,0.0563,11.25%,14.07%,35.53,39.53,31.53,38.22,32.59,5.38%

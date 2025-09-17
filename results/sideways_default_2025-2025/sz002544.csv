@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002544,普天科技,2025-07-10,22.55,0.13%,0.0262,5.24%,6.55%,22.56,23.75,21.38,23.45,21.41,5.92%
+sz002544,普天科技,2025-07-14,22.40,0.49%,0.0262,5.24%,6.56%,22.34,23.52,21.17,23.45,21.41,4.23%
+sz002544,普天科技,2025-07-22,22.57,1.99%,0.0261,5.23%,6.53%,22.35,23.52,21.18,23.45,21.41,4.23%
+sz002544,普天科技,2025-07-25,22.31,0.62%,0.0261,5.22%,6.52%,22.38,23.55,21.21,23.45,21.41,4.23%

@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300673,佩蒂股份,2025-08-11,15.97,2.50%,0.0301,6.01%,7.52%,16.18,17.15,15.20,17.00,15.42,4.23%
+sz300673,佩蒂股份,2025-08-12,16.07,0.74%,0.0300,6.01%,7.51%,16.13,17.10,15.16,17.00,15.42,4.23%

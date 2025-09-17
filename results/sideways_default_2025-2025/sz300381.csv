@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300381,溢多利,2025-08-07,7.79,1.17%,0.0303,6.06%,7.57%,7.75,8.21,7.28,7.96,7.31,2.78%
+sz300381,溢多利,2025-08-08,7.82,1.30%,0.0303,6.06%,7.57%,7.77,8.24,7.30,7.96,7.31,2.40%
+sz300381,溢多利,2025-08-18,7.76,2.92%,0.0283,5.66%,7.08%,7.65,8.08,7.22,7.99,7.31,2.40%

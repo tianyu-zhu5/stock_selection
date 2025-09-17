@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz000801,四川九洲,2025-07-18,15.23,2.99%,0.0387,7.75%,9.68%,15.46,16.66,14.27,16.55,14.55,4.89%
+sz000801,四川九洲,2025-07-21,15.60,1.14%,0.0387,7.74%,9.67%,15.69,16.90,14.48,16.55,14.55,4.89%
+sz000801,四川九洲,2025-07-22,15.41,1.09%,0.0387,7.74%,9.67%,15.50,16.69,14.30,16.55,14.55,4.89%

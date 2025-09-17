@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603356,华菱精工,2025-08-26,13.85,1.00%,0.0290,5.79%,7.24%,13.92,14.73,13.11,14.55,13.38,4.31%

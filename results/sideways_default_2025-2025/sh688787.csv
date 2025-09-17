@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688787,海天瑞声,2025-07-01,98.80,0.10%,0.0507,10.14%,12.67%,98.85,108.87,88.83,106.59,91.08,7.91%
+sh688787,海天瑞声,2025-07-02,97.53,1.32%,0.0507,10.14%,12.67%,96.90,106.72,87.07,106.59,91.08,7.91%
+sh688787,海天瑞声,2025-07-03,96.70,1.10%,0.0507,10.14%,12.67%,97.24,107.10,87.38,106.59,91.08,7.91%

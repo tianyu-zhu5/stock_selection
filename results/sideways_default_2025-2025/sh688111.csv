@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688111,金山办公,2025-07-16,280.90,1.33%,0.0385,7.70%,9.62%,282.80,304.56,261.04,293.44,261.22,6.62%
+sh688111,金山办公,2025-07-17,282.99,0.35%,0.0384,7.69%,9.61%,282.50,304.21,260.78,293.44,261.22,6.62%

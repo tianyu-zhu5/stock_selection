@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600738,丽尚国潮,2025-07-23,5.69,2.52%,0.0313,6.27%,7.83%,5.62,5.97,5.27,5.95,5.31,7.78%

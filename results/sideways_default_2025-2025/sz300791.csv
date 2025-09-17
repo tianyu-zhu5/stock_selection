@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300791,仙乐健康,2025-08-19,23.70,2.59%,0.0342,6.84%,8.55%,24.02,25.66,22.37,24.33,22.84,3.29%

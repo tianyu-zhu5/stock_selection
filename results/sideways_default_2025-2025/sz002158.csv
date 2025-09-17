@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002158,汉钟精机,2025-07-28,17.31,2.59%,0.0244,4.87%,6.09%,17.54,18.39,16.69,18.11,16.77,1.92%
+sz002158,汉钟精机,2025-08-01,17.12,1.78%,0.0243,4.87%,6.08%,17.27,18.12,16.43,18.11,16.77,1.92%
+sz002158,汉钟精机,2025-08-05,17.29,0.06%,0.0242,4.85%,6.06%,17.29,18.12,16.45,18.11,16.77,1.92%

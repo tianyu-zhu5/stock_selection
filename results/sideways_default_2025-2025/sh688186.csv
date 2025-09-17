@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688186,广大特材,2025-06-23,25.86,0.54%,0.0333,6.65%,8.31%,25.93,27.65,24.21,27.22,24.55,4.03%
+sh688186,广大特材,2025-06-24,26.50,2.95%,0.0333,6.66%,8.32%,26.12,27.86,24.38,27.22,24.55,4.03%

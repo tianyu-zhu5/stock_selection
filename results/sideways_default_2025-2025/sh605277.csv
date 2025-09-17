@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh605277,新亚电子,2025-06-18,15.54,0.39%,0.0334,6.68%,8.35%,15.51,16.55,14.47,16.53,15.05,4.17%
+sh605277,新亚电子,2025-06-24,15.73,2.68%,0.0334,6.68%,8.35%,15.53,16.56,14.49,16.53,15.05,3.08%
+sh605277,新亚电子,2025-06-25,15.78,1.15%,0.0314,6.27%,7.84%,15.69,16.67,14.71,16.53,15.05,3.08%

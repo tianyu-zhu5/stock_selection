@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002291,遥望科技,2025-08-13,6.61,0.15%,0.0395,7.90%,9.87%,6.61,7.13,6.08,6.83,6.24,7.00%
+sz002291,遥望科技,2025-09-01,6.53,1.71%,0.0393,7.85%,9.82%,6.47,6.98,5.97,6.89,6.26,4.34%
+sz002291,遥望科技,2025-09-02,6.32,2.47%,0.0393,7.85%,9.82%,6.40,6.90,5.90,6.89,6.26,4.34%

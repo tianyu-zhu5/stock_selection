@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601619,嘉泽新能,2025-09-01,3.87,2.11%,0.0200,4.00%,5.00%,3.83,3.98,3.68,3.98,3.70,2.81%

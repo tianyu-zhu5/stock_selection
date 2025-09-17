@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603238,诺邦股份,2025-03-13,12.87,1.18%,0.0289,5.78%,7.22%,12.79,13.53,12.06,13.36,12.08,5.11%

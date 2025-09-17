@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh605117,德业股份,2025-03-12,89.67,2.92%,0.0400,8.00%,10.00%,91.02,98.30,83.74,97.24,84.81,8.82%
+sh605117,德业股份,2025-08-08,52.50,2.78%,0.0350,7.00%,8.74%,53.25,56.97,49.53,55.07,50.06,6.29%
+sh605117,德业股份,2025-08-11,52.50,0.08%,0.0350,7.00%,8.74%,52.52,56.19,48.85,55.07,50.06,6.29%
+sh605117,德业股份,2025-08-12,52.07,0.04%,0.0350,6.99%,8.74%,52.06,55.70,48.42,55.07,50.06,6.29%

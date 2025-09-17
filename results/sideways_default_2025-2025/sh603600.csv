@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603600,永艺股份,2025-07-31,10.57,0.96%,0.0261,5.21%,6.52%,10.52,11.07,9.97,11.06,10.00,2.96%

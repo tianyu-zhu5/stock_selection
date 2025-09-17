@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603078,江化微,2025-07-21,18.35,0.99%,0.0311,6.23%,7.78%,18.26,19.40,17.12,18.92,17.14,3.44%
+sh603078,江化微,2025-07-22,18.36,1.32%,0.0311,6.23%,7.78%,18.24,19.38,17.10,18.92,17.14,3.44%
+sh603078,江化微,2025-08-01,18.31,1.44%,0.0310,6.20%,7.75%,18.18,19.31,17.05,18.98,17.14,3.44%

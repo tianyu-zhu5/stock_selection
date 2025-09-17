@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300663,科蓝软件,2025-08-19,20.07,0.90%,0.0481,9.63%,12.03%,19.98,21.90,18.06,21.38,18.35,11.35%
+sz300663,科蓝软件,2025-08-20,20.07,0.65%,0.0481,9.62%,12.03%,20.01,21.93,18.08,21.38,18.35,11.35%
+sz300663,科蓝软件,2025-08-29,19.74,1.44%,0.0480,9.60%,12.00%,19.60,21.48,17.72,21.38,18.35,11.35%

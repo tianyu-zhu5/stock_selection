@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600008,首创环保,2025-03-13,3.07,0.32%,0.0137,2.74%,3.43%,3.08,3.16,2.99,3.15,3.01,2.21%
+sh600008,首创环保,2025-03-14,3.10,1.97%,0.0137,2.75%,3.43%,3.07,3.15,2.99,3.15,3.01,2.21%
+sh600008,首创环保,2025-03-17,3.12,1.96%,0.0137,2.74%,3.43%,3.09,3.17,3.01,3.15,3.01,2.21%
+sh600008,首创环保,2025-09-04,3.17,1.93%,0.0143,2.85%,3.57%,3.14,3.23,3.05,3.22,3.08,2.48%

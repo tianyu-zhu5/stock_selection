@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601699,潞安环能,2025-04-01,12.27,1.05%,0.0228,4.57%,5.71%,12.34,12.90,11.77,12.76,11.84,4.59%

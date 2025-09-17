@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz000682,东方电子,2025-03-18,9.82,2.83%,0.0249,4.99%,6.24%,9.69,10.17,9.20,10.10,9.30,5.45%
+sz000682,东方电子,2025-08-11,10.54,1.15%,0.0206,4.12%,5.15%,10.48,10.91,10.05,10.86,10.16,2.49%
+sz000682,东方电子,2025-08-12,10.51,0.86%,0.0206,4.11%,5.14%,10.46,10.90,10.03,10.86,10.16,2.49%

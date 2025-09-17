@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600169,太原重工,2025-07-01,2.42,0.00%,0.0215,4.30%,5.38%,2.42,2.52,2.32,2.51,2.32,2.54%

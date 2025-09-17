@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688719,爱科赛博,2025-08-26,40.07,2.58%,0.0424,8.48%,10.60%,40.60,44.04,37.16,43.76,37.35,9.67%

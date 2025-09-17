@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603888,新华网,2025-07-04,23.47,0.34%,0.0242,4.84%,6.04%,23.43,24.56,22.30,23.94,22.64,2.54%
+sh603888,新华网,2025-07-07,23.54,0.13%,0.0242,4.84%,6.04%,23.52,24.66,22.39,23.94,22.64,1.95%
+sh603888,新华网,2025-07-08,23.70,1.15%,0.0234,4.67%,5.84%,23.56,24.67,22.46,23.94,22.64,1.95%

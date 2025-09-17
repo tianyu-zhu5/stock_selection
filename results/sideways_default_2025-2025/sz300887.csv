@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300887,谱尼测试,2025-08-14,8.54,0.23%,0.0369,7.37%,9.22%,8.53,9.16,7.90,9.02,8.02,7.44%

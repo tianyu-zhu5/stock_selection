@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600873,梅花生物,2025-06-30,10.69,2.46%,0.0163,3.25%,4.07%,10.82,11.18,10.47,11.16,10.48,1.53%

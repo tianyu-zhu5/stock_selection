@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300625,三雄极光,2025-04-02,11.63,0.09%,0.0266,5.32%,6.65%,11.64,12.25,11.02,12.18,11.40,4.25%
+sz300625,三雄极光,2025-04-03,11.59,0.09%,0.0266,5.32%,6.65%,11.59,12.21,10.98,12.18,11.40,4.25%
+sz300625,三雄极光,2025-07-04,11.86,2.15%,0.0252,5.05%,6.31%,11.73,12.33,11.14,12.02,11.19,3.43%

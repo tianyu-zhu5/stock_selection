@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600121,郑州煤电,2025-03-12,3.90,0.78%,0.0265,5.29%,6.61%,3.88,4.09,3.68,3.96,3.69,5.04%

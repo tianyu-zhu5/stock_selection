@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz000690,宝新能源,2025-03-11,4.20,0.71%,0.0188,3.75%,4.69%,4.21,4.37,4.06,4.34,4.09,1.70%
+sz000690,宝新能源,2025-03-12,4.27,1.43%,0.0187,3.74%,4.68%,4.24,4.40,4.08,4.34,4.09,1.70%
+sz000690,宝新能源,2025-04-02,4.17,1.42%,0.0184,3.68%,4.60%,4.20,4.35,4.05,4.34,4.12,2.19%
+sz000690,宝新能源,2025-04-03,4.21,1.41%,0.0184,3.68%,4.60%,4.24,4.40,4.08,4.34,4.12,2.19%

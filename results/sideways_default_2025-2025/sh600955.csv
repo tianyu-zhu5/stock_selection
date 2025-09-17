@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600955,维远股份,2025-08-27,14.29,0.90%,0.0194,3.88%,4.85%,14.36,14.91,13.80,14.87,13.84,3.64%
+sh600955,维远股份,2025-09-02,14.55,2.61%,0.0194,3.88%,4.85%,14.37,14.92,13.81,14.87,13.84,3.64%
+sh600955,维远股份,2025-09-03,14.27,0.76%,0.0194,3.88%,4.85%,14.32,14.88,13.77,14.87,13.84,3.64%

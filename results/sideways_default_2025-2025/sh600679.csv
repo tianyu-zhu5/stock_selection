@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600679,上海凤凰,2025-08-07,12.76,2.00%,0.0343,6.86%,8.57%,12.89,13.77,12.01,13.27,12.22,3.70%
+sh600679,上海凤凰,2025-08-08,12.85,0.77%,0.0342,6.84%,8.55%,12.90,13.78,12.02,13.27,12.22,3.06%
+sh600679,上海凤凰,2025-08-11,13.24,2.64%,0.0342,6.84%,8.55%,13.07,13.96,12.18,13.27,12.22,3.06%
+sh600679,上海凤凰,2025-08-19,13.27,2.08%,0.0339,6.79%,8.49%,13.13,14.03,12.24,13.27,12.63,3.04%
+sh600679,上海凤凰,2025-08-27,13.14,0.61%,0.0340,6.80%,8.50%,13.10,13.99,12.21,13.64,12.63,3.04%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh605398,新炬网络,2025-06-19,30.25,2.54%,0.0463,9.26%,11.57%,29.88,32.64,27.11,32.48,27.18,10.78%

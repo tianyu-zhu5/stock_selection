@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300001,特锐德,2025-03-24,24.49,2.21%,0.0246,4.93%,6.16%,24.23,25.42,23.03,25.21,23.37,4.61%
+sz300001,特锐德,2025-03-25,24.29,1.63%,0.0246,4.93%,6.16%,24.09,25.28,22.91,25.21,23.37,4.61%
+sz300001,特锐德,2025-08-18,23.69,2.60%,0.0235,4.70%,5.88%,23.39,24.49,22.29,24.22,22.57,4.39%
+sz300001,特锐德,2025-08-19,23.58,1.25%,0.0235,4.70%,5.88%,23.43,24.54,22.33,24.22,22.57,4.01%
+sz300001,特锐德,2025-08-21,23.49,0.34%,0.0235,4.70%,5.87%,23.45,24.55,22.35,24.22,22.57,4.01%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603090,宏盛股份,2025-06-17,23.97,2.56%,0.0350,7.00%,8.75%,24.29,25.98,22.59,25.85,22.72,7.73%

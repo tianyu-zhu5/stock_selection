@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600968,海油发展,2025-07-25,4.20,1.69%,0.0203,4.06%,5.08%,4.17,4.33,4.00,4.32,4.05,4.55%

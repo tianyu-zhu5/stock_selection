@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688543,国科军工,2025-08-28,55.39,2.65%,0.0392,7.84%,9.79%,56.14,60.54,51.75,59.56,52.20,8.09%
+sh688543,国科军工,2025-09-01,56.27,0.27%,0.0392,7.84%,9.80%,56.34,60.76,51.93,59.56,52.20,8.09%
+sh688543,国科军工,2025-09-02,55.07,0.74%,0.0392,7.84%,9.81%,55.27,59.61,50.94,59.56,52.20,8.09%

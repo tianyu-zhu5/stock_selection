@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600734,实达集团,2025-06-09,3.95,0.25%,0.0337,6.74%,8.42%,3.96,4.22,3.69,4.21,3.85,4.74%

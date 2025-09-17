@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688196,卓越新能,2025-08-11,45.99,2.29%,0.0407,8.14%,10.18%,46.53,50.32,42.74,49.10,43.15,6.54%
+sh688196,卓越新能,2025-08-12,45.60,1.51%,0.0407,8.14%,10.17%,45.95,49.69,42.21,49.10,43.15,6.54%
+sh688196,卓越新能,2025-08-18,45.66,0.79%,0.0407,8.14%,10.17%,45.48,49.18,41.78,49.10,43.15,6.54%

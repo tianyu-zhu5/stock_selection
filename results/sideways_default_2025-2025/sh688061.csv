@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688061,灿瑞科技,2025-06-13,29.21,2.89%,0.0358,7.16%,8.95%,28.80,30.86,26.74,30.22,27.46,2.67%

@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz003026,中晶科技,2025-03-13,30.80,0.92%,0.0425,8.50%,10.62%,30.66,33.26,28.06,32.89,29.69,4.62%
+sz003026,中晶科技,2025-03-18,31.50,1.06%,0.0424,8.49%,10.61%,31.34,33.99,28.68,32.89,30.27,4.62%
+sz003026,中晶科技,2025-03-19,31.23,0.22%,0.0424,8.49%,10.61%,31.20,33.84,28.55,32.89,30.27,4.62%
+sz003026,中晶科技,2025-03-20,31.33,0.51%,0.0424,8.48%,10.61%,31.25,33.90,28.60,32.89,30.27,4.62%

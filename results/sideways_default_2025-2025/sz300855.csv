@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300855,图南股份,2025-06-12,22.47,0.54%,0.0279,5.59%,6.98%,22.41,23.66,21.16,23.63,21.39,5.89%
+sz300855,图南股份,2025-07-14,22.71,1.29%,0.0278,5.55%,6.94%,22.57,23.82,21.31,23.78,21.37,4.99%
+sz300855,图南股份,2025-07-15,22.43,1.62%,0.0278,5.55%,6.94%,22.62,23.87,21.36,23.78,21.37,4.99%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj836720,吉冈精密,2025-06-24,20.76,1.32%,0.0612,12.24%,15.30%,20.62,23.15,18.10,22.74,18.97,6.10%

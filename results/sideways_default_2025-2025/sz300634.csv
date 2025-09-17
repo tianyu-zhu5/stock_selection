@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300634,彩讯股份,2025-07-02,26.28,2.26%,0.0446,8.91%,11.14%,25.99,28.31,23.67,28.02,24.07,6.56%
+sz300634,彩讯股份,2025-07-04,25.88,0.35%,0.0444,8.89%,11.11%,25.84,28.13,23.54,28.02,24.07,6.56%
+sz300634,彩讯股份,2025-07-07,25.80,0.62%,0.0444,8.88%,11.09%,25.88,28.18,23.58,28.02,24.07,6.56%

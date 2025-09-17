@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh605006,山东玻纤,2025-03-24,6.31,1.25%,0.0319,6.38%,7.98%,6.35,6.76,5.94,6.74,5.96,4.25%

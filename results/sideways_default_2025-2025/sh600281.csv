@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600281,华阳新材,2025-08-25,7.14,1.79%,0.0429,8.57%,10.71%,7.21,7.82,6.59,7.71,6.67,10.01%

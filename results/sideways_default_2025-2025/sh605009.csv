@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh605009,豪悦护理,2025-08-22,40.75,2.44%,0.0333,6.65%,8.32%,40.27,42.94,37.59,42.52,38.01,6.95%
+sh605009,豪悦护理,2025-08-28,40.00,1.67%,0.0333,6.66%,8.32%,40.34,43.03,37.65,42.10,38.01,6.95%
+sh605009,豪悦护理,2025-08-29,40.39,1.05%,0.0333,6.66%,8.32%,40.61,43.31,37.90,42.10,38.01,6.95%

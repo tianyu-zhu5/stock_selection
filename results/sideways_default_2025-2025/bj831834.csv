@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj831834,三维装备,2025-07-17,12.19,2.01%,0.0561,11.21%,14.01%,12.31,13.70,10.93,12.50,11.53,10.50%

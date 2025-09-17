@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002115,三维通信,2025-08-11,8.74,2.89%,0.0416,8.32%,10.40%,8.87,9.61,8.13,9.27,8.29,4.46%
+sz002115,三维通信,2025-08-13,8.58,1.49%,0.0413,8.27%,10.33%,8.64,9.36,7.93,9.27,8.29,4.46%
+sz002115,三维通信,2025-08-26,9.03,0.56%,0.0411,8.21%,10.26%,9.00,9.74,8.27,9.03,8.29,4.22%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300737,科顺股份,2025-07-02,4.90,1.87%,0.0315,6.30%,7.87%,4.86,5.16,4.55,5.09,4.65,2.73%

@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002166,莱茵生物,2025-03-18,7.73,0.65%,0.0261,5.22%,6.52%,7.71,8.11,7.30,7.95,7.45,4.49%
+sz002166,莱茵生物,2025-03-19,7.72,1.31%,0.0261,5.22%,6.52%,7.67,8.07,7.27,7.95,7.45,3.79%
+sz002166,莱茵生物,2025-03-20,7.74,1.71%,0.0261,5.21%,6.52%,7.68,8.08,7.27,7.95,7.45,3.79%
+sz002166,莱茵生物,2025-03-21,7.73,1.31%,0.0261,5.21%,6.51%,7.68,8.08,7.28,7.95,7.45,3.79%
+sz002166,莱茵生物,2025-03-24,7.77,1.83%,0.0261,5.21%,6.51%,7.70,8.10,7.30,7.95,7.45,3.79%

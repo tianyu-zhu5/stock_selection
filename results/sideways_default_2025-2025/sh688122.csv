@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688122,西部超导,2025-06-24,48.77,0.33%,0.0283,5.66%,7.08%,48.85,51.62,46.08,50.95,46.90,5.44%
+sh688122,西部超导,2025-07-09,50.31,2.24%,0.0280,5.59%,6.99%,49.76,52.54,46.98,52.13,47.13,2.88%
+sh688122,西部超导,2025-07-14,50.50,2.70%,0.0279,5.58%,6.98%,49.84,52.62,47.05,52.13,47.13,2.88%
+sh688122,西部超导,2025-07-15,50.34,2.19%,0.0278,5.56%,6.95%,49.80,52.57,47.03,52.13,47.13,2.88%
+sh688122,西部超导,2025-07-16,50.35,2.11%,0.0277,5.54%,6.93%,49.83,52.59,47.07,52.13,47.13,2.88%

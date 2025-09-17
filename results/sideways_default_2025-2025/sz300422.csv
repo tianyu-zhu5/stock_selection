@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300422,博世科,2025-04-03,4.20,2.55%,0.0360,7.20%,9.00%,4.25,4.56,3.95,4.54,4.12,5.59%
+sz300422,博世科,2025-07-30,5.06,1.75%,0.0360,7.21%,9.01%,5.11,5.47,4.74,5.41,4.81,2.72%
+sz300422,博世科,2025-08-01,5.10,0.00%,0.0360,7.19%,8.99%,5.10,5.47,4.73,5.41,4.81,2.71%

@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300942,易瑞生物,2025-07-02,9.49,0.53%,0.0416,8.33%,10.41%,9.46,10.25,8.68,9.99,8.81,4.94%
+sz300942,易瑞生物,2025-07-03,9.59,2.35%,0.0416,8.32%,10.40%,9.48,10.27,8.69,9.99,8.81,4.94%
+sz300942,易瑞生物,2025-07-04,9.46,1.15%,0.0415,8.29%,10.36%,9.52,10.30,8.73,9.99,8.81,4.94%

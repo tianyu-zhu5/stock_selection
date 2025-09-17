@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603773,沃格光电,2025-06-23,22.62,2.40%,0.0365,7.30%,9.13%,22.36,23.99,20.72,23.45,20.79,4.18%

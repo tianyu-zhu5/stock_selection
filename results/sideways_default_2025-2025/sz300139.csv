@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300139,晓程科技,2025-04-02,17.32,0.76%,0.0496,9.93%,12.41%,17.26,18.97,15.54,18.80,15.81,5.70%
+sz300139,晓程科技,2025-08-26,19.85,1.59%,0.0428,8.55%,10.69%,20.01,21.72,18.30,20.69,18.85,3.04%
+sz300139,晓程科技,2025-08-28,19.48,2.84%,0.0424,8.49%,10.61%,19.77,21.44,18.09,20.69,18.85,3.58%
+sz300139,晓程科技,2025-08-29,19.73,0.25%,0.0417,8.35%,10.43%,19.76,21.40,18.11,20.69,18.85,3.58%

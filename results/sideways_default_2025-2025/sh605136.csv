@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh605136,丽人丽妆,2025-03-26,7.47,0.54%,0.0370,7.40%,9.25%,7.45,8.00,6.90,8.00,7.21,4.85%
+sh605136,丽人丽妆,2025-09-04,10.07,2.89%,0.0398,7.96%,9.95%,10.22,11.03,9.41,10.47,9.57,5.44%
+sh605136,丽人丽妆,2025-09-05,10.18,2.58%,0.0398,7.96%,9.95%,10.31,11.14,9.49,10.47,9.57,5.44%

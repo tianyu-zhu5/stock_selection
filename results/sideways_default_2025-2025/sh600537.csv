@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600537,亿晶光电,2025-06-05,2.86,0.69%,0.0339,6.77%,8.46%,2.87,3.06,2.68,3.06,2.69,6.05%
+sh600537,亿晶光电,2025-07-01,2.89,0.69%,0.0327,6.53%,8.16%,2.90,3.09,2.71,3.06,2.78,4.08%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688066,航天宏图,2025-06-12,17.53,0.75%,0.0458,9.16%,11.45%,17.46,19.07,15.86,18.82,16.30,5.77%

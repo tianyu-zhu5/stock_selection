@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601069,西部黄金,2025-08-29,19.92,0.10%,0.0298,5.97%,7.46%,19.91,21.10,18.72,20.86,18.86,4.88%

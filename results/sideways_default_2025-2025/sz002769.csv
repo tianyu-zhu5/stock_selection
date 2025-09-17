@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002769,普路通,2025-08-26,8.97,0.45%,0.0342,6.84%,8.56%,8.95,9.56,8.34,9.03,8.49,5.55%
+sz002769,普路通,2025-08-28,8.48,2.42%,0.0343,6.86%,8.58%,8.59,9.17,8.00,9.02,8.48,5.55%
+sz002769,普路通,2025-08-29,8.40,1.87%,0.0343,6.87%,8.58%,8.48,9.06,7.90,9.02,8.40,5.55%

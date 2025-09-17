@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688429,时创能源,2025-03-11,16.21,0.12%,0.0444,8.89%,11.11%,16.20,17.64,14.76,17.64,14.78,7.13%
+sh688429,时创能源,2025-07-03,14.42,2.85%,0.0422,8.43%,10.54%,14.22,15.42,13.02,14.54,13.40,3.94%
+sh688429,时创能源,2025-07-07,14.05,0.14%,0.0420,8.39%,10.49%,14.04,15.22,12.86,14.54,13.40,2.63%

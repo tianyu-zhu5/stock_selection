@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600543,莫高股份,2025-03-25,4.76,2.26%,0.0381,7.61%,9.51%,4.81,5.18,4.45,5.13,4.62,3.90%
+sh600543,莫高股份,2025-04-02,4.75,1.25%,0.0381,7.62%,9.53%,4.78,5.14,4.42,5.13,4.58,3.56%
+sh600543,莫高股份,2025-04-03,4.76,2.66%,0.0381,7.62%,9.52%,4.82,5.19,4.46,5.13,4.58,3.56%
+sh600543,莫高股份,2025-08-22,6.46,2.27%,0.0382,7.64%,9.55%,6.54,7.03,6.04,6.78,6.17,6.49%
+sh600543,莫高股份,2025-08-25,6.41,2.29%,0.0382,7.64%,9.55%,6.48,6.98,5.99,6.78,6.17,6.49%

@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301183,东田微,2025-03-12,54.55,0.29%,0.0499,9.97%,12.46%,54.47,59.90,49.04,59.33,52.90,8.19%
+sz301183,东田微,2025-03-18,55.59,0.13%,0.0493,9.87%,12.34%,55.62,61.11,50.14,59.33,52.71,8.19%
+sz301183,东田微,2025-03-19,53.92,0.88%,0.0494,9.88%,12.34%,54.16,59.51,48.81,59.33,52.71,8.19%

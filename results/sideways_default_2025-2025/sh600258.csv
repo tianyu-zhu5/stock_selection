@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600258,首旅酒店,2025-08-13,14.04,1.75%,0.0210,4.20%,5.24%,14.16,14.76,13.57,14.58,13.66,3.92%
+sh600258,首旅酒店,2025-08-14,14.03,0.50%,0.0210,4.19%,5.24%,14.06,14.65,13.48,14.58,13.66,3.92%
+sh600258,首旅酒店,2025-08-15,14.28,2.81%,0.0210,4.20%,5.25%,14.09,14.68,13.49,14.58,13.66,3.92%
+sh600258,首旅酒店,2025-08-19,14.33,1.13%,0.0209,4.19%,5.23%,14.25,14.85,13.65,14.58,13.66,3.92%

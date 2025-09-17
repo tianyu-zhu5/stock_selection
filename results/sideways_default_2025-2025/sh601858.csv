@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601858,中国科传,2025-08-08,19.86,1.33%,0.0282,5.63%,7.04%,19.73,20.84,18.62,20.42,18.79,3.60%
+sh601858,中国科传,2025-08-11,19.92,1.89%,0.0282,5.63%,7.04%,19.73,20.85,18.62,20.42,18.79,3.60%
+sh601858,中国科传,2025-08-12,19.86,2.37%,0.0280,5.61%,7.01%,19.63,20.73,18.53,20.42,18.79,3.60%

@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601968,宝钢包装,2025-03-11,4.81,1.48%,0.0207,4.14%,5.18%,4.78,4.97,4.58,4.82,4.58,2.39%
+sh601968,宝钢包装,2025-06-30,4.77,0.63%,0.0202,4.04%,5.04%,4.75,4.95,4.56,4.92,4.64,3.49%
+sh601968,宝钢包装,2025-07-01,4.81,1.48%,0.0202,4.04%,5.05%,4.78,4.97,4.58,4.92,4.64,2.05%

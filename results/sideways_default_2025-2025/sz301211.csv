@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301211,亨迪药业,2025-07-14,18.24,2.13%,0.0370,7.39%,9.24%,18.05,19.38,16.72,18.80,16.79,5.92%
+sz301211,亨迪药业,2025-07-15,17.86,0.22%,0.0370,7.39%,9.24%,17.84,19.16,16.52,18.80,16.79,5.92%
+sz301211,亨迪药业,2025-07-16,18.30,2.69%,0.0369,7.39%,9.24%,18.06,19.39,16.73,18.80,16.79,5.92%

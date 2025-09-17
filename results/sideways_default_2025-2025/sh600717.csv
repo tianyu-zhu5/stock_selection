@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600717,天津港,2025-03-19,4.73,2.60%,0.0153,3.06%,3.82%,4.67,4.81,4.53,4.77,4.54,2.95%

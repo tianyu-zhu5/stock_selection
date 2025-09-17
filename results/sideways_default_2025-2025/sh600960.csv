@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600960,渤海汽车,2025-08-29,4.77,0.63%,0.0334,6.68%,8.35%,4.79,5.10,4.47,4.98,4.58,4.17%
+sh600960,渤海汽车,2025-09-02,4.65,1.90%,0.0335,6.69%,8.37%,4.70,5.01,4.38,4.98,4.58,4.17%
+sh600960,渤海汽车,2025-09-08,4.71,2.48%,0.0335,6.71%,8.39%,4.77,5.09,4.45,4.98,4.48,4.17%

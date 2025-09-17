@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj830896,旺成科技,2025-08-15,19.40,2.81%,0.0677,13.55%,16.93%,19.68,22.35,17.01,21.56,18.80,6.44%
+bj830896,旺成科技,2025-08-26,20.33,2.49%,0.0677,13.55%,16.93%,20.59,23.38,17.80,21.10,18.80,3.74%
+bj830896,旺成科技,2025-09-01,20.92,2.90%,0.0679,13.59%,16.99%,20.62,23.43,17.82,21.54,18.80,8.24%

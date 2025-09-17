@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300460,惠伦晶体,2025-08-12,11.33,0.79%,0.0456,9.12%,11.39%,11.38,12.41,10.34,12.10,10.44,8.97%
+sz300460,惠伦晶体,2025-08-14,10.91,1.89%,0.0455,9.10%,11.38%,11.02,12.02,10.01,11.38,10.44,7.56%
+sz300460,惠伦晶体,2025-08-15,11.16,1.33%,0.0453,9.06%,11.32%,11.23,12.25,10.22,11.38,10.44,7.56%
+sz300460,惠伦晶体,2025-08-27,11.19,1.82%,0.0452,9.03%,11.29%,11.09,12.09,10.09,11.78,10.44,7.56%
+sz300460,惠伦晶体,2025-09-01,10.78,2.36%,0.0434,8.68%,10.85%,10.91,11.86,9.96,11.78,10.44,7.56%

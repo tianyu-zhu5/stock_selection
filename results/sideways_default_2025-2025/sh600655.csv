@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600655,豫园股份,2025-06-17,5.78,2.30%,0.0185,3.70%,4.63%,5.71,5.93,5.50,5.87,5.52,3.08%

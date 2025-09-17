@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603155,新亚强,2025-04-01,14.18,1.50%,0.0378,7.57%,9.46%,14.07,15.14,13.01,15.14,13.28,4.10%
+sh603155,新亚强,2025-04-02,14.20,0.14%,0.0378,7.55%,9.44%,14.19,15.26,13.12,15.14,13.28,4.10%
+sh603155,新亚强,2025-04-03,14.43,2.34%,0.0378,7.55%,9.44%,14.27,15.34,13.19,15.14,13.28,4.10%

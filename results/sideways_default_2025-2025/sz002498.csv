@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002498,汉缆股份,2025-06-13,3.37,2.43%,0.0216,4.33%,5.41%,3.33,3.47,3.19,3.46,3.19,2.81%
+sz002498,汉缆股份,2025-06-24,3.34,0.91%,0.0214,4.29%,5.36%,3.33,3.47,3.18,3.46,3.19,2.81%
+sz002498,汉缆股份,2025-07-01,3.38,2.74%,0.0214,4.28%,5.35%,3.33,3.48,3.19,3.46,3.25,2.81%
+sz002498,汉缆股份,2025-07-04,3.40,1.49%,0.0213,4.26%,5.32%,3.38,3.52,3.23,3.48,3.25,2.69%
+sz002498,汉缆股份,2025-09-05,3.56,1.42%,0.0210,4.20%,5.25%,3.54,3.68,3.39,3.68,3.46,3.74%

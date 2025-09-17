@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603333,尚纬股份,2025-08-26,8.22,2.49%,0.0383,7.66%,9.57%,8.32,8.96,7.69,8.49,7.80,8.91%
+sh603333,尚纬股份,2025-08-27,7.98,0.25%,0.0383,7.67%,9.58%,7.99,8.60,7.38,8.49,7.80,6.66%
+sh603333,尚纬股份,2025-08-28,8.13,0.74%,0.0383,7.65%,9.57%,8.10,8.72,7.48,8.49,7.80,6.66%

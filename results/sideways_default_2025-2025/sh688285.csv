@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688285,高铁电气,2025-07-02,8.26,2.74%,0.0217,4.33%,5.42%,8.15,8.50,7.80,8.40,7.83,3.96%

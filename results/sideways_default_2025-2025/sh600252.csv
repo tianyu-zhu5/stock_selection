@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600252,中恒集团,2025-04-03,2.48,2.90%,0.0234,4.68%,5.84%,2.45,2.56,2.33,2.53,2.36,3.83%
+sh600252,中恒集团,2025-07-15,2.63,2.73%,0.0238,4.77%,5.96%,2.59,2.72,2.47,2.69,2.50,2.76%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300906,日月明,2025-03-26,25.11,1.06%,0.0328,6.55%,8.19%,25.24,26.90,23.59,26.36,24.02,4.12%

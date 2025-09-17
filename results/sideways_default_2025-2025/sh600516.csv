@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600516,方大炭素,2025-06-24,4.57,2.97%,0.0185,3.70%,4.62%,4.64,4.81,4.47,4.77,4.47,2.70%
+sh600516,方大炭素,2025-06-26,4.59,1.92%,0.0185,3.69%,4.62%,4.63,4.81,4.46,4.77,4.47,2.70%
+sh600516,方大炭素,2025-06-30,4.64,0.43%,0.0185,3.69%,4.62%,4.63,4.80,4.46,4.77,4.47,2.70%

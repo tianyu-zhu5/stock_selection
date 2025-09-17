@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600690,海尔智家,2025-07-02,25.58,1.59%,0.0198,3.97%,4.96%,25.38,26.39,24.37,26.30,24.42,3.27%

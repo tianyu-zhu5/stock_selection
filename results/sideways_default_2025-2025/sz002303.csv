@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002303,美盈森,2025-03-11,3.29,0.00%,0.0298,5.95%,7.44%,3.29,3.49,3.09,3.48,3.15,5.05%
+sz002303,美盈森,2025-03-12,3.32,1.84%,0.0295,5.91%,7.39%,3.29,3.48,3.10,3.48,3.15,5.05%
+sz002303,美盈森,2025-03-28,3.49,2.65%,0.0297,5.93%,7.42%,3.45,3.65,3.24,3.62,3.25,4.41%
+sz002303,美盈森,2025-03-31,3.44,1.18%,0.0297,5.94%,7.42%,3.42,3.62,3.22,3.62,3.25,4.41%

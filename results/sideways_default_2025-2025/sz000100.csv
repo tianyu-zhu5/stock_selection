@@ -1,0 +1,7 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz000100,TCL科技,2025-07-01,4.37,1.86%,0.0225,4.49%,5.61%,4.33,4.52,4.14,4.42,4.26,3.12%
+sz000100,TCL科技,2025-07-07,4.35,1.14%,0.0225,4.49%,5.62%,4.38,4.57,4.18,4.52,4.26,2.48%
+sz000100,TCL科技,2025-07-08,4.39,1.39%,0.0224,4.49%,5.61%,4.36,4.56,4.16,4.52,4.26,2.48%
+sz000100,TCL科技,2025-07-09,4.37,0.92%,0.0224,4.49%,5.61%,4.35,4.55,4.15,4.52,4.26,2.08%
+sz000100,TCL科技,2025-07-15,4.50,2.74%,0.0225,4.49%,5.62%,4.44,4.64,4.24,4.58,4.26,2.08%
+sz000100,TCL科技,2025-07-16,4.47,2.29%,0.0224,4.49%,5.61%,4.42,4.62,4.22,4.58,4.26,2.08%

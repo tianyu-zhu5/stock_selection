@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600623,华谊集团,2025-03-11,6.74,0.75%,0.0192,3.85%,4.81%,6.71,6.97,6.46,6.95,6.53,2.37%
+sh600623,华谊集团,2025-03-12,6.74,0.90%,0.0192,3.84%,4.79%,6.71,6.97,6.45,6.95,6.53,2.37%
+sh600623,华谊集团,2025-03-13,6.72,0.75%,0.0191,3.82%,4.77%,6.70,6.95,6.44,6.95,6.53,2.37%

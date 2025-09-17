@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002331,皖通科技,2025-07-23,7.94,2.45%,0.0308,6.17%,7.71%,7.85,8.33,7.36,8.25,7.48,4.72%

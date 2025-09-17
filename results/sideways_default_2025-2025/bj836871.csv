@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj836871,派特尔,2025-08-25,17.53,0.40%,0.0589,11.77%,14.71%,17.57,19.63,15.50,19.25,16.51,9.50%
+bj836871,派特尔,2025-08-29,17.18,0.69%,0.0589,11.79%,14.73%,17.24,19.27,15.21,18.88,16.51,9.50%
+bj836871,派特尔,2025-09-01,17.58,0.80%,0.0589,11.79%,14.74%,17.51,19.57,15.45,18.88,16.51,9.50%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300803,指南针,2025-06-04,59.47,1.57%,0.0503,10.05%,12.57%,59.01,64.94,53.08,64.87,53.13,7.29%

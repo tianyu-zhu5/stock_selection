@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688286,敏芯股份,2025-07-18,68.37,0.87%,0.0455,9.10%,11.38%,68.67,74.92,62.42,70.85,62.67,4.40%
+sh688286,敏芯股份,2025-07-22,68.15,0.45%,0.0455,9.09%,11.37%,68.31,74.52,62.09,70.85,62.67,4.40%
+sh688286,敏芯股份,2025-07-23,68.25,1.37%,0.0455,9.09%,11.37%,67.79,73.95,61.63,70.85,62.67,4.40%
+sh688286,敏芯股份,2025-07-24,68.83,0.35%,0.0454,9.09%,11.36%,68.71,74.95,62.47,70.85,62.67,4.40%

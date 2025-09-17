@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688259,创耀科技,2025-07-23,40.30,2.68%,0.0438,8.76%,10.95%,40.85,44.43,37.28,41.41,37.50,3.48%
+sh688259,创耀科技,2025-07-24,40.74,1.48%,0.0438,8.76%,10.95%,41.05,44.64,37.45,41.35,37.50,3.48%
+sh688259,创耀科技,2025-07-31,41.37,2.40%,0.0437,8.75%,10.93%,40.88,44.46,37.31,42.26,37.50,3.48%
+sh688259,创耀科技,2025-08-01,41.45,2.68%,0.0437,8.74%,10.93%,40.91,44.49,37.33,42.26,37.50,3.48%

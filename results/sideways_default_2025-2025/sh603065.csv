@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603065,宿迁联盛,2025-04-02,7.70,1.85%,0.0275,5.50%,6.87%,7.63,8.05,7.21,8.03,7.55,3.35%
+sh603065,宿迁联盛,2025-04-03,7.70,1.58%,0.0275,5.49%,6.87%,7.64,8.06,7.22,8.03,7.55,3.35%

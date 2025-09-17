@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300341,麦克奥迪,2025-07-23,16.61,2.22%,0.0482,9.63%,12.04%,16.43,18.01,14.85,17.00,15.08,3.96%
+sz300341,麦克奥迪,2025-07-30,16.39,0.92%,0.0481,9.63%,12.03%,16.31,17.89,14.74,17.00,15.08,3.49%
+sz300341,麦克奥迪,2025-07-31,16.29,1.88%,0.0481,9.63%,12.03%,16.14,17.69,14.59,17.00,15.08,3.49%
+sz300341,麦克奥迪,2025-08-01,16.33,0.18%,0.0481,9.62%,12.03%,16.34,17.92,14.77,17.00,15.08,3.49%

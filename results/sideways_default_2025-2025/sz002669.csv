@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002669,康达新材,2025-03-26,9.76,1.46%,0.0311,6.21%,7.76%,9.69,10.29,9.09,10.15,9.41,5.22%
+sz002669,康达新材,2025-03-27,9.72,0.83%,0.0310,6.21%,7.76%,9.68,10.28,9.08,10.15,9.41,5.22%
+sz002669,康达新材,2025-03-28,9.46,2.57%,0.0311,6.21%,7.77%,9.59,10.18,8.99,10.15,9.41,5.22%

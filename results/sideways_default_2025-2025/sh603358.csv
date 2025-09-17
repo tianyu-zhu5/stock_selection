@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603358,华达科技,2025-07-10,34.21,1.78%,0.0218,4.36%,5.45%,34.52,36.02,33.02,36.00,33.03,2.86%

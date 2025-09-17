@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz001269,欧晶科技,2025-03-21,24.17,0.82%,0.0335,6.70%,8.37%,24.27,25.90,22.64,25.38,22.74,3.55%

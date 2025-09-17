@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600875,东方电气,2025-07-03,16.59,1.78%,0.0213,4.27%,5.33%,16.45,17.15,15.74,16.85,15.88,2.52%
+sh600875,东方电气,2025-07-04,16.65,1.90%,0.0213,4.26%,5.33%,16.49,17.20,15.79,16.85,15.88,2.52%

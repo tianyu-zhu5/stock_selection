@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688004,博汇科技,2025-07-11,19.28,2.13%,0.0397,7.93%,9.91%,19.49,21.04,17.94,20.51,17.97,6.89%
+sh688004,博汇科技,2025-07-22,19.50,0.52%,0.0393,7.85%,9.81%,19.45,20.98,17.92,19.91,17.97,5.40%
+sh688004,博汇科技,2025-07-23,19.56,1.82%,0.0392,7.83%,9.79%,19.38,20.90,17.87,19.91,17.97,5.40%

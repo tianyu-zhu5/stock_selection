@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301090,华润材料,2025-06-13,7.26,2.40%,0.0316,6.32%,7.90%,7.17,7.63,6.72,7.51,6.93,3.32%
+sz301090,华润材料,2025-06-19,7.20,1.98%,0.0315,6.30%,7.87%,7.13,7.58,6.68,7.51,6.99,3.32%
+sz301090,华润材料,2025-06-20,7.24,2.84%,0.0315,6.29%,7.87%,7.14,7.59,6.69,7.51,6.99,3.32%
+sz301090,华润材料,2025-07-01,7.54,2.72%,0.0314,6.28%,7.85%,7.44,7.91,6.97,7.61,7.20,2.91%
+sz301090,华润材料,2025-07-07,7.61,2.70%,0.0313,6.25%,7.81%,7.51,7.98,7.04,7.72,7.20,2.91%

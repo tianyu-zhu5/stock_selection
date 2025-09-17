@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300530,领湃科技,2025-08-25,35.72,2.35%,0.0564,11.28%,14.10%,36.15,40.23,32.07,39.00,33.16,7.28%
+sz300530,领湃科技,2025-08-27,35.76,0.22%,0.0564,11.29%,14.11%,35.80,39.84,31.76,39.00,33.16,7.28%
+sz300530,领湃科技,2025-08-28,35.16,0.65%,0.0564,11.29%,14.11%,35.27,39.26,31.29,39.00,33.16,7.28%

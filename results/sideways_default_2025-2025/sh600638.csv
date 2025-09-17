@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600638,新黄浦,2025-03-11,5.04,2.86%,0.0301,6.01%,7.52%,4.97,5.27,4.67,5.20,4.79,3.09%
+sh600638,新黄浦,2025-03-12,5.03,2.03%,0.0298,5.95%,7.44%,4.98,5.28,4.68,5.20,4.79,3.09%
+sh600638,新黄浦,2025-03-13,4.98,1.01%,0.0297,5.95%,7.44%,4.96,5.25,4.66,5.20,4.79,3.09%
+sh600638,新黄浦,2025-04-03,5.11,0.99%,0.0299,5.97%,7.46%,5.08,5.39,4.78,5.34,4.98,3.81%

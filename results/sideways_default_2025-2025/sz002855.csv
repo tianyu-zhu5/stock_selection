@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002855,捷荣技术,2025-08-12,18.76,1.57%,0.0329,6.58%,8.22%,18.91,20.15,17.67,19.73,17.73,4.56%
+sz002855,捷荣技术,2025-08-13,18.68,2.66%,0.0329,6.58%,8.22%,18.94,20.18,17.69,19.73,17.73,4.56%
+sz002855,捷荣技术,2025-08-15,18.48,1.23%,0.0327,6.54%,8.17%,18.59,19.81,17.38,19.73,17.73,4.56%
+sz002855,捷荣技术,2025-08-18,19.10,1.65%,0.0327,6.55%,8.18%,18.95,20.19,17.70,19.73,17.73,4.56%

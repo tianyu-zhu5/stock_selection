@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj430478,峆一药业,2025-07-24,21.88,2.72%,0.0480,9.61%,12.01%,21.59,23.66,19.52,23.23,20.32,6.78%
+bj430478,峆一药业,2025-07-25,21.95,1.39%,0.0480,9.60%,12.00%,22.11,24.23,19.98,23.23,20.32,6.78%

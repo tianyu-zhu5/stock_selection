@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301387,光大同创,2025-04-02,36.09,0.36%,0.0431,8.62%,10.78%,36.03,39.13,32.92,38.98,33.58,6.71%
+sz301387,光大同创,2025-07-04,38.03,0.42%,0.0392,7.84%,9.80%,37.95,40.93,34.97,40.11,35.82,3.64%
+sz301387,光大同创,2025-07-10,37.95,1.99%,0.0391,7.81%,9.77%,38.34,41.33,35.34,39.49,35.82,2.81%
+sz301387,光大同创,2025-07-16,38.02,2.14%,0.0389,7.78%,9.73%,38.44,41.43,35.44,38.90,35.82,2.61%

@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002763,汇洁股份,2025-03-28,6.84,1.03%,0.0184,3.67%,4.59%,6.80,7.05,6.56,7.02,6.60,4.18%

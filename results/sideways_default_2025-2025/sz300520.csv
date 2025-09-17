@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300520,科大国创,2025-07-22,24.00,0.17%,0.0399,7.99%,9.98%,23.98,25.90,22.06,25.54,22.70,5.41%
+sz300520,科大国创,2025-07-23,23.96,1.65%,0.0399,7.98%,9.98%,23.77,25.66,21.87,25.54,22.70,4.42%
+sz300520,科大国创,2025-07-24,24.13,1.30%,0.0399,7.98%,9.98%,23.98,25.89,22.06,25.54,22.70,4.42%
+sz300520,科大国创,2025-07-25,24.63,0.29%,0.0399,7.98%,9.98%,24.59,26.56,22.63,25.54,22.70,4.42%
+sz300520,科大国创,2025-08-08,24.95,2.89%,0.0397,7.94%,9.93%,24.60,26.55,22.65,25.88,22.70,4.42%

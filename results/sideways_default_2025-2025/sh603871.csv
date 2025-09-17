@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603871,嘉友国际,2025-06-13,14.45,1.05%,0.0291,5.81%,7.27%,14.38,15.21,13.54,15.07,13.60,4.83%

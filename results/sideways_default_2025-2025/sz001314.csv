@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz001314,亿道信息,2025-08-07,47.75,2.03%,0.0351,7.01%,8.76%,47.27,50.59,43.96,50.29,45.29,7.55%
+sz001314,亿道信息,2025-08-08,47.83,2.20%,0.0345,6.90%,8.62%,47.31,50.58,44.05,50.29,45.29,7.55%
+sz001314,亿道信息,2025-08-11,48.94,2.17%,0.0345,6.90%,8.63%,48.42,51.76,45.08,50.29,45.29,7.55%

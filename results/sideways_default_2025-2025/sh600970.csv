@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600970,中材国际,2025-06-10,9.14,2.14%,0.0209,4.17%,5.21%,9.24,9.63,8.85,9.49,8.98,1.94%
+sh600970,中材国际,2025-06-11,9.23,2.33%,0.0209,4.17%,5.21%,9.34,9.73,8.95,9.49,8.98,1.94%

@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300406,九强生物,2025-06-26,13.58,1.88%,0.0269,5.38%,6.73%,13.71,14.45,12.97,14.08,13.13,3.35%
+sz300406,九强生物,2025-06-27,13.62,2.08%,0.0269,5.37%,6.72%,13.77,14.50,13.03,14.08,13.13,3.28%
+sz300406,九强生物,2025-07-03,13.96,2.05%,0.0267,5.33%,6.67%,13.82,14.56,13.08,14.15,13.13,3.59%
+sz300406,九强生物,2025-07-04,13.88,0.36%,0.0267,5.33%,6.67%,13.86,14.59,13.12,14.15,13.13,3.59%
+sz300406,九强生物,2025-07-10,14.00,2.71%,0.0260,5.20%,6.51%,13.82,14.53,13.10,14.15,13.13,3.59%

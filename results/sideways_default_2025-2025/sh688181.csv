@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688181,八亿时空,2025-07-02,30.46,2.21%,0.0377,7.54%,9.43%,30.13,32.40,27.86,31.12,28.10,5.26%
+sh688181,八亿时空,2025-07-03,30.54,1.83%,0.0377,7.54%,9.43%,30.27,32.55,27.98,31.12,28.10,5.26%
+sh688181,八亿时空,2025-07-04,29.94,0.00%,0.0376,7.52%,9.40%,29.94,32.19,27.69,31.12,28.10,5.26%
+sh688181,八亿时空,2025-07-07,29.74,1.16%,0.0375,7.51%,9.38%,29.57,31.79,27.35,31.12,28.10,5.26%
+sh688181,八亿时空,2025-07-08,30.30,2.75%,0.0374,7.48%,9.35%,29.89,32.13,27.66,31.12,28.10,5.26%

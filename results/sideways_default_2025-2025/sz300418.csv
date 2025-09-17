@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300418,昆仑万维,2025-07-23,34.06,2.01%,0.0416,8.32%,10.41%,34.41,37.27,31.55,35.54,31.66,4.32%
+sz300418,昆仑万维,2025-07-29,34.95,2.70%,0.0416,8.32%,10.40%,34.49,37.36,31.62,35.77,31.66,4.27%
+sz300418,昆仑万维,2025-08-08,33.44,0.03%,0.0416,8.31%,10.39%,33.45,36.23,30.66,36.08,31.66,4.27%

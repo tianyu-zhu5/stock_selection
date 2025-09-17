@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301013,利和兴,2025-07-30,17.36,1.46%,0.0454,9.08%,11.35%,17.23,18.80,15.67,18.04,15.83,6.18%

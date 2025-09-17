@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600535,天士力,2025-03-31,15.11,2.37%,0.0178,3.56%,4.45%,14.93,15.47,14.40,15.42,14.56,2.93%

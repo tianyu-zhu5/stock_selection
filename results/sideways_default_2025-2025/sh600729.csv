@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600729,重庆百货,2025-08-06,28.86,0.86%,0.0297,5.94%,7.42%,28.98,30.71,27.26,30.41,27.30,2.38%

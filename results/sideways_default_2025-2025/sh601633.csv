@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601633,长城汽车,2025-03-11,25.03,0.28%,0.0222,4.44%,5.54%,25.07,26.18,23.95,25.93,24.57,4.64%
+sh601633,长城汽车,2025-06-06,22.47,2.09%,0.0216,4.31%,5.39%,22.71,23.69,21.73,23.66,22.46,2.52%
+sh601633,长城汽车,2025-06-09,22.59,1.78%,0.0215,4.31%,5.39%,22.80,23.78,21.81,23.66,22.46,2.52%

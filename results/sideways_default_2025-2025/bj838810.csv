@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj838810,春光智能,2025-09-09,17.41,2.74%,0.0674,13.48%,16.85%,17.66,20.03,15.28,18.68,15.53,10.02%

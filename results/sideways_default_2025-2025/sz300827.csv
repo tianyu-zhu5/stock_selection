@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300827,上能电气,2025-09-01,24.88,2.94%,0.0423,8.46%,10.57%,24.52,26.60,22.45,25.04,22.81,6.24%

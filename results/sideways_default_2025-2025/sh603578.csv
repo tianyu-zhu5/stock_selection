@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603578,三星新材,2025-08-27,13.92,1.83%,0.0279,5.58%,6.98%,14.05,14.83,13.27,14.70,13.32,6.37%

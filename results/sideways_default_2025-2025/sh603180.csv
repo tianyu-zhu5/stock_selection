@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603180,金牌家居,2025-03-11,19.50,0.52%,0.0237,4.75%,5.93%,19.45,20.37,18.53,20.31,18.86,4.14%

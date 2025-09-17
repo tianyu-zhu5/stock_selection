@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz001387,雪祺电气,2025-04-02,13.74,0.58%,0.0329,6.58%,8.23%,13.78,14.69,12.87,14.60,13.41,3.46%

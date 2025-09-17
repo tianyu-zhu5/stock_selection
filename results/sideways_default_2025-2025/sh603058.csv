@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603058,永吉股份,2025-03-18,9.03,2.48%,0.0335,6.71%,8.38%,9.14,9.76,8.53,9.75,8.74,4.40%
+sh603058,永吉股份,2025-03-19,9.19,0.22%,0.0335,6.71%,8.39%,9.20,9.82,8.58,9.75,8.74,4.40%

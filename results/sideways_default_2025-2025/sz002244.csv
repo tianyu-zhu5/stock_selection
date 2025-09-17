@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002244,滨江集团,2025-09-03,10.25,1.49%,0.0265,5.31%,6.63%,10.18,10.71,9.64,10.71,9.64,5.76%

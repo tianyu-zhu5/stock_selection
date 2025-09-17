@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603281,江瀚新材,2025-06-24,23.51,2.37%,0.0173,3.46%,4.33%,23.80,24.62,22.97,24.08,23.09,1.75%

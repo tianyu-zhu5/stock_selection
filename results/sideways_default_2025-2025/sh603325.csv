@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603325,博隆技术,2025-06-27,89.89,0.78%,0.0240,4.79%,5.99%,90.25,94.57,85.92,94.00,87.22,2.86%
+sh603325,博隆技术,2025-06-30,90.29,1.12%,0.0239,4.79%,5.99%,89.79,94.09,85.49,94.00,87.22,2.86%
+sh603325,博隆技术,2025-07-08,90.00,2.39%,0.0238,4.75%,5.94%,91.10,95.43,86.77,93.25,87.22,2.86%
+sh603325,博隆技术,2025-07-09,89.30,2.62%,0.0237,4.75%,5.93%,90.50,94.79,86.21,93.25,87.22,2.86%
+sh603325,博隆技术,2025-07-10,89.89,1.52%,0.0237,4.74%,5.93%,90.59,94.88,86.29,93.25,87.22,2.86%

@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603885,吉祥航空,2025-08-28,12.54,2.79%,0.0221,4.42%,5.53%,12.72,13.28,12.16,13.11,12.24,2.78%
+sh603885,吉祥航空,2025-08-29,12.60,2.78%,0.0221,4.42%,5.53%,12.78,13.35,12.21,13.11,12.24,2.78%
+sh603885,吉祥航空,2025-09-05,12.73,0.47%,0.0221,4.42%,5.53%,12.76,13.32,12.20,13.11,12.23,2.78%

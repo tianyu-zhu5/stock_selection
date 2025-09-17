@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603739,蔚蓝生物,2025-06-18,13.24,0.46%,0.0311,6.21%,7.76%,13.21,14.03,12.39,13.99,12.44,5.18%
+sh603739,蔚蓝生物,2025-07-09,13.34,1.60%,0.0304,6.09%,7.61%,13.23,14.04,12.43,13.99,12.76,4.42%
+sh603739,蔚蓝生物,2025-07-10,13.39,2.33%,0.0304,6.09%,7.61%,13.55,14.38,12.72,13.99,12.76,4.42%

@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002557,洽洽食品,2025-03-27,26.58,2.92%,0.0216,4.32%,5.40%,26.98,28.15,25.81,27.82,25.83,4.10%
+sz002557,洽洽食品,2025-04-02,26.39,2.19%,0.0216,4.32%,5.40%,26.69,27.84,25.53,27.82,25.83,4.10%
+sz002557,洽洽食品,2025-04-03,26.60,2.39%,0.0216,4.32%,5.40%,26.93,28.09,25.76,27.82,25.83,4.10%

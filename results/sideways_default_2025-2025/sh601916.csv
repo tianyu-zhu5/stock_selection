@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh601916,浙商银行,2025-03-14,2.89,2.85%,0.0123,2.46%,3.08%,2.85,2.92,2.78,2.91,2.78,1.79%
+sh601916,浙商银行,2025-03-18,2.91,2.46%,0.0123,2.46%,3.07%,2.88,2.95,2.80,2.91,2.82,1.79%
+sh601916,浙商银行,2025-03-19,2.93,2.81%,0.0123,2.46%,3.07%,2.89,2.96,2.82,2.93,2.82,1.76%
+sh601916,浙商银行,2025-03-28,2.95,2.79%,0.0123,2.45%,3.07%,2.91,2.98,2.84,2.96,2.84,1.37%
+sh601916,浙商银行,2025-04-01,2.93,1.74%,0.0123,2.45%,3.06%,2.91,2.98,2.83,2.96,2.84,1.37%

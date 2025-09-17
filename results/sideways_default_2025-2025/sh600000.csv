@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600000,浦发银行,2025-04-01,10.35,0.58%,0.0144,2.88%,3.60%,10.38,10.68,10.08,10.66,10.10,2.35%

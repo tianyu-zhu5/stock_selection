@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300811,铂科新材,2025-06-17,41.80,0.97%,0.0351,7.03%,8.79%,41.60,44.52,38.68,43.81,40.14,3.85%
+sz300811,铂科新材,2025-06-18,42.10,2.51%,0.0351,7.03%,8.79%,41.59,44.51,38.66,43.81,40.14,3.85%
+sz300811,铂科新材,2025-06-23,41.11,0.41%,0.0352,7.03%,8.79%,41.20,44.09,38.30,43.81,40.14,3.85%

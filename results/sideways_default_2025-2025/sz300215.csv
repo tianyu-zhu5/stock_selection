@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300215,电科院,2025-06-24,5.27,1.86%,0.0334,6.68%,8.35%,5.32,5.68,4.96,5.61,5.08,3.22%
+sz300215,电科院,2025-06-25,5.30,2.39%,0.0334,6.67%,8.34%,5.37,5.72,5.01,5.61,5.08,3.22%
+sz300215,电科院,2025-06-26,5.29,0.19%,0.0333,6.65%,8.32%,5.29,5.64,4.93,5.61,5.08,3.22%

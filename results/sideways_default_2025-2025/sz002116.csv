@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002116,中国海诚,2025-08-18,10.64,2.60%,0.0216,4.33%,5.41%,10.50,10.96,10.05,10.79,10.13,2.37%
+sz002116,中国海诚,2025-08-19,10.68,2.40%,0.0216,4.33%,5.41%,10.55,11.01,10.10,10.79,10.13,1.93%
+sz002116,中国海诚,2025-09-08,10.26,1.72%,0.0215,4.30%,5.38%,10.35,10.80,9.90,10.79,10.12,4.14%

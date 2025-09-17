@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300708,聚灿光电,2025-06-11,11.29,2.64%,0.0336,6.71%,8.39%,11.14,11.89,10.40,11.64,10.92,4.35%
+sz300708,聚灿光电,2025-06-12,11.31,0.98%,0.0336,6.71%,8.39%,11.25,12.01,10.50,11.64,10.92,4.35%
+sz300708,聚灿光电,2025-06-13,11.09,1.25%,0.0336,6.72%,8.39%,11.16,11.91,10.41,11.64,10.92,4.35%
+sz300708,聚灿光电,2025-06-16,11.16,1.45%,0.0336,6.71%,8.39%,11.08,11.82,10.34,11.64,10.92,4.35%
+sz300708,聚灿光电,2025-06-20,11.60,2.65%,0.0335,6.71%,8.39%,11.45,12.22,10.68,11.64,10.96,2.51%

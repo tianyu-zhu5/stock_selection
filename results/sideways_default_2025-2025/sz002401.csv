@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002401,中远海科,2025-06-23,15.19,1.81%,0.0287,5.75%,7.19%,15.05,15.92,14.19,15.79,14.20,5.26%

@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh688029,南微医学,2025-03-11,68.81,1.01%,0.0252,5.03%,6.29%,68.47,71.91,65.02,70.78,65.02,4.97%
+sh688029,南微医学,2025-03-18,67.54,0.18%,0.0248,4.96%,6.20%,67.60,70.95,64.25,70.78,66.40,4.97%
+sh688029,南微医学,2025-03-27,67.09,2.81%,0.0246,4.92%,6.15%,68.06,71.41,64.71,70.72,65.68,3.06%
+sh688029,南微医学,2025-04-01,67.80,1.09%,0.0247,4.93%,6.17%,68.17,71.54,64.81,70.72,65.68,3.40%

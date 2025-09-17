@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600629,华建集团,2025-06-19,8.36,1.30%,0.0361,7.23%,9.04%,8.41,9.02,7.81,8.99,8.08,7.39%
+sh600629,华建集团,2025-06-27,8.41,1.69%,0.0361,7.22%,9.03%,8.34,8.94,7.74,8.91,8.08,5.69%
+sh600629,华建集团,2025-07-01,8.47,2.29%,0.0361,7.22%,9.03%,8.38,8.98,7.77,8.91,8.08,5.69%
+sh600629,华建集团,2025-07-16,8.72,0.00%,0.0359,7.17%,8.96%,8.72,9.35,8.09,9.03,8.15,4.39%
+sh600629,华建集团,2025-07-17,8.70,1.52%,0.0359,7.17%,8.96%,8.63,9.25,8.02,9.03,8.15,4.39%

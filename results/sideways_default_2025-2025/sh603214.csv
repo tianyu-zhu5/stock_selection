@@ -1,0 +1,3 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603214,爱婴室,2025-07-23,19.27,2.03%,0.0375,7.50%,9.37%,19.47,20.93,18.01,20.62,18.24,3.55%
+sh603214,爱婴室,2025-07-24,19.50,0.76%,0.0375,7.50%,9.38%,19.57,21.04,18.11,20.62,18.24,3.55%

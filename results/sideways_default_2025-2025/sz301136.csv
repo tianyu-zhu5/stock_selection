@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301136,招标股份,2025-08-05,12.82,2.81%,0.0431,8.62%,10.78%,12.64,13.74,11.55,13.63,11.58,5.14%

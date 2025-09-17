@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301587,中瑞股份,2025-07-07,22.14,2.55%,0.0320,6.39%,7.99%,21.87,23.26,20.47,22.80,20.87,5.08%
+sz301587,中瑞股份,2025-07-15,22.21,1.93%,0.0318,6.36%,7.95%,22.00,23.40,20.60,22.80,20.87,5.08%
+sz301587,中瑞股份,2025-07-16,22.34,2.81%,0.0317,6.34%,7.93%,22.04,23.43,20.64,22.80,20.87,5.08%
+sz301587,中瑞股份,2025-08-27,22.92,2.05%,0.0306,6.12%,7.65%,22.69,24.08,21.30,24.02,22.00,3.49%
+sz301587,中瑞股份,2025-09-01,22.94,1.96%,0.0305,6.11%,7.63%,22.72,24.11,21.33,24.02,22.21,3.49%

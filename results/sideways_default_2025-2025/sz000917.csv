@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz000917,电广传媒,2025-08-11,7.64,0.79%,0.0322,6.44%,8.05%,7.61,8.10,7.12,7.88,7.20,3.81%

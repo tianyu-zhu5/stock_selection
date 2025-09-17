@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300806,斯迪克,2025-07-16,16.59,2.60%,0.0408,8.15%,10.19%,16.38,17.72,15.04,16.72,15.06,5.60%

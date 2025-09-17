@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603948,建业股份,2025-08-26,21.92,0.14%,0.0268,5.36%,6.70%,21.91,23.08,20.73,22.88,20.91,6.05%

@@ -1,0 +1,6 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600396,华电辽能,2025-03-13,2.59,2.37%,0.0281,5.63%,7.03%,2.56,2.70,2.42,2.69,2.44,5.14%
+sh600396,华电辽能,2025-03-18,2.61,2.35%,0.0281,5.62%,7.03%,2.58,2.73,2.43,2.69,2.49,5.14%
+sh600396,华电辽能,2025-03-27,2.64,1.15%,0.0280,5.60%,7.00%,2.62,2.77,2.48,2.71,2.49,2.38%
+sh600396,华电辽能,2025-03-28,2.61,0.00%,0.0280,5.60%,7.00%,2.61,2.76,2.46,2.71,2.49,2.38%
+sh600396,华电辽能,2025-03-31,2.56,2.66%,0.0280,5.60%,7.00%,2.59,2.74,2.45,2.71,2.49,2.38%

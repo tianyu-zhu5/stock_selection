@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600345,长江通信,2025-07-04,25.05,2.62%,0.0354,7.07%,8.84%,24.73,26.48,22.98,26.25,23.20,5.72%
+sh600345,长江通信,2025-07-11,24.90,1.55%,0.0353,7.05%,8.82%,24.71,26.45,22.97,26.25,23.20,5.46%
+sh600345,长江通信,2025-07-14,24.80,2.06%,0.0352,7.04%,8.80%,24.55,26.28,22.82,26.25,23.20,4.44%
+sh600345,长江通信,2025-07-30,25.26,2.27%,0.0351,7.02%,8.78%,24.98,26.73,23.23,26.25,23.54,4.44%

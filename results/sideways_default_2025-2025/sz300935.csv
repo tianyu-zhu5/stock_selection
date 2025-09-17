@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300935,盈建科,2025-03-18,23.70,0.88%,0.0474,9.47%,11.84%,23.80,26.06,21.55,25.99,21.98,5.98%

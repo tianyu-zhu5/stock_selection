@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301008,宏昌科技,2025-07-25,22.86,1.55%,0.0416,8.33%,10.41%,23.04,24.96,21.12,23.61,21.20,4.48%

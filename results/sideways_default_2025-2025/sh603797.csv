@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh603797,联泰环保,2025-03-24,4.06,2.27%,0.0222,4.44%,5.56%,4.01,4.19,3.84,4.19,3.89,2.46%
+sh603797,联泰环保,2025-04-02,4.07,1.50%,0.0222,4.44%,5.55%,4.04,4.22,3.86,4.19,3.92,2.46%
+sh603797,联泰环保,2025-04-03,4.09,0.99%,0.0222,4.44%,5.55%,4.07,4.25,3.89,4.19,3.92,2.46%

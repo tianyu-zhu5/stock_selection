@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz300854,中兰环保,2025-08-12,17.36,0.75%,0.0323,6.47%,8.09%,17.30,18.41,16.18,18.37,16.37,7.12%

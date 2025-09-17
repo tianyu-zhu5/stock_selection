@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz000158,常山北明,2025-07-24,23.24,2.38%,0.0469,9.38%,11.72%,22.97,25.12,20.82,24.53,20.93,10.02%
+sz000158,常山北明,2025-07-30,22.90,1.17%,0.0469,9.38%,11.72%,23.04,25.19,20.88,24.53,20.93,10.02%
+sz000158,常山北明,2025-07-31,23.19,2.43%,0.0469,9.38%,11.72%,22.91,25.06,20.77,24.53,20.93,10.02%
+sz000158,常山北明,2025-08-01,22.82,0.44%,0.0465,9.30%,11.63%,22.77,24.89,20.65,24.53,20.93,10.02%

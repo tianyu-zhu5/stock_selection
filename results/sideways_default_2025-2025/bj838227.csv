@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+bj838227,美登科技,2025-06-13,63.19,1.59%,0.0633,12.66%,15.83%,62.70,70.64,54.75,66.50,58.21,11.00%
+bj838227,美登科技,2025-09-05,67.40,2.94%,0.0657,13.14%,16.42%,68.42,77.41,59.43,75.13,64.00,8.92%
+bj838227,美登科技,2025-09-09,68.55,1.90%,0.0657,13.14%,16.42%,69.22,78.31,60.12,75.13,64.00,8.92%

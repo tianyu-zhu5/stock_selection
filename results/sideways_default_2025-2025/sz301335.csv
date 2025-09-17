@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz301335,天元宠物,2025-08-20,33.58,0.59%,0.0457,9.14%,11.43%,33.68,36.76,30.60,35.54,31.31,3.47%
+sz301335,天元宠物,2025-08-21,34.35,1.30%,0.0457,9.15%,11.43%,34.13,37.25,31.01,35.54,31.31,3.47%
+sz301335,天元宠物,2025-08-27,33.66,0.30%,0.0459,9.18%,11.48%,33.71,36.80,30.62,35.03,31.31,4.60%
+sz301335,天元宠物,2025-09-03,33.70,0.91%,0.0462,9.24%,11.55%,33.86,36.98,30.73,36.65,31.31,4.83%

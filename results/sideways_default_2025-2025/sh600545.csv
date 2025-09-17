@@ -1,0 +1,5 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sh600545,卓郎智能,2025-06-13,2.19,1.86%,0.0396,7.92%,9.90%,2.17,2.34,2.00,2.31,2.00,4.76%
+sh600545,卓郎智能,2025-07-01,2.24,1.82%,0.0391,7.82%,9.77%,2.22,2.39,2.05,2.31,2.07,4.76%
+sh600545,卓郎智能,2025-07-02,2.25,1.35%,0.0390,7.80%,9.75%,2.24,2.41,2.06,2.31,2.07,3.62%
+sh600545,卓郎智能,2025-07-04,2.22,0.45%,0.0388,7.76%,9.70%,2.23,2.40,2.05,2.31,2.07,3.62%

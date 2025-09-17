@@ -1,0 +1,4 @@
+﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
+sz002753,永东股份,2025-03-24,6.51,1.88%,0.0237,4.74%,5.92%,6.45,6.76,6.14,6.72,6.20,2.05%
+sz002753,永东股份,2025-08-21,7.31,2.09%,0.0198,3.96%,4.95%,7.23,7.52,6.95,7.51,6.97,3.52%
+sz002753,永东股份,2025-08-25,7.23,0.14%,0.0198,3.96%,4.95%,7.22,7.51,6.94,7.51,6.97,3.52%
