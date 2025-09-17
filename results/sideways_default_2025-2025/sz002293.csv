@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002293,罗莱生活,2025-08-11,8.63,2.04%,0.0217,4.35%,5.44%,8.72,9.10,8.34,9.06,8.45,3.43%
-sz002293,罗莱生活,2025-08-12,8.61,2.71%,0.0217,4.34%,5.43%,8.73,9.11,8.35,9.06,8.45,3.43%
-sz002293,罗莱生活,2025-08-21,8.72,0.23%,0.0217,4.34%,5.42%,8.73,9.11,8.35,9.06,8.45,3.43%
-sz002293,罗莱生活,2025-08-22,8.63,1.26%,0.0217,4.34%,5.42%,8.69,9.06,8.31,9.06,8.45,3.43%
-sz002293,罗莱生活,2025-08-25,8.71,0.00%,0.0217,4.34%,5.42%,8.71,9.09,8.33,9.06,8.45,3.43%

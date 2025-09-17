@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002687,乔治白,2025-04-03,4.48,0.45%,0.0221,4.42%,5.53%,4.47,4.67,4.27,4.66,4.35,3.25%
-sz002687,乔治白,2025-08-25,4.78,2.14%,0.0204,4.07%,5.09%,4.73,4.92,4.54,4.91,4.66,2.45%

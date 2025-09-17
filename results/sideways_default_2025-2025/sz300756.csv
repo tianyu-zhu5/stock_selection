@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300756,金马游乐,2025-03-31,17.05,2.46%,0.0338,6.77%,8.46%,16.84,17.98,15.71,17.90,16.29,4.66%

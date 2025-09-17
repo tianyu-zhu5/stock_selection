@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000800,一汽解放,2025-03-18,8.07,0.88%,0.0174,3.47%,4.34%,8.04,8.31,7.76,8.31,7.83,3.76%
-sz000800,一汽解放,2025-03-19,8.14,2.26%,0.0171,3.42%,4.28%,8.05,8.33,7.77,8.31,7.83,1.97%
-sz000800,一汽解放,2025-03-20,8.16,2.38%,0.0170,3.41%,4.26%,8.06,8.34,7.79,8.31,7.83,1.97%

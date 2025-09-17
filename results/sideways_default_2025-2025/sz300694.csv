@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300694,蠡湖股份,2025-09-05,13.55,2.94%,0.0429,8.58%,10.73%,13.76,14.94,12.57,13.96,12.76,5.04%
-sz300694,蠡湖股份,2025-09-08,13.90,1.61%,0.0429,8.58%,10.72%,13.79,14.97,12.61,13.90,12.76,5.04%
-sz300694,蠡湖股份,2025-09-09,13.90,1.09%,0.0429,8.58%,10.72%,13.82,15.01,12.64,13.90,12.76,5.04%

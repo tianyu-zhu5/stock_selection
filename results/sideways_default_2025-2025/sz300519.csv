@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300519,新光药业,2025-03-13,13.28,2.95%,0.0359,7.18%,8.97%,13.09,14.03,12.15,13.80,12.37,4.26%

@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600691,阳煤化工,2025-03-17,2.14,2.88%,0.0297,5.94%,7.43%,2.11,2.24,1.98,2.22,2.03,4.33%
-sh600691,阳煤化工,2025-03-18,2.14,1.38%,0.0297,5.93%,7.41%,2.16,2.28,2.03,2.22,2.03,4.33%
-sh600691,阳煤化工,2025-08-13,2.45,0.00%,0.0295,5.90%,7.37%,2.45,2.59,2.31,2.58,2.34,5.77%
-sh600691,阳煤化工,2025-08-25,2.49,2.05%,0.0294,5.88%,7.35%,2.46,2.61,2.32,2.58,2.34,4.20%
-sh600691,阳煤化工,2025-08-27,2.45,0.41%,0.0294,5.89%,7.36%,2.46,2.60,2.31,2.58,2.34,4.20%

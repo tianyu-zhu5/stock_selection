@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz001332,锡装股份,2025-08-26,38.27,2.35%,0.0264,5.28%,6.60%,37.83,39.83,35.83,39.82,36.44,3.14%

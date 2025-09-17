@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002663,普邦股份,2025-03-18,1.86,2.62%,0.0301,6.03%,7.53%,1.89,2.00,1.77,1.95,1.79,4.95%
-sz002663,普邦股份,2025-08-28,1.87,2.09%,0.0301,6.03%,7.53%,1.89,2.00,1.78,1.97,1.79,4.28%
-sz002663,普邦股份,2025-08-29,1.86,2.11%,0.0301,6.03%,7.53%,1.88,1.99,1.77,1.97,1.79,4.28%

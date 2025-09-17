@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh605018,长华集团,2025-08-22,13.07,2.59%,0.0346,6.91%,8.64%,12.91,13.80,12.01,13.50,12.15,5.25%

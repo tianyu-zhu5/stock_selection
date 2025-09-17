@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002985,北摩高科,2025-06-23,27.00,0.33%,0.0253,5.05%,6.32%,26.95,28.32,25.59,28.21,26.15,4.40%
-sz002985,北摩高科,2025-06-24,27.16,1.12%,0.0253,5.05%,6.32%,27.01,28.37,25.65,28.21,26.15,4.40%

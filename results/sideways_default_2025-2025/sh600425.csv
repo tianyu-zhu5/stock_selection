@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600425,青松建化,2025-03-11,3.78,0.00%,0.0185,3.71%,4.64%,3.78,3.92,3.64,3.85,3.65,2.46%
-sh600425,青松建化,2025-03-12,3.76,0.00%,0.0185,3.70%,4.63%,3.76,3.90,3.62,3.85,3.65,2.46%
-sh600425,青松建化,2025-03-13,3.78,1.89%,0.0184,3.67%,4.59%,3.75,3.88,3.61,3.85,3.65,2.46%
-sh600425,青松建化,2025-07-01,3.67,2.39%,0.0187,3.74%,4.67%,3.71,3.85,3.58,3.83,3.58,3.27%

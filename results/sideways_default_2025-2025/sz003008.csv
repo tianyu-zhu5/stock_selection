@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz003008,开普检测,2025-06-18,20.46,1.84%,0.0256,5.12%,6.39%,20.27,21.31,19.24,21.20,20.02,2.56%
-sz003008,开普检测,2025-06-24,20.77,2.52%,0.0230,4.61%,5.76%,20.52,21.46,19.57,21.20,19.85,3.17%
-sz003008,开普检测,2025-06-25,21.01,2.89%,0.0222,4.44%,5.54%,20.72,21.63,19.80,21.20,19.85,3.17%

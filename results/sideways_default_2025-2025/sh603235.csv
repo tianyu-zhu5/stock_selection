@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603235,天新药业,2025-03-21,26.74,2.77%,0.0194,3.89%,4.86%,26.38,27.41,25.35,26.97,25.72,2.68%
-sh603235,天新药业,2025-04-08,26.70,0.26%,0.0198,3.95%,4.94%,26.73,27.79,25.68,27.64,25.72,2.72%
-sh603235,天新药业,2025-04-09,26.85,0.71%,0.0198,3.95%,4.94%,26.76,27.81,25.70,27.64,25.72,2.72%

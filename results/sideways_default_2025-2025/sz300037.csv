@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300037,新宙邦,2025-08-05,33.75,2.82%,0.0289,5.78%,7.22%,34.24,36.22,32.26,35.61,33.00,4.35%
-sz300037,新宙邦,2025-08-06,34.69,0.26%,0.0289,5.79%,7.23%,34.73,36.74,32.73,35.61,33.00,4.35%
-sz300037,新宙邦,2025-08-07,35.08,1.74%,0.0289,5.79%,7.23%,34.78,36.79,32.77,35.61,33.00,4.35%
-sz300037,新宙邦,2025-08-08,34.96,1.19%,0.0289,5.79%,7.23%,34.75,36.77,32.74,35.61,33.00,4.35%

@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002649,博彦科技,2025-08-29,15.19,1.61%,0.0323,6.45%,8.07%,15.07,16.04,14.10,15.70,14.40,3.10%
-sz002649,博彦科技,2025-09-01,15.51,2.72%,0.0322,6.45%,8.06%,15.30,16.29,14.32,15.70,14.40,2.57%

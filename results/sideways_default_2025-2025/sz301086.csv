@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301086,鸿富瀚,2025-06-20,43.20,0.64%,0.0392,7.84%,9.80%,43.34,46.74,39.94,46.44,40.49,7.15%
-sz301086,鸿富瀚,2025-07-03,45.39,1.95%,0.0386,7.72%,9.65%,44.95,48.43,41.48,46.44,42.55,7.15%
-sz301086,鸿富瀚,2025-07-04,44.66,2.48%,0.0385,7.71%,9.64%,44.12,47.52,40.72,46.44,42.55,7.15%
-sz301086,鸿富瀚,2025-07-07,44.74,0.68%,0.0385,7.71%,9.63%,44.59,48.03,41.15,46.44,42.55,7.15%
-sz301086,鸿富瀚,2025-07-16,46.20,2.21%,0.0382,7.64%,9.55%,45.70,49.19,42.21,46.87,42.55,3.11%

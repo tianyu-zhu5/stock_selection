@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600161,天坛生物,2025-03-25,20.23,2.51%,0.0208,4.16%,5.20%,20.49,21.34,19.64,21.26,19.74,2.07%
-sh600161,天坛生物,2025-03-31,20.28,2.78%,0.0208,4.16%,5.20%,20.57,21.43,19.71,21.26,19.74,2.07%

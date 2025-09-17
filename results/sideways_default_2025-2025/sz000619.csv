@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000619,海螺新材,2025-07-14,6.25,2.80%,0.0346,6.93%,8.66%,6.17,6.59,5.74,6.31,5.78,3.68%
-sz000619,海螺新材,2025-07-15,6.13,0.99%,0.0347,6.93%,8.66%,6.10,6.52,5.68,6.31,5.78,3.68%
-sz000619,海螺新材,2025-07-16,6.20,1.97%,0.0346,6.91%,8.64%,6.14,6.56,5.72,6.31,5.78,3.68%
-sz000619,海螺新材,2025-07-17,6.21,2.48%,0.0345,6.91%,8.64%,6.13,6.56,5.71,6.31,5.78,3.68%

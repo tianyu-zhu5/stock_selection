@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000598,兴蓉环境,2025-06-25,7.33,2.23%,0.0192,3.83%,4.79%,7.25,7.53,6.97,7.52,7.06,2.81%
-sz000598,兴蓉环境,2025-06-26,7.31,1.11%,0.0191,3.82%,4.78%,7.27,7.55,6.99,7.52,7.06,2.81%
-sz000598,兴蓉环境,2025-07-04,7.36,1.94%,0.0191,3.83%,4.78%,7.29,7.57,7.01,7.52,7.14,2.81%
-sz000598,兴蓉环境,2025-07-08,7.44,2.34%,0.0191,3.83%,4.78%,7.36,7.64,7.07,7.52,7.14,2.81%
-sz000598,兴蓉环境,2025-07-25,7.44,1.78%,0.0186,3.72%,4.65%,7.38,7.65,7.10,7.61,7.14,2.81%

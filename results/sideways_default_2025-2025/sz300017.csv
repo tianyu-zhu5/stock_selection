@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300017,网宿科技,2025-07-21,10.70,0.75%,0.0387,7.73%,9.67%,10.66,11.48,9.84,10.78,9.89,3.11%
-sz300017,网宿科技,2025-07-22,10.60,0.66%,0.0387,7.73%,9.67%,10.56,11.38,9.75,10.78,9.89,3.11%
-sz300017,网宿科技,2025-07-23,10.68,2.40%,0.0387,7.73%,9.67%,10.55,11.37,9.74,10.78,9.89,3.11%

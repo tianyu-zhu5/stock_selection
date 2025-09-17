@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj835207,众诚科技,2025-08-04,31.28,2.79%,0.0750,15.00%,18.74%,30.86,35.48,26.23,31.28,27.41,6.43%
-bj835207,众诚科技,2025-08-05,30.18,2.90%,0.0748,14.97%,18.71%,29.75,34.21,25.30,31.28,27.41,6.43%
-bj835207,众诚科技,2025-08-19,31.23,1.40%,0.0749,14.98%,18.73%,31.02,35.66,26.37,33.44,27.58,8.77%
-bj835207,众诚科技,2025-08-21,30.81,2.53%,0.0749,14.97%,18.72%,30.43,34.99,25.87,33.44,27.58,8.77%

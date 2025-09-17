@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688008,澜起科技,2025-07-02,80.26,1.83%,0.0342,6.85%,8.56%,79.54,84.99,74.09,83.89,75.84,3.70%
-sh688008,澜起科技,2025-07-07,80.26,2.18%,0.0342,6.84%,8.55%,79.41,84.84,73.97,83.89,75.84,3.70%
-sh688008,澜起科技,2025-07-09,81.00,2.11%,0.0343,6.85%,8.57%,80.16,85.66,74.67,83.89,75.84,3.70%
-sh688008,澜起科技,2025-08-01,82.19,2.03%,0.0342,6.85%,8.56%,83.04,88.73,77.35,87.21,78.01,3.42%
-sh688008,澜起科技,2025-08-04,84.16,2.87%,0.0339,6.78%,8.47%,82.98,88.61,77.36,87.21,78.01,3.42%

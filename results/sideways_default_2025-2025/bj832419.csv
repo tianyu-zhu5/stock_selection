@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj832419,路斯股份,2025-08-20,23.55,1.07%,0.0454,9.07%,11.34%,23.43,25.55,21.30,24.94,21.31,4.44%
-bj832419,路斯股份,2025-09-05,21.59,2.88%,0.0457,9.14%,11.43%,21.91,23.91,19.91,23.62,20.28,5.95%

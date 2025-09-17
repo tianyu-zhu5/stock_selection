@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603383,顶点软件,2025-06-12,39.28,2.65%,0.0345,6.90%,8.62%,39.81,42.56,37.07,42.43,38.11,5.71%

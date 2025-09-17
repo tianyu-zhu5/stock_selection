@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300483,首华燃气,2025-03-13,8.29,2.47%,0.0368,7.35%,9.19%,8.39,9.01,7.78,8.74,8.06,4.95%
-sz300483,首华燃气,2025-08-18,11.73,2.82%,0.0399,7.98%,9.98%,11.90,12.85,10.95,12.07,11.02,6.25%
-sz300483,首华燃气,2025-08-20,11.95,0.42%,0.0399,7.98%,9.98%,11.93,12.88,10.97,11.95,11.02,6.25%

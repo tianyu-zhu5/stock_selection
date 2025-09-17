@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002722,物产金轮,2025-07-09,15.96,1.01%,0.0296,5.93%,7.41%,15.88,16.82,14.94,16.32,15.15,5.39%
-sz002722,物产金轮,2025-07-10,16.16,1.64%,0.0296,5.93%,7.41%,16.03,16.98,15.08,16.32,15.15,5.39%
-sz002722,物产金轮,2025-07-15,16.10,2.81%,0.0296,5.93%,7.41%,15.88,16.82,14.94,16.49,15.15,3.89%

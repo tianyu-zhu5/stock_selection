@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002356,赫美集团,2025-07-03,3.05,0.33%,0.0303,6.05%,7.57%,3.04,3.23,2.86,3.17,2.92,4.28%
-sz002356,赫美集团,2025-07-04,2.99,0.00%,0.0302,6.04%,7.54%,2.99,3.17,2.81,3.17,2.92,4.28%
-sz002356,赫美集团,2025-07-07,3.00,2.60%,0.0301,6.03%,7.54%,3.04,3.22,2.86,3.17,2.92,4.28%
-sz002356,赫美集团,2025-07-08,3.05,0.66%,0.0301,6.03%,7.54%,3.04,3.22,2.86,3.17,2.92,4.28%

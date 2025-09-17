@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301083,百胜智能,2025-07-07,15.57,1.37%,0.0342,6.85%,8.56%,15.46,16.52,14.41,16.08,14.78,4.08%
-sz301083,百胜智能,2025-07-15,15.68,2.89%,0.0334,6.68%,8.35%,15.46,16.49,14.43,16.08,14.78,4.08%
-sz301083,百胜智能,2025-07-31,16.01,2.43%,0.0327,6.53%,8.16%,15.82,16.85,14.79,16.52,14.79,7.99%

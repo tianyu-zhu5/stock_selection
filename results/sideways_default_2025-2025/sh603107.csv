@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603107,上海汽配,2025-06-24,15.16,2.70%,0.0234,4.67%,5.84%,15.37,16.09,14.65,16.08,14.80,2.66%
-sh603107,上海汽配,2025-06-26,15.50,0.13%,0.0234,4.68%,5.85%,15.49,16.21,14.77,16.08,14.80,2.66%

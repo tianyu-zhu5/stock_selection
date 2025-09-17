@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603182,嘉华股份,2025-06-16,13.19,1.93%,0.0204,4.09%,5.11%,13.06,13.60,12.53,13.47,12.60,3.77%
-sh603182,嘉华股份,2025-06-17,13.22,1.69%,0.0204,4.09%,5.11%,13.11,13.65,12.57,13.47,12.60,2.78%
-sh603182,嘉华股份,2025-06-27,13.24,2.24%,0.0201,4.02%,5.03%,13.09,13.62,12.57,13.47,12.69,2.78%

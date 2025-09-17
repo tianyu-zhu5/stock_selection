@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300219,鸿利智汇,2025-06-13,6.19,1.98%,0.0323,6.46%,8.08%,6.13,6.53,5.73,6.47,6.01,2.61%
-sz300219,鸿利智汇,2025-06-19,6.30,2.11%,0.0321,6.42%,8.03%,6.23,6.64,5.83,6.47,6.07,2.61%
-sz300219,鸿利智汇,2025-06-20,6.27,0.97%,0.0321,6.42%,8.03%,6.24,6.64,5.84,6.47,6.07,2.61%
-sz300219,鸿利智汇,2025-06-23,6.45,2.87%,0.0321,6.43%,8.03%,6.36,6.77,5.95,6.47,6.07,3.70%

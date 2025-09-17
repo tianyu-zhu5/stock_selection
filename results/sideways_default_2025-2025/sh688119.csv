@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688119,中钢洛耐,2025-04-02,3.71,2.37%,0.0240,4.79%,5.99%,3.75,3.94,3.57,3.93,3.62,3.89%

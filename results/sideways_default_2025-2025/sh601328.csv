@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601328,交通银行,2025-03-17,7.23,0.55%,0.0148,2.95%,3.69%,7.25,7.46,7.04,7.44,7.10,2.49%
-sh601328,交通银行,2025-03-18,7.22,1.90%,0.0147,2.94%,3.68%,7.29,7.50,7.08,7.44,7.10,2.49%
-sh601328,交通银行,2025-03-21,7.21,0.96%,0.0147,2.94%,3.68%,7.25,7.46,7.03,7.44,7.10,2.49%
-sh601328,交通银行,2025-03-28,7.36,2.65%,0.0148,2.96%,3.70%,7.27,7.48,7.05,7.44,7.10,2.62%
-sh601328,交通银行,2025-06-12,7.72,2.12%,0.0151,3.02%,3.78%,7.64,7.87,7.41,7.77,7.41,2.30%

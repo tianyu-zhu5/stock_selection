@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300693,盛弘股份,2025-07-10,29.95,0.07%,0.0386,7.73%,9.66%,29.94,32.25,27.63,31.31,27.69,6.13%

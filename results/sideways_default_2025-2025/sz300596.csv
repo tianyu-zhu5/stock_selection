@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300596,利安隆,2025-07-14,28.84,2.34%,0.0292,5.85%,7.31%,29.19,30.89,27.48,29.92,27.57,3.24%
-sz300596,利安隆,2025-07-17,28.58,1.31%,0.0292,5.83%,7.29%,28.77,30.45,27.09,29.19,27.57,3.24%
-sz300596,利安隆,2025-07-18,28.74,1.07%,0.0291,5.83%,7.28%,28.89,30.58,27.21,29.19,27.57,3.24%
-sz300596,利安隆,2025-07-21,29.03,2.07%,0.0291,5.82%,7.28%,28.73,30.41,27.06,29.19,27.57,3.24%

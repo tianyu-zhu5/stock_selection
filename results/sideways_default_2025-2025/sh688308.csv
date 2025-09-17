@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688308,欧科亿,2025-06-20,17.38,2.96%,0.0313,6.27%,7.83%,17.13,18.20,16.06,18.12,16.35,3.82%
-sh688308,欧科亿,2025-06-23,17.49,2.34%,0.0313,6.27%,7.83%,17.29,18.37,16.21,18.12,16.35,3.82%
-sh688308,欧科亿,2025-07-03,18.40,2.51%,0.0313,6.26%,7.82%,18.17,19.31,17.04,18.80,17.31,4.65%
-sh688308,欧科亿,2025-07-07,18.40,2.05%,0.0310,6.20%,7.75%,18.21,19.34,17.09,18.80,17.31,4.65%

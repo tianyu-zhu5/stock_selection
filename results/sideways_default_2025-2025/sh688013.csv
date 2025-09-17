@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688013,天臣医疗,2025-03-26,19.02,0.63%,0.0268,5.35%,6.69%,18.96,19.97,17.95,19.96,18.43,4.01%
-sh688013,天臣医疗,2025-03-27,18.98,1.81%,0.0268,5.35%,6.69%,19.16,20.18,18.13,19.96,18.43,4.01%

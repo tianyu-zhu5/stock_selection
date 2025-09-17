@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601700,风范股份,2025-09-05,4.84,0.62%,0.0226,4.51%,5.64%,4.86,5.07,4.64,5.06,4.64,4.42%

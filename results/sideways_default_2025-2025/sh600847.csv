@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600847,万里股份,2025-09-05,11.42,2.88%,0.0313,6.25%,7.82%,11.26,11.96,10.56,11.87,10.57,6.16%

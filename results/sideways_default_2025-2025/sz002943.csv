@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002943,宇晶股份,2025-07-21,26.52,2.99%,0.0288,5.77%,7.21%,26.13,27.64,24.63,27.34,25.06,3.62%
-sz002943,宇晶股份,2025-07-22,26.36,1.58%,0.0288,5.77%,7.21%,26.16,27.66,24.65,27.34,25.06,3.62%
-sz002943,宇晶股份,2025-07-23,26.08,1.09%,0.0287,5.74%,7.17%,25.94,27.43,24.45,27.34,25.06,3.62%
-sz002943,宇晶股份,2025-07-24,26.10,0.38%,0.0287,5.73%,7.17%,26.05,27.54,24.56,27.34,25.06,3.62%

@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002146,荣盛发展,2025-06-10,1.40,2.78%,0.0359,7.19%,8.98%,1.42,1.52,1.32,1.52,1.36,7.80%
-sz002146,荣盛发展,2025-09-01,1.47,2.80%,0.0344,6.87%,8.59%,1.45,1.55,1.35,1.54,1.39,6.21%

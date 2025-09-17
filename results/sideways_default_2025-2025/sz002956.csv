@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002956,西麦食品,2025-03-25,16.13,1.65%,0.0275,5.49%,6.87%,16.27,17.16,15.37,17.11,15.41,6.74%

@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688315,诺禾致源,2025-06-11,14.01,0.57%,0.0376,7.52%,9.40%,13.97,15.02,12.92,14.70,13.40,3.70%
-sh688315,诺禾致源,2025-06-12,14.05,1.01%,0.0376,7.52%,9.40%,13.98,15.03,12.93,14.70,13.40,3.70%
-sh688315,诺禾致源,2025-06-25,13.69,1.08%,0.0374,7.47%,9.34%,13.77,14.79,12.74,14.70,12.86,4.01%
-sh688315,诺禾致源,2025-06-26,13.58,1.45%,0.0373,7.47%,9.33%,13.68,14.70,12.66,14.70,12.86,4.01%
-sh688315,诺禾致源,2025-06-27,13.73,2.14%,0.0373,7.46%,9.33%,13.88,14.92,12.84,14.70,12.86,4.01%

@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300852,四会富仕,2025-07-21,31.77,0.22%,0.0353,7.06%,8.82%,31.73,33.97,29.50,33.13,29.53,5.76%
-sz300852,四会富仕,2025-07-22,31.25,1.26%,0.0353,7.06%,8.82%,31.05,33.25,28.86,33.13,29.53,5.76%
-sz300852,四会富仕,2025-07-24,31.13,0.91%,0.0352,7.05%,8.81%,30.99,33.17,28.81,33.13,29.53,5.76%

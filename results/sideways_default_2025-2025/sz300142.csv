@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300142,沃森生物,2025-06-06,10.37,0.96%,0.0310,6.20%,7.74%,10.42,11.07,9.77,10.98,9.89,3.78%
-sz300142,沃森生物,2025-06-16,10.15,2.68%,0.0311,6.22%,7.77%,10.29,10.93,9.65,10.79,9.89,3.95%
-sz300142,沃森生物,2025-06-19,10.44,0.48%,0.0314,6.27%,7.84%,10.41,11.07,9.76,10.88,9.89,6.67%

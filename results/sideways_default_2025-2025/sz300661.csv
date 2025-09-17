@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300661,圣邦股份,2025-08-19,75.48,2.82%,0.0401,8.03%,10.04%,74.44,80.42,68.47,77.20,68.89,5.52%

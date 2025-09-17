@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600933,爱柯迪,2025-07-23,16.13,2.74%,0.0314,6.28%,7.84%,15.91,16.91,14.92,16.28,14.94,3.38%

@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000931,中关村,2025-08-25,5.61,1.81%,0.0244,4.87%,6.09%,5.56,5.83,5.29,5.74,5.43,2.80%
-sz000931,中关村,2025-08-27,5.53,0.18%,0.0244,4.88%,6.10%,5.54,5.81,5.26,5.74,5.43,2.80%

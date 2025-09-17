@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600563,法拉电子,2025-06-23,102.80,0.30%,0.0263,5.26%,6.57%,102.64,108.04,97.25,107.63,100.55,3.81%
-sh600563,法拉电子,2025-06-24,105.50,0.62%,0.0263,5.27%,6.58%,105.17,110.71,99.64,107.63,100.55,3.81%
-sh600563,法拉电子,2025-06-25,107.30,2.77%,0.0263,5.27%,6.59%,105.85,111.43,100.28,107.63,100.55,3.81%
-sh600563,法拉电子,2025-06-26,106.26,1.59%,0.0262,5.23%,6.54%,105.43,110.95,99.91,107.63,100.55,3.81%

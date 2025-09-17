@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300685,艾德生物,2025-06-06,20.89,1.90%,0.0272,5.43%,6.79%,20.70,21.82,19.57,21.20,19.88,2.58%

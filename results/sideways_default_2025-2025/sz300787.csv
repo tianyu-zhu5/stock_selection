@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300787,海能实业,2025-03-24,13.03,0.23%,0.0409,8.17%,10.22%,13.02,14.08,11.95,14.03,12.36,4.69%
-sz300787,海能实业,2025-03-25,13.29,2.55%,0.0409,8.18%,10.22%,13.12,14.20,12.05,14.03,12.36,4.69%
-sz300787,海能实业,2025-04-03,13.33,1.52%,0.0409,8.19%,10.23%,13.23,14.31,12.15,14.03,12.75,4.69%

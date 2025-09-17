@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj834062,科润智控,2025-07-04,10.48,1.75%,0.0406,8.11%,10.14%,10.39,11.23,9.55,11.15,9.95,6.90%

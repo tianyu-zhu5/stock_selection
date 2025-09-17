@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603801,志邦家居,2025-09-05,9.98,2.73%,0.0289,5.77%,7.22%,10.12,10.70,9.54,10.40,9.86,2.81%
-sh603801,志邦家居,2025-09-08,10.13,0.59%,0.0288,5.76%,7.20%,10.16,10.75,9.57,10.40,9.86,2.81%
-sh603801,志邦家居,2025-09-09,10.15,0.88%,0.0288,5.76%,7.20%,10.20,10.78,9.61,10.40,9.86,2.81%

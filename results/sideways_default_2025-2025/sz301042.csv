@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301042,安联锐视,2025-08-22,41.82,1.65%,0.0308,6.15%,7.69%,41.48,44.03,38.93,43.43,39.01,3.49%
-sz301042,安联锐视,2025-09-03,40.70,1.29%,0.0309,6.19%,7.74%,40.97,43.50,38.43,42.20,38.82,3.96%
-sz301042,安联锐视,2025-09-09,40.95,2.63%,0.0308,6.16%,7.69%,40.42,42.91,37.94,42.20,38.82,3.96%

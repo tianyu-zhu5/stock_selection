@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688536,思瑞浦,2025-08-08,140.25,2.61%,0.0431,8.63%,10.79%,138.47,150.41,126.52,149.78,128.88,5.34%

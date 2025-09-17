@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688012,中微公司,2025-07-16,178.29,1.04%,0.0323,6.46%,8.07%,177.37,188.82,165.92,184.50,165.98,4.71%
-sh688012,中微公司,2025-07-17,178.18,1.47%,0.0323,6.45%,8.06%,176.89,188.30,165.48,184.50,165.98,4.71%

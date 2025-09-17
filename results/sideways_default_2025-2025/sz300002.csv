@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300002,神州泰岳,2025-06-09,11.17,2.29%,0.0359,7.19%,8.98%,11.04,11.84,10.25,11.75,10.48,5.30%
-sz300002,神州泰岳,2025-06-10,10.96,2.14%,0.0359,7.18%,8.98%,11.08,11.88,10.28,11.75,10.48,5.30%
-sz300002,神州泰岳,2025-06-11,11.18,0.36%,0.0359,7.18%,8.98%,11.20,12.00,10.40,11.75,10.48,5.30%
-sz300002,神州泰岳,2025-06-24,11.09,2.72%,0.0359,7.18%,8.97%,11.25,12.05,10.44,11.73,10.48,5.30%
-sz300002,神州泰岳,2025-06-26,11.18,2.10%,0.0359,7.17%,8.97%,11.06,11.86,10.27,11.73,10.48,5.30%

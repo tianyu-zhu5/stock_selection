@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600612,老凤祥,2025-03-11,51.05,2.20%,0.0242,4.85%,6.06%,51.62,54.13,49.12,53.19,49.48,4.19%
-sh600612,老凤祥,2025-03-12,52.40,2.54%,0.0243,4.86%,6.08%,51.75,54.27,49.23,53.19,49.48,4.19%
-sh600612,老凤祥,2025-08-25,48.44,2.79%,0.0233,4.66%,5.83%,49.13,51.43,46.84,50.54,46.99,1.73%
-sh600612,老凤祥,2025-08-26,48.07,2.99%,0.0233,4.65%,5.82%,48.81,51.08,46.54,50.54,46.99,1.73%

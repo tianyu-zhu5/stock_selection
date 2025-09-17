@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301287,康力源,2025-08-12,42.85,0.47%,0.0428,8.56%,10.70%,42.75,46.41,39.09,44.63,39.26,6.39%
-sz301287,康力源,2025-08-29,40.74,2.47%,0.0431,8.61%,10.77%,41.26,44.81,37.70,44.63,39.89,6.39%
-sz301287,康力源,2025-09-05,41.71,1.04%,0.0431,8.63%,10.78%,41.50,45.07,37.92,44.63,39.19,6.24%

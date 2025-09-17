@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300498,温氏股份,2025-03-24,16.50,2.61%,0.0206,4.13%,5.16%,16.29,16.96,15.62,16.96,15.85,3.07%

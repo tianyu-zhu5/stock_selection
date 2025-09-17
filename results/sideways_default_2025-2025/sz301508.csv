@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301508,中机认检,2025-06-20,31.63,1.38%,0.0331,6.61%,8.26%,31.41,33.49,29.34,33.21,30.50,4.15%
-sz301508,中机认检,2025-06-23,32.05,2.46%,0.0331,6.61%,8.27%,31.66,33.76,29.57,33.21,30.50,4.15%
-sz301508,中机认检,2025-07-07,33.32,2.78%,0.0326,6.51%,8.14%,32.87,35.01,30.73,33.80,31.43,4.15%
-sz301508,中机认检,2025-09-02,34.16,1.04%,0.0316,6.31%,7.89%,33.98,36.13,31.84,35.93,33.52,2.72%
-sz301508,中机认检,2025-09-08,33.58,1.29%,0.0315,6.31%,7.89%,33.80,35.93,31.67,35.93,32.79,3.82%

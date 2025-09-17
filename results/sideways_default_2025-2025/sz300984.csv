@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300984,金沃股份,2025-07-24,57.09,2.29%,0.0528,10.55%,13.19%,57.76,63.85,51.67,61.31,51.80,11.09%
-sz300984,金沃股份,2025-07-25,56.55,0.44%,0.0527,10.55%,13.18%,56.42,62.38,50.47,61.31,51.80,11.09%
-sz300984,金沃股份,2025-07-28,56.90,0.80%,0.0527,10.54%,13.18%,56.67,62.65,50.70,61.31,51.80,11.09%
-sz300984,金沃股份,2025-07-29,56.94,0.19%,0.0527,10.54%,13.17%,56.99,63.00,50.99,61.31,51.80,11.09%

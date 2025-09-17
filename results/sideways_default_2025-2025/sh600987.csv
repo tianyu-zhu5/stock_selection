@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600987,航民股份,2025-03-11,6.88,0.43%,0.0186,3.72%,4.66%,6.89,7.15,6.64,7.12,6.66,2.80%
-sh600987,航民股份,2025-07-31,7.11,2.87%,0.0158,3.15%,3.94%,7.21,7.44,6.99,7.39,7.03,2.22%
-sh600987,航民股份,2025-08-01,7.16,1.65%,0.0157,3.14%,3.93%,7.22,7.45,6.99,7.39,7.03,2.22%
-sh600987,航民股份,2025-08-04,7.21,0.00%,0.0157,3.13%,3.92%,7.21,7.44,6.98,7.39,7.03,2.22%
-sh600987,航民股份,2025-09-05,7.42,2.77%,0.0152,3.05%,3.81%,7.32,7.54,7.10,7.48,7.11,2.15%

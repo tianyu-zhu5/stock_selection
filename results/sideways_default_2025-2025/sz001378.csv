@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz001378,德冠新材,2025-07-02,22.19,2.92%,0.0214,4.28%,5.35%,21.88,22.81,20.94,22.49,21.24,1.96%
-sz001378,德冠新材,2025-07-03,22.25,1.60%,0.0214,4.28%,5.35%,22.07,23.02,21.13,22.49,21.24,1.96%
-sz001378,德冠新材,2025-07-04,22.04,1.01%,0.0212,4.24%,5.30%,21.93,22.86,21.00,22.49,21.24,1.90%
-sz001378,德冠新材,2025-07-07,22.31,1.73%,0.0212,4.24%,5.30%,22.12,23.06,21.18,22.49,21.24,1.90%
-sz001378,德冠新材,2025-09-09,22.97,0.22%,0.0198,3.95%,4.94%,22.95,23.85,22.04,23.72,22.23,2.31%

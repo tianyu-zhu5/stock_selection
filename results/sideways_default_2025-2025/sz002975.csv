@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002975,博杰股份,2025-07-02,33.12,0.94%,0.0346,6.93%,8.66%,32.97,35.25,30.68,34.18,30.93,8.53%

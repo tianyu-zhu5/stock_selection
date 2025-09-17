@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688349,三一重能,2025-06-17,23.93,1.66%,0.0246,4.92%,6.15%,23.73,24.90,22.57,24.32,22.66,3.58%
-sh688349,三一重能,2025-07-09,24.17,0.58%,0.0243,4.85%,6.06%,24.10,25.27,22.93,25.26,23.09,5.69%
-sh688349,三一重能,2025-07-10,24.47,2.82%,0.0242,4.85%,6.06%,24.13,25.31,22.96,25.26,23.09,5.69%

@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300321,同大股份,2025-08-05,30.10,2.70%,0.0346,6.92%,8.65%,29.70,31.76,27.65,31.57,28.05,4.42%

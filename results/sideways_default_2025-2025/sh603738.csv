@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603738,泰晶科技,2025-06-10,13.85,1.02%,0.0267,5.34%,6.68%,13.78,14.52,13.04,14.35,13.28,5.48%
-sh603738,泰晶科技,2025-06-16,13.88,0.22%,0.0266,5.33%,6.66%,13.87,14.60,13.13,14.35,13.28,2.71%
-sh603738,泰晶科技,2025-06-17,13.84,0.00%,0.0266,5.32%,6.64%,13.84,14.58,13.10,14.35,13.28,2.71%
-sh603738,泰晶科技,2025-06-18,13.99,0.50%,0.0266,5.32%,6.65%,13.96,14.70,13.21,14.35,13.28,2.71%

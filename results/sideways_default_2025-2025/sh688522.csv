@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688522,纳睿雷达,2025-08-27,47.83,1.36%,0.0396,7.93%,9.91%,48.16,51.98,44.34,49.31,44.74,4.25%
-sh688522,纳睿雷达,2025-08-29,48.88,1.60%,0.0393,7.86%,9.83%,48.50,52.31,44.68,49.31,44.74,4.25%
-sh688522,纳睿雷达,2025-09-02,47.75,0.52%,0.0394,7.87%,9.84%,47.88,51.64,44.11,49.44,44.74,4.25%

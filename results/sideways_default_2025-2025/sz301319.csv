@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301319,唯特偶,2025-03-24,32.32,2.12%,0.0376,7.52%,9.40%,31.98,34.39,29.58,34.35,29.88,4.60%
-sz301319,唯特偶,2025-03-25,32.15,0.85%,0.0376,7.52%,9.40%,32.02,34.42,29.61,34.35,29.88,4.60%
-sz301319,唯特偶,2025-08-27,30.42,3.00%,0.0430,8.60%,10.75%,30.89,33.55,28.23,32.55,28.25,5.56%
-sz301319,唯特偶,2025-08-29,29.85,1.09%,0.0430,8.60%,10.75%,30.02,32.60,27.43,32.55,28.25,5.56%

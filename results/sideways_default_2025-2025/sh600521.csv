@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600521,华海药业,2025-03-24,15.72,2.14%,0.0213,4.27%,5.34%,15.55,16.22,14.89,15.99,14.92,4.37%

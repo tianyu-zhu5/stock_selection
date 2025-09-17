@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688173,希荻微,2025-07-18,13.92,2.65%,0.0407,8.15%,10.18%,13.74,14.86,12.62,13.96,12.91,6.55%
-sh688173,希荻微,2025-07-21,14.02,2.94%,0.0406,8.12%,10.15%,13.82,14.94,12.70,14.02,12.91,4.59%

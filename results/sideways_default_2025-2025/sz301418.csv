@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301418,协昌科技,2025-04-02,33.97,0.21%,0.0345,6.90%,8.62%,33.94,36.28,31.59,36.23,33.08,4.42%
-sz301418,协昌科技,2025-04-03,33.90,0.00%,0.0345,6.89%,8.62%,33.90,36.24,31.56,36.23,33.08,4.42%
-sz301418,协昌科技,2025-08-25,38.40,2.37%,0.0268,5.36%,6.70%,37.95,39.99,35.92,38.57,36.50,2.80%
-sz301418,协昌科技,2025-09-04,38.00,2.59%,0.0261,5.23%,6.53%,37.52,39.48,35.56,39.48,36.68,2.20%

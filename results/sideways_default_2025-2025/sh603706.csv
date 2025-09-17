@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603706,东方环宇,2025-03-24,18.22,0.05%,0.0282,5.64%,7.05%,18.23,19.25,17.20,18.79,17.36,2.83%
-sh603706,东方环宇,2025-03-25,18.37,2.63%,0.0282,5.63%,7.04%,18.13,19.16,17.11,18.79,17.36,3.16%
-sh603706,东方环宇,2025-03-31,17.94,0.39%,0.0282,5.64%,7.05%,17.91,18.91,16.90,18.79,17.36,3.16%

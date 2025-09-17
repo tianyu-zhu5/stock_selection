@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603628,清源股份,2025-03-24,12.77,1.27%,0.0304,6.08%,7.60%,12.69,13.46,11.92,13.26,12.08,2.74%
-sh603628,清源股份,2025-03-25,12.81,2.48%,0.0304,6.08%,7.60%,12.66,13.42,11.89,13.26,12.08,2.74%
-sh603628,清源股份,2025-04-02,12.80,1.43%,0.0305,6.10%,7.62%,12.71,13.48,11.94,13.26,12.46,2.82%
-sh603628,清源股份,2025-04-03,12.84,0.31%,0.0305,6.09%,7.62%,12.82,13.60,12.04,13.26,12.46,2.82%
-sh603628,清源股份,2025-06-13,11.69,2.81%,0.0262,5.23%,6.54%,11.53,12.13,10.93,12.13,11.10,3.31%

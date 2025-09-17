@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600159,大龙地产,2025-03-11,2.44,2.95%,0.0326,6.52%,8.15%,2.41,2.56,2.25,2.55,2.27,4.62%
-sh600159,大龙地产,2025-03-12,2.43,2.53%,0.0321,6.42%,8.02%,2.40,2.55,2.25,2.55,2.27,4.62%
-sh600159,大龙地产,2025-03-13,2.42,1.26%,0.0320,6.41%,8.01%,2.41,2.56,2.25,2.55,2.27,4.62%
-sh600159,大龙地产,2025-03-25,2.38,1.65%,0.0316,6.33%,7.91%,2.40,2.55,2.25,2.55,2.31,4.42%
-sh600159,大龙地产,2025-09-09,2.84,0.70%,0.0262,5.24%,6.55%,2.85,3.00,2.70,2.99,2.71,5.10%

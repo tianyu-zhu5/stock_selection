@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600158,中体产业,2025-04-02,8.22,2.75%,0.0219,4.37%,5.46%,8.11,8.46,7.76,8.34,7.77,5.31%

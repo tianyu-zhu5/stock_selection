@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj873339,恒太照明,2025-07-22,11.32,2.41%,0.0441,8.83%,11.03%,11.46,12.47,10.45,12.09,10.55,4.93%
-bj873339,恒太照明,2025-08-20,10.82,1.99%,0.0439,8.77%,10.96%,10.93,11.89,9.97,11.32,10.01,4.21%
-bj873339,恒太照明,2025-09-09,10.80,0.28%,0.0440,8.81%,11.01%,10.82,11.77,9.86,11.32,10.01,4.68%

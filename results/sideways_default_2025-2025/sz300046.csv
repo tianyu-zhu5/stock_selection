@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300046,台基股份,2025-06-11,31.26,0.70%,0.0581,11.63%,14.53%,31.37,35.02,27.72,32.52,29.66,10.49%
-sz300046,台基股份,2025-06-12,31.80,0.35%,0.0576,11.52%,14.40%,31.75,35.40,28.09,32.52,29.66,6.34%

@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688702,盛科通信-U,2025-07-11,60.19,0.50%,0.0430,8.60%,10.75%,60.04,65.20,54.88,65.11,55.45,7.15%
-sh688702,盛科通信-U,2025-07-14,61.03,1.58%,0.0429,8.58%,10.73%,60.55,65.75,55.36,65.11,55.45,7.15%

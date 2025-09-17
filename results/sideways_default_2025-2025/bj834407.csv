@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj834407,驰诚股份,2025-06-18,23.46,0.13%,0.0692,13.83%,17.29%,23.48,26.72,20.23,26.17,20.40,7.40%

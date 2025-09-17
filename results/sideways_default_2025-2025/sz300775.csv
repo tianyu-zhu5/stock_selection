@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300775,三角防务,2025-06-19,25.09,2.64%,0.0356,7.12%,8.90%,25.43,27.24,23.62,27.01,23.83,4.59%
-sz300775,三角防务,2025-07-09,25.92,1.21%,0.0356,7.11%,8.89%,25.77,27.60,23.93,26.86,23.99,4.18%
-sz300775,三角防务,2025-08-22,27.34,1.79%,0.0345,6.91%,8.64%,27.10,28.97,25.23,28.36,25.92,6.23%
-sz300775,三角防务,2025-08-25,27.61,2.87%,0.0345,6.90%,8.62%,27.23,29.10,25.35,28.36,25.92,6.23%
-sz300775,三角防务,2025-09-01,26.91,2.83%,0.0345,6.90%,8.63%,26.54,28.37,24.71,28.36,25.92,6.23%

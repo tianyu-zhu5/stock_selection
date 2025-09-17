@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688578,艾力斯,2025-05-27,85.97,2.09%,0.0319,6.38%,7.97%,85.09,90.52,79.66,90.27,80.71,5.10%
-sh688578,艾力斯,2025-07-24,96.18,0.61%,0.0318,6.36%,7.95%,95.89,101.99,89.79,99.48,91.75,6.22%
-sh688578,艾力斯,2025-07-25,96.16,1.88%,0.0318,6.36%,7.95%,97.08,103.25,90.91,99.48,91.75,4.32%
-sh688578,艾力斯,2025-08-01,98.48,2.58%,0.0319,6.39%,7.98%,97.24,103.45,91.03,101.91,91.75,5.09%

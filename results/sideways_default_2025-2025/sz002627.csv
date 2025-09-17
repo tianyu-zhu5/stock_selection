@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002627,三峡旅游,2025-07-21,5.46,2.63%,0.0212,4.24%,5.30%,5.39,5.62,5.16,5.61,5.21,2.97%
-sz002627,三峡旅游,2025-07-22,5.49,2.43%,0.0212,4.24%,5.30%,5.43,5.65,5.20,5.61,5.21,2.97%

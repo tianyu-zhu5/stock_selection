@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603615,茶花股份,2025-06-20,21.60,1.23%,0.0363,7.26%,9.07%,21.73,23.31,20.16,21.89,20.18,4.85%

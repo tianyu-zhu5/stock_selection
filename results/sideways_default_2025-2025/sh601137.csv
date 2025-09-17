@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601137,博威合金,2025-06-12,17.66,0.90%,0.0278,5.55%,6.94%,17.74,18.73,16.75,18.60,16.76,3.13%

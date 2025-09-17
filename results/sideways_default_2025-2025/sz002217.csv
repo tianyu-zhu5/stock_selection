@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002217,合力泰,2025-06-12,2.17,0.93%,0.0290,5.81%,7.26%,2.16,2.29,2.03,2.26,2.04,5.37%
-sz002217,合力泰,2025-06-16,2.15,0.46%,0.0288,5.75%,7.19%,2.16,2.28,2.03,2.26,2.04,5.37%

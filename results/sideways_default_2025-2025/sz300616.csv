@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300616,尚品宅配,2025-07-04,13.02,2.60%,0.0361,7.22%,9.03%,12.86,13.78,11.93,13.48,12.20,3.44%
-sz300616,尚品宅配,2025-07-07,13.26,2.24%,0.0360,7.21%,9.01%,13.12,14.06,12.17,13.48,12.20,3.44%

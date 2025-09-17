@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603322,超讯通信,2025-08-18,38.96,0.99%,0.0342,6.85%,8.56%,39.16,41.84,36.47,40.27,36.93,5.04%
-sh603322,超讯通信,2025-08-19,39.22,0.26%,0.0342,6.85%,8.56%,39.17,41.85,36.49,40.27,36.93,5.04%
-sh603322,超讯通信,2025-08-21,39.11,1.16%,0.0342,6.84%,8.55%,38.88,41.54,36.23,40.27,36.93,5.04%

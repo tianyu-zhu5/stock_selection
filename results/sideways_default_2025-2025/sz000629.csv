@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000629,钒钛股份,2025-06-09,2.57,1.91%,0.0223,4.46%,5.58%,2.59,2.71,2.48,2.71,2.50,4.48%
-sz000629,钒钛股份,2025-06-11,2.58,2.27%,0.0223,4.46%,5.58%,2.61,2.73,2.49,2.71,2.50,4.48%
-sz000629,钒钛股份,2025-06-27,2.55,0.78%,0.0221,4.42%,5.52%,2.56,2.67,2.45,2.67,2.48,2.73%

@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300412,迦南科技,2025-06-12,5.07,1.60%,0.0393,7.86%,9.82%,5.03,5.43,4.63,5.18,4.76,5.56%
-sz300412,迦南科技,2025-06-13,4.94,1.00%,0.0393,7.86%,9.83%,4.96,5.36,4.57,5.18,4.76,5.56%
-sz300412,迦南科技,2025-06-16,4.96,2.27%,0.0392,7.85%,9.81%,4.90,5.29,4.52,5.18,4.76,5.56%
-sz300412,迦南科技,2025-06-17,4.96,2.48%,0.0392,7.84%,9.80%,4.90,5.28,4.52,5.18,4.76,5.56%
-sz300412,迦南科技,2025-06-18,4.88,0.62%,0.0392,7.83%,9.79%,4.87,5.25,4.48,5.18,4.76,5.56%

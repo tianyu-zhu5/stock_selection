@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301390,经纬股份,2025-08-27,37.53,0.72%,0.0308,6.16%,7.71%,37.39,39.70,35.09,39.34,36.23,6.05%
-sz301390,经纬股份,2025-09-01,36.84,2.38%,0.0307,6.15%,7.69%,37.29,39.58,35.00,39.34,36.55,3.84%

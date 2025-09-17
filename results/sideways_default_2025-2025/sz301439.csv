@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301439,泓淋电力,2025-08-22,16.98,1.31%,0.0340,6.80%,8.50%,16.87,18.02,15.72,17.75,16.00,4.11%
-sz301439,泓淋电力,2025-08-25,17.01,2.53%,0.0340,6.80%,8.50%,16.80,17.94,15.66,17.75,16.00,4.11%
-sz301439,泓淋电力,2025-08-28,17.08,2.58%,0.0341,6.82%,8.52%,16.86,18.01,15.72,17.75,16.00,4.11%

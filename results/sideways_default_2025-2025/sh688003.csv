@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688003,天准科技,2025-08-01,47.79,1.04%,0.0443,8.85%,11.06%,47.55,51.75,43.34,50.46,43.41,4.28%

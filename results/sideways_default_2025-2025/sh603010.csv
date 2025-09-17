@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603010,万盛股份,2025-07-17,9.80,1.31%,0.0213,4.27%,5.34%,9.87,10.29,9.44,10.05,9.59,2.09%
-sh603010,万盛股份,2025-07-18,9.87,1.30%,0.0213,4.26%,5.33%,9.93,10.36,9.51,10.05,9.59,2.09%
-sh603010,万盛股份,2025-07-21,10.05,1.01%,0.0213,4.27%,5.33%,10.00,10.43,9.57,10.05,9.59,2.09%
-sh603010,万盛股份,2025-07-23,10.02,0.80%,0.0212,4.24%,5.30%,9.98,10.40,9.56,10.08,9.59,2.09%

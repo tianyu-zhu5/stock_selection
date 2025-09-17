@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601515,东峰集团,2025-04-03,3.19,1.85%,0.0353,7.05%,8.81%,3.22,3.45,2.99,3.44,3.08,5.35%

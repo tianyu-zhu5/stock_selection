@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000695,滨海能源,2025-09-02,12.72,0.16%,0.0399,7.98%,9.97%,12.73,13.75,11.71,12.86,11.75,3.79%
-sz000695,滨海能源,2025-09-05,12.70,0.40%,0.0397,7.94%,9.92%,12.68,13.68,11.67,12.86,11.75,4.39%
-sz000695,滨海能源,2025-09-08,12.74,2.91%,0.0395,7.91%,9.89%,12.56,13.55,11.57,12.86,11.75,4.39%

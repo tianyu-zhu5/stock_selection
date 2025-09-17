@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh605365,立达信,2025-07-09,14.78,1.23%,0.0214,4.28%,5.35%,14.69,15.32,14.06,15.28,14.49,3.26%
-sh605365,立达信,2025-07-10,14.88,2.20%,0.0214,4.28%,5.35%,14.72,15.35,14.09,15.28,14.49,3.26%
-sh605365,立达信,2025-07-11,14.91,0.13%,0.0214,4.28%,5.35%,14.90,15.54,14.26,15.28,14.49,3.26%
-sh605365,立达信,2025-07-15,15.06,0.20%,0.0215,4.30%,5.37%,15.07,15.72,14.43,15.42,14.49,2.80%

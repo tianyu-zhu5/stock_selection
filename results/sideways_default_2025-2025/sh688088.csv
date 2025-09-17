@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688088,虹软科技,2025-06-19,45.29,1.71%,0.0385,7.71%,9.64%,44.91,48.37,41.45,47.30,42.60,5.40%
-sh688088,虹软科技,2025-06-20,44.57,2.79%,0.0386,7.71%,9.64%,43.97,47.36,40.57,47.30,42.60,4.35%
-sh688088,虹软科技,2025-06-23,44.00,0.07%,0.0384,7.68%,9.61%,44.02,47.40,40.63,47.30,42.60,4.35%
-sh688088,虹软科技,2025-07-07,46.50,1.97%,0.0384,7.68%,9.60%,46.05,49.59,42.51,48.51,42.70,5.33%

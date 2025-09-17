@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603607,京华激光,2025-08-14,24.86,2.77%,0.0373,7.45%,9.32%,24.52,26.35,22.70,25.97,22.93,4.80%

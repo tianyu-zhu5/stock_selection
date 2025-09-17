@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002181,粤传媒,2025-08-21,7.14,0.85%,0.0409,8.18%,10.23%,7.11,7.69,6.53,7.57,6.71,7.68%
-sz002181,粤传媒,2025-08-22,7.18,0.42%,0.0409,8.18%,10.22%,7.20,7.78,6.61,7.57,6.71,7.68%
-sz002181,粤传媒,2025-08-28,7.20,2.56%,0.0409,8.19%,10.24%,7.11,7.69,6.53,7.57,6.71,7.68%
-sz002181,粤传媒,2025-08-29,7.23,1.77%,0.0409,8.19%,10.24%,7.29,7.89,6.70,7.57,6.71,7.68%
-sz002181,粤传媒,2025-09-02,7.12,2.06%,0.0410,8.20%,10.25%,7.20,7.79,6.60,7.57,6.71,7.68%

@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj834058,华洋赛车,2025-06-24,37.70,2.17%,0.0558,11.17%,13.96%,37.30,41.46,33.14,39.38,33.22,11.43%
-bj834058,华洋赛车,2025-07-14,37.55,0.62%,0.0556,11.12%,13.91%,37.44,41.60,33.27,40.91,34.60,8.08%
-bj834058,华洋赛车,2025-09-04,37.33,0.98%,0.0551,11.02%,13.78%,37.52,41.65,33.38,37.70,33.42,5.78%

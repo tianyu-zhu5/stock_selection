@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301038,深水规院,2025-03-11,17.68,0.17%,0.0369,7.38%,9.22%,17.70,19.00,16.39,18.89,17.11,4.98%
-sz301038,深水规院,2025-03-12,17.68,0.40%,0.0363,7.26%,9.07%,17.64,18.93,16.36,18.89,17.11,4.41%

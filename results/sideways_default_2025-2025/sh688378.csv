@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688378,奥来德,2025-06-11,19.13,0.95%,0.0424,8.48%,10.60%,19.04,20.65,17.43,19.70,17.68,5.98%
-sh688378,奥来德,2025-06-12,19.13,1.49%,0.0424,8.48%,10.60%,18.99,20.60,17.38,19.70,17.68,5.98%
-sh688378,奥来德,2025-06-13,18.73,0.97%,0.0424,8.48%,10.60%,18.64,20.22,17.06,19.70,17.68,5.98%

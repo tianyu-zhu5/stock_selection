@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300231,银信科技,2025-07-02,11.81,2.87%,0.0443,8.86%,11.07%,11.64,12.68,10.61,12.52,10.95,5.60%
-sz300231,银信科技,2025-07-03,11.71,1.12%,0.0443,8.86%,11.07%,11.64,12.68,10.61,12.52,10.95,5.60%
-sz300231,银信科技,2025-07-07,11.79,2.17%,0.0442,8.83%,11.04%,11.66,12.70,10.63,12.52,10.95,5.60%

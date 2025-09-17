@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300947,德必集团,2025-03-13,19.02,0.16%,0.0542,10.83%,13.54%,19.00,21.06,16.95,19.75,17.03,6.58%

@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601162,天风证券,2025-06-18,4.06,0.00%,0.0365,7.30%,9.13%,4.06,4.36,3.76,4.17,3.87,6.56%
-sh601162,天风证券,2025-06-19,3.96,2.22%,0.0364,7.29%,9.11%,4.00,4.30,3.71,4.17,3.87,4.25%
-sh601162,天风证券,2025-06-20,3.93,2.24%,0.0359,7.18%,8.97%,3.97,4.26,3.69,4.17,3.87,4.25%
-sh601162,天风证券,2025-06-23,3.96,0.75%,0.0359,7.18%,8.97%,3.98,4.26,3.69,4.17,3.87,4.25%

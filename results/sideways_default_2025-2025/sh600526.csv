@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600526,菲达环保,2025-06-25,4.73,1.87%,0.0201,4.01%,5.02%,4.78,4.97,4.58,4.93,4.59,2.40%
-sh600526,菲达环保,2025-06-27,4.77,1.27%,0.0200,4.01%,5.01%,4.74,4.93,4.55,4.93,4.59,2.40%
-sh600526,菲达环保,2025-06-30,4.80,2.35%,0.0200,4.01%,5.01%,4.75,4.94,4.55,4.93,4.59,2.40%

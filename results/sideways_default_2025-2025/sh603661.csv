@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603661,恒林股份,2025-08-26,30.07,1.21%,0.0201,4.03%,5.03%,29.89,31.09,28.69,30.66,28.95,4.37%
-sh603661,恒林股份,2025-08-27,29.30,2.43%,0.0202,4.04%,5.05%,29.66,30.86,28.47,30.66,28.95,4.37%
-sh603661,恒林股份,2025-08-28,30.30,2.78%,0.0203,4.06%,5.08%,29.89,31.10,28.68,30.66,28.95,4.37%

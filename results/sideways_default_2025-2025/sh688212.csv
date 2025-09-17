@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688212,澳华内镜,2025-03-17,41.63,1.22%,0.0320,6.40%,8.00%,41.38,44.03,38.73,44.02,39.94,6.07%
-sh688212,澳华内镜,2025-03-18,41.31,1.15%,0.0320,6.40%,8.00%,41.55,44.21,38.89,44.02,39.94,6.07%
-sh688212,澳华内镜,2025-03-19,41.94,1.60%,0.0319,6.39%,7.98%,41.61,44.27,38.95,44.02,39.94,6.07%
-sh688212,澳华内镜,2025-03-21,42.55,1.17%,0.0320,6.41%,8.01%,42.30,45.02,39.59,44.02,39.94,6.07%
-sh688212,澳华内镜,2025-03-24,42.50,2.58%,0.0318,6.35%,7.94%,41.97,44.63,39.30,44.02,39.94,6.07%

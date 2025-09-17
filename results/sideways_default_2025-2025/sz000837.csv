@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000837,秦川机床,2025-08-01,11.92,0.83%,0.0319,6.38%,7.97%,11.97,12.73,11.21,12.50,11.22,4.57%

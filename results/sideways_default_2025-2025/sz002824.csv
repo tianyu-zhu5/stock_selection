@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002824,和胜股份,2025-06-12,15.52,2.99%,0.0362,7.24%,9.05%,15.29,16.40,14.19,16.31,14.60,4.41%

@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300743,天地数码,2025-08-14,20.42,2.51%,0.0323,6.45%,8.07%,20.17,21.47,18.87,21.44,19.21,4.00%
-sz300743,天地数码,2025-08-18,20.43,1.95%,0.0320,6.41%,8.01%,20.23,21.53,18.94,21.44,19.21,4.00%

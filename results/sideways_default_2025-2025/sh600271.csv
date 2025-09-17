@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600271,航天信息,2025-08-18,9.38,2.85%,0.0194,3.89%,4.86%,9.25,9.61,8.89,9.49,9.00,3.62%
-sh600271,航天信息,2025-08-19,9.31,1.42%,0.0194,3.89%,4.86%,9.25,9.60,8.89,9.49,9.00,3.62%
-sh600271,航天信息,2025-08-20,9.34,0.86%,0.0194,3.88%,4.85%,9.30,9.66,8.94,9.49,9.00,3.62%

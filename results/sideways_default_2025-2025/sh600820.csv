@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600820,隧道股份,2025-06-10,6.13,1.49%,0.0157,3.15%,3.94%,6.08,6.28,5.89,6.25,5.90,2.69%
-sh600820,隧道股份,2025-06-11,6.18,3.00%,0.0158,3.15%,3.94%,6.09,6.28,5.90,6.25,5.90,2.69%
-sh600820,隧道股份,2025-06-20,6.09,0.66%,0.0157,3.15%,3.93%,6.07,6.26,5.88,6.25,5.90,2.69%
-sh600820,隧道股份,2025-06-24,6.13,1.32%,0.0157,3.14%,3.93%,6.09,6.28,5.90,6.25,5.90,2.69%

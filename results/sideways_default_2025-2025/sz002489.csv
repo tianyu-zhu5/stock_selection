@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002489,浙江永强,2025-08-04,3.70,2.63%,0.0271,5.41%,6.77%,3.75,3.95,3.55,3.87,3.55,4.59%
-sz002489,浙江永强,2025-08-07,3.69,0.54%,0.0270,5.40%,6.75%,3.70,3.90,3.50,3.87,3.55,4.59%
-sz002489,浙江永强,2025-08-08,3.68,0.81%,0.0270,5.40%,6.75%,3.70,3.89,3.50,3.87,3.55,4.59%
-sz002489,浙江永强,2025-08-11,3.71,0.00%,0.0270,5.40%,6.75%,3.71,3.91,3.51,3.87,3.55,4.59%

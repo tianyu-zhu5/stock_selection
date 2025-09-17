@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300293,蓝英装备,2025-06-09,21.01,1.50%,0.0439,8.77%,10.97%,20.86,22.68,19.03,22.31,20.00,8.95%
-sz300293,蓝英装备,2025-08-27,25.58,0.81%,0.0421,8.42%,10.53%,25.68,27.85,23.52,27.60,23.93,5.57%

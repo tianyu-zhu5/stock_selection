@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002568,百润股份,2025-08-20,25.80,1.78%,0.0293,5.86%,7.33%,25.58,27.07,24.08,26.19,24.11,4.05%
-sz002568,百润股份,2025-08-21,25.70,1.54%,0.0293,5.86%,7.33%,25.50,27.00,24.01,26.19,24.11,3.48%

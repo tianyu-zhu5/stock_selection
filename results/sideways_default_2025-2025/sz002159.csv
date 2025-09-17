@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002159,三特索道,2025-07-04,15.21,2.42%,0.0229,4.57%,5.72%,15.03,15.72,14.34,15.53,14.41,2.89%
-sz002159,三特索道,2025-08-22,15.83,2.86%,0.0222,4.44%,5.55%,15.61,16.30,14.92,16.18,15.21,5.06%
-sz002159,三特索道,2025-08-25,15.85,2.72%,0.0222,4.44%,5.55%,15.64,16.33,14.95,16.18,15.21,5.06%
-sz002159,三特索道,2025-08-26,15.84,2.59%,0.0222,4.43%,5.54%,15.64,16.33,14.95,16.18,15.21,5.06%

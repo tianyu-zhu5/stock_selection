@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688798,艾为电子,2025-07-16,66.29,0.82%,0.0375,7.50%,9.38%,66.56,71.56,61.57,69.38,61.76,4.52%
-sh688798,艾为电子,2025-07-17,66.57,0.55%,0.0375,7.50%,9.37%,66.75,71.76,61.75,69.38,61.76,4.52%
-sh688798,艾为电子,2025-07-18,66.57,2.26%,0.0374,7.47%,9.34%,65.83,70.75,60.92,69.38,61.76,4.52%

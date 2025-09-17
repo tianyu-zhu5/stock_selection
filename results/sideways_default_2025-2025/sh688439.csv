@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688439,振华风光,2025-07-11,55.27,0.05%,0.0335,6.70%,8.38%,55.28,58.99,51.58,58.25,51.75,4.04%
-sh688439,振华风光,2025-07-14,55.09,0.77%,0.0335,6.70%,8.37%,55.31,59.01,51.60,58.25,51.75,4.04%
-sh688439,振华风光,2025-07-17,54.75,0.42%,0.0333,6.67%,8.33%,54.64,58.28,50.99,58.25,51.75,4.04%

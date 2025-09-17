@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603339,四方科技,2025-07-03,12.02,2.12%,0.0279,5.57%,6.96%,11.89,12.56,11.23,12.10,11.40,2.64%
-sh603339,四方科技,2025-07-04,11.91,2.58%,0.0278,5.55%,6.94%,11.76,12.41,11.11,12.10,11.40,2.64%

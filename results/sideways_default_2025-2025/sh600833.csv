@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600833,第一医药,2025-04-01,12.88,0.16%,0.0228,4.56%,5.70%,12.87,13.46,12.28,13.41,12.33,3.88%
-sh600833,第一医药,2025-04-02,12.74,1.92%,0.0228,4.56%,5.70%,12.87,13.45,12.28,13.41,12.33,3.88%

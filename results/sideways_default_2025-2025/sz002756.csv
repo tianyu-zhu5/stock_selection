@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002756,永兴材料,2025-06-11,31.48,2.91%,0.0271,5.43%,6.78%,31.04,32.72,29.35,32.22,29.83,2.92%
-sz002756,永兴材料,2025-06-12,30.99,0.10%,0.0270,5.40%,6.75%,30.98,32.65,29.30,32.22,29.83,2.92%
-sz002756,永兴材料,2025-07-01,31.39,0.57%,0.0271,5.42%,6.77%,31.48,33.19,29.77,32.22,29.82,4.03%

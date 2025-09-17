@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688117,圣诺生物,2025-03-26,24.29,2.66%,0.0335,6.70%,8.37%,23.98,25.58,22.37,25.53,22.46,5.40%

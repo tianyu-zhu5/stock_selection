@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh605066,天正电气,2025-08-07,7.61,1.87%,0.0298,5.96%,7.45%,7.54,7.99,7.09,7.74,7.15,4.35%

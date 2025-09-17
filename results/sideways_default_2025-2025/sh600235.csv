@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600235,民丰特纸,2025-08-29,6.53,0.93%,0.0203,4.06%,5.07%,6.50,6.76,6.24,6.75,6.33,3.70%
-sh600235,民丰特纸,2025-09-01,6.51,0.62%,0.0202,4.05%,5.06%,6.49,6.75,6.23,6.75,6.33,3.70%
-sh600235,民丰特纸,2025-09-02,6.58,2.33%,0.0202,4.05%,5.06%,6.50,6.77,6.24,6.75,6.33,3.70%
-sh600235,民丰特纸,2025-09-05,6.55,0.61%,0.0203,4.06%,5.08%,6.53,6.80,6.26,6.75,6.33,3.70%
-sh600235,民丰特纸,2025-09-09,6.71,2.60%,0.0203,4.06%,5.08%,6.62,6.89,6.36,6.75,6.37,3.70%

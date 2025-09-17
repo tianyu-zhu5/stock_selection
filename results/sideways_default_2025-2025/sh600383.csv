@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600383,金地集团,2025-03-21,4.68,0.43%,0.0361,7.21%,9.02%,4.69,5.03,4.35,4.96,4.56,5.76%
-sh600383,金地集团,2025-03-26,4.65,0.00%,0.0359,7.17%,8.97%,4.65,4.98,4.32,4.96,4.54,5.76%
-sh600383,金地集团,2025-03-27,4.62,1.70%,0.0359,7.17%,8.97%,4.66,4.99,4.33,4.96,4.54,5.76%
-sh600383,金地集团,2025-04-03,4.67,0.85%,0.0360,7.19%,8.99%,4.69,5.03,4.35,4.96,4.48,5.76%

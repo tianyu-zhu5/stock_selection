@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002575,群兴玩具,2025-07-23,8.76,0.81%,0.0378,7.57%,9.46%,8.72,9.39,8.06,9.27,8.22,4.51%
-sz002575,群兴玩具,2025-07-24,8.75,2.10%,0.0378,7.56%,9.46%,8.66,9.32,8.00,9.27,8.22,4.51%

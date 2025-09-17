@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600153,建发股份,2025-04-15,10.12,0.20%,0.0223,4.46%,5.57%,10.11,10.56,9.66,10.50,9.74,3.63%

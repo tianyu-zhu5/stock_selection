@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz001256,炜冈科技,2025-07-22,21.85,2.34%,0.0318,6.36%,7.96%,21.60,22.97,20.23,22.57,20.28,4.84%
-sz001256,炜冈科技,2025-07-23,21.54,0.94%,0.0318,6.36%,7.95%,21.44,22.80,20.08,22.57,20.28,4.84%

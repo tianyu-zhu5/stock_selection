@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688268,华特气体,2025-07-21,50.50,2.81%,0.0296,5.91%,7.39%,49.81,52.75,46.87,50.99,46.94,4.32%

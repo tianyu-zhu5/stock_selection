@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601089,福元医药,2025-03-11,15.20,0.80%,0.0152,3.03%,3.79%,15.14,15.60,14.68,15.57,14.78,2.01%
-sh601089,福元医药,2025-03-12,15.26,1.87%,0.0150,3.00%,3.75%,15.12,15.57,14.67,15.57,14.78,1.51%
-sh601089,福元医药,2025-03-24,15.53,2.04%,0.0148,2.96%,3.70%,15.38,15.83,14.92,15.82,14.97,1.97%

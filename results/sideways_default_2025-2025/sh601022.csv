@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601022,宁波远洋,2025-03-11,7.90,2.46%,0.0248,4.96%,6.20%,7.80,8.19,7.42,8.02,7.46,2.53%
-sh601022,宁波远洋,2025-08-12,9.98,1.32%,0.0278,5.56%,6.95%,9.91,10.47,9.36,10.42,9.39,3.55%
-sh601022,宁波远洋,2025-08-25,9.75,2.50%,0.0277,5.55%,6.94%,9.88,10.42,9.33,10.41,9.50,3.55%
-sh601022,宁波远洋,2025-08-26,9.82,1.70%,0.0277,5.55%,6.93%,9.91,10.45,9.36,10.41,9.50,3.55%
-sh601022,宁波远洋,2025-09-02,9.88,0.70%,0.0278,5.56%,6.94%,9.91,10.47,9.36,10.41,9.50,3.55%

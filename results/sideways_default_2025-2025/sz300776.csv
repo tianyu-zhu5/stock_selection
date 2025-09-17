@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300776,帝尔激光,2025-03-20,63.22,1.54%,0.0367,7.34%,9.18%,62.74,67.35,58.13,67.10,58.29,6.83%
-sz300776,帝尔激光,2025-04-03,65.60,0.94%,0.0367,7.34%,9.18%,65.91,70.75,61.07,68.17,61.50,5.14%

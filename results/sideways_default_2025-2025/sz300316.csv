@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300316,晶盛机电,2025-06-25,26.94,2.71%,0.0326,6.52%,8.15%,27.32,29.10,25.53,28.97,25.82,3.22%
-sz300316,晶盛机电,2025-06-27,26.95,1.93%,0.0326,6.52%,8.15%,27.21,28.99,25.44,28.97,25.82,3.22%
-sz300316,晶盛机电,2025-06-30,27.15,0.98%,0.0326,6.52%,8.15%,27.29,29.06,25.51,28.97,25.82,3.22%
-sz300316,晶盛机电,2025-07-31,27.88,2.46%,0.0321,6.42%,8.02%,27.55,29.31,25.78,29.21,25.82,4.90%

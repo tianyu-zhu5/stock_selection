@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601088,中国神华,2025-06-16,39.04,1.06%,0.0160,3.21%,4.01%,39.25,40.51,37.99,40.40,38.00,2.25%
-sh601088,中国神华,2025-06-18,39.22,0.05%,0.0160,3.20%,3.99%,39.21,40.46,37.96,40.40,38.00,2.22%

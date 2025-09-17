@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601007,金陵饭店,2025-08-08,7.63,0.13%,0.0245,4.90%,6.12%,7.62,8.00,7.25,7.85,7.28,5.13%
-sh601007,金陵饭店,2025-08-11,7.69,2.95%,0.0245,4.90%,6.12%,7.58,7.95,7.21,7.85,7.28,5.13%
-sh601007,金陵饭店,2025-08-27,7.75,0.13%,0.0243,4.86%,6.08%,7.75,8.12,7.37,7.96,7.41,2.93%
-sh601007,金陵饭店,2025-08-28,7.80,1.96%,0.0243,4.86%,6.08%,7.72,8.10,7.35,7.96,7.41,2.93%

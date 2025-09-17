@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601528,瑞丰银行,2025-04-01,5.29,2.76%,0.0159,3.18%,3.97%,5.37,5.54,5.19,5.53,5.21,2.33%

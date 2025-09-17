@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002952,亚世光电,2025-03-13,21.67,0.91%,0.0406,8.13%,10.16%,21.77,23.54,20.00,23.14,20.07,5.16%
-sz002952,亚世光电,2025-08-21,21.53,2.18%,0.0380,7.61%,9.51%,21.77,23.43,20.11,22.58,20.42,3.20%
-sz002952,亚世光电,2025-08-26,21.44,1.56%,0.0370,7.40%,9.25%,21.61,23.21,20.01,22.17,20.42,3.20%
-sz002952,亚世光电,2025-08-28,21.14,1.49%,0.0359,7.19%,8.98%,21.30,22.83,19.77,21.60,20.42,3.20%

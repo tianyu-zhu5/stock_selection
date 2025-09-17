@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300657,弘信电子,2025-06-09,27.38,0.40%,0.0472,9.45%,11.81%,27.43,30.03,24.84,29.97,25.16,5.15%
-sz300657,弘信电子,2025-07-11,26.87,2.29%,0.0472,9.45%,11.81%,27.19,29.75,24.62,28.36,24.85,7.28%

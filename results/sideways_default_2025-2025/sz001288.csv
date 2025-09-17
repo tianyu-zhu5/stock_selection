@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz001288,运机集团,2025-07-17,20.16,2.61%,0.0334,6.68%,8.36%,20.43,21.80,19.06,21.05,19.50,6.85%
-sz001288,运机集团,2025-07-18,19.89,2.98%,0.0334,6.69%,8.36%,20.20,21.55,18.84,21.05,19.50,6.85%
-sz001288,运机集团,2025-07-24,20.51,2.57%,0.0337,6.74%,8.43%,20.78,22.18,19.38,21.75,19.60,6.85%
-sz001288,运机集团,2025-07-30,20.46,1.73%,0.0337,6.74%,8.42%,20.64,22.03,19.25,21.75,19.60,4.32%

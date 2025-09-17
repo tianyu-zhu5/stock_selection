@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002395,双象股份,2025-03-21,16.89,0.53%,0.0335,6.71%,8.39%,16.94,18.07,15.80,17.66,16.35,4.78%
-sz002395,双象股份,2025-03-24,17.23,0.12%,0.0336,6.71%,8.39%,17.22,18.38,16.06,17.66,16.35,4.78%
-sz002395,双象股份,2025-03-25,17.23,0.53%,0.0335,6.71%,8.38%,17.19,18.34,16.03,17.66,16.35,4.78%
-sz002395,双象股份,2025-03-31,17.21,0.86%,0.0337,6.74%,8.43%,17.29,18.45,16.12,18.28,16.35,4.78%

@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603071,物产环能,2025-03-31,12.63,0.24%,0.0173,3.46%,4.33%,12.64,13.08,12.21,12.98,12.25,2.42%
-sh603071,物产环能,2025-07-01,12.69,2.84%,0.0176,3.52%,4.40%,12.52,12.96,12.07,12.87,12.16,2.25%
-sh603071,物产环能,2025-07-02,12.76,2.90%,0.0175,3.49%,4.37%,12.58,13.02,12.14,12.87,12.16,2.25%

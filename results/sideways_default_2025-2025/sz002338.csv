@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002338,奥普光电,2025-07-14,45.55,2.54%,0.0331,6.63%,8.28%,44.98,47.97,42.00,47.90,42.30,4.95%

@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688112,鼎阳科技,2025-06-25,34.88,2.95%,0.0311,6.23%,7.78%,35.41,37.62,33.20,37.59,33.21,4.74%

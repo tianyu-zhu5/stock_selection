@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002531,天顺风能,2025-06-09,6.75,2.27%,0.0264,5.28%,6.60%,6.67,7.03,6.32,7.02,6.34,4.14%

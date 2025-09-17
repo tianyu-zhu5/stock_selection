@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh605488,福莱新材,2025-08-12,32.12,1.92%,0.0470,9.39%,11.74%,32.44,35.48,29.39,33.90,29.41,6.78%

@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh605208,永茂泰,2025-07-29,12.77,0.71%,0.0378,7.56%,9.45%,12.72,13.69,11.76,13.54,12.06,7.07%
-sh605208,永茂泰,2025-07-30,12.44,2.96%,0.0378,7.56%,9.46%,12.63,13.59,11.67,13.54,12.06,7.07%
-sh605208,永茂泰,2025-07-31,12.53,1.57%,0.0378,7.56%,9.46%,12.63,13.59,11.67,13.54,12.06,7.07%
-sh605208,永茂泰,2025-08-01,12.70,0.95%,0.0378,7.57%,9.46%,12.64,13.60,11.68,13.54,12.06,7.07%

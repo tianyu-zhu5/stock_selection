@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603038,华立股份,2025-07-11,14.39,2.18%,0.0403,8.05%,10.07%,14.55,15.72,13.38,15.19,13.52,3.14%
-sh603038,华立股份,2025-07-16,14.45,0.34%,0.0402,8.03%,10.04%,14.47,15.64,13.31,14.62,13.52,3.14%
-sh603038,华立股份,2025-07-17,14.57,2.25%,0.0402,8.03%,10.04%,14.41,15.57,13.25,14.62,13.52,3.14%
-sh603038,华立股份,2025-08-01,14.49,2.55%,0.0400,8.00%,10.00%,14.31,15.45,13.17,14.88,13.52,3.14%
-sh603038,华立股份,2025-08-18,14.45,2.77%,0.0398,7.96%,9.95%,14.25,15.39,13.12,14.90,14.06,3.00%

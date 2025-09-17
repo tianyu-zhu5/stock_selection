@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600578,京能电力,2025-03-13,3.41,1.49%,0.0173,3.46%,4.32%,3.38,3.50,3.27,3.46,3.27,2.56%
-sh600578,京能电力,2025-03-14,3.41,1.49%,0.0173,3.46%,4.32%,3.38,3.50,3.27,3.46,3.27,2.56%

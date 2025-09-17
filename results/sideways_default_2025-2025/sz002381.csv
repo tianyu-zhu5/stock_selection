@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002381,双箭股份,2025-06-23,6.56,0.91%,0.0198,3.96%,4.95%,6.59,6.85,6.33,6.81,6.39,2.27%
-sz002381,双箭股份,2025-06-24,6.69,2.14%,0.0198,3.96%,4.95%,6.62,6.88,6.36,6.81,6.39,2.27%
-sz002381,双箭股份,2025-06-25,6.71,2.60%,0.0197,3.95%,4.93%,6.62,6.89,6.36,6.81,6.39,2.27%
-sz002381,双箭股份,2025-07-04,6.75,1.81%,0.0194,3.88%,4.85%,6.69,6.95,6.43,6.82,6.45,2.27%
-sz002381,双箭股份,2025-07-15,6.73,1.82%,0.0193,3.85%,4.82%,6.67,6.93,6.41,6.87,6.45,2.27%

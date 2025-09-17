@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002829,星网宇达,2025-07-30,21.41,0.51%,0.0406,8.11%,10.14%,21.46,23.21,19.72,21.83,19.76,5.94%
-sz002829,星网宇达,2025-07-31,21.29,1.48%,0.0405,8.09%,10.11%,21.13,22.84,19.43,21.83,19.76,5.94%
-sz002829,星网宇达,2025-08-01,21.44,2.68%,0.0404,8.08%,10.10%,21.16,22.87,19.45,21.83,19.76,5.94%

@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600522,中天科技,2025-06-12,13.67,0.22%,0.0227,4.53%,5.67%,13.66,14.27,13.04,14.17,13.20,3.75%
-sh600522,中天科技,2025-06-16,13.77,2.91%,0.0227,4.53%,5.66%,13.57,14.19,12.96,14.17,13.20,3.75%
-sh600522,中天科技,2025-06-19,13.56,2.45%,0.0225,4.50%,5.63%,13.73,14.35,13.11,14.17,13.20,2.63%
-sh600522,中天科技,2025-08-01,14.02,1.96%,0.0217,4.33%,5.42%,13.88,14.49,13.28,14.46,13.50,3.03%

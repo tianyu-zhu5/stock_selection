@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300228,富瑞特装,2025-08-12,8.08,1.64%,0.0292,5.84%,7.30%,8.02,8.48,7.55,8.27,7.65,5.35%
-sz300228,富瑞特装,2025-08-14,7.95,0.25%,0.0291,5.83%,7.28%,7.96,8.42,7.50,8.20,7.65,3.85%
-sz300228,富瑞特装,2025-08-15,8.12,0.62%,0.0291,5.82%,7.28%,8.09,8.57,7.62,8.20,7.65,3.85%

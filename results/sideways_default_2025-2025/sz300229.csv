@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300229,拓尔思,2025-06-25,18.14,0.22%,0.0487,9.74%,12.17%,18.12,19.88,16.36,19.51,16.62,4.54%
-sz300229,拓尔思,2025-06-26,18.26,2.53%,0.0487,9.74%,12.17%,18.04,19.79,16.28,19.51,16.62,4.54%
-sz300229,拓尔思,2025-06-30,18.44,1.15%,0.0487,9.73%,12.17%,18.34,20.12,16.55,19.51,16.62,4.54%

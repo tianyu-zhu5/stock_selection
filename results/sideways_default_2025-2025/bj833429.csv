@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj833429,康比特,2025-08-21,23.33,0.30%,0.0481,9.62%,12.03%,23.30,25.54,21.05,24.16,21.33,9.38%
-bj833429,康比特,2025-08-22,23.16,0.90%,0.0480,9.61%,12.01%,23.27,25.50,21.03,24.16,21.33,9.38%

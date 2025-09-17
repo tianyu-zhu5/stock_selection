@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000514,渝 开 发,2025-03-12,4.07,0.25%,0.0350,7.01%,8.76%,4.06,4.35,3.78,4.32,3.92,7.20%
-sz000514,渝 开 发,2025-03-20,4.16,2.46%,0.0350,7.01%,8.76%,4.11,4.40,3.82,4.32,3.92,3.77%
-sz000514,渝 开 发,2025-03-21,4.15,1.47%,0.0350,7.01%,8.76%,4.12,4.41,3.83,4.32,3.92,3.77%
-sz000514,渝 开 发,2025-03-24,4.04,1.22%,0.0350,7.00%,8.75%,4.06,4.35,3.78,4.32,3.92,3.77%
-sz000514,渝 开 发,2025-03-25,4.04,1.46%,0.0349,6.98%,8.72%,4.07,4.35,3.79,4.32,3.92,3.77%

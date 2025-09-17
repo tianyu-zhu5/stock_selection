@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300193,佳士科技,2025-07-18,9.27,2.32%,0.0282,5.64%,7.04%,9.16,9.68,8.65,9.38,8.66,3.24%

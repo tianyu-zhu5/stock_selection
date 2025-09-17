@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301558,三态股份,2025-07-23,9.08,1.57%,0.0413,8.26%,10.32%,9.01,9.75,8.27,9.41,8.28,4.49%

@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688198,佰仁医疗,2025-07-21,103.21,2.59%,0.0280,5.60%,7.00%,104.58,110.44,98.72,109.93,99.85,2.71%
-sh688198,佰仁医疗,2025-07-22,103.88,2.14%,0.0280,5.60%,7.00%,105.02,110.90,99.13,109.93,99.85,2.71%
-sh688198,佰仁医疗,2025-07-23,103.80,1.78%,0.0279,5.59%,6.99%,104.74,110.59,98.89,109.93,99.85,2.71%

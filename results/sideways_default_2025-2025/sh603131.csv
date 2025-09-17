@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603131,上海沪工,2025-07-01,17.55,2.27%,0.0330,6.59%,8.24%,17.36,18.50,16.21,18.17,16.44,5.03%
-sh603131,上海沪工,2025-07-02,17.56,1.80%,0.0328,6.55%,8.19%,17.41,18.55,16.26,18.17,16.44,5.03%
-sh603131,上海沪工,2025-08-01,17.91,1.02%,0.0315,6.30%,7.87%,17.82,18.94,16.70,18.44,16.70,5.01%

@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz003018,金富科技,2025-06-26,11.14,1.85%,0.0260,5.20%,6.50%,11.25,11.83,10.66,11.71,10.77,3.85%
-sz003018,金富科技,2025-06-27,11.25,0.09%,0.0260,5.20%,6.50%,11.25,11.83,10.66,11.71,10.77,3.85%
-sz003018,金富科技,2025-06-30,11.27,0.63%,0.0252,5.04%,6.30%,11.23,11.80,10.67,11.71,10.77,3.17%

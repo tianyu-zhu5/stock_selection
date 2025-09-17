@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002947,恒铭达,2025-08-05,33.94,2.67%,0.0311,6.22%,7.78%,34.41,36.55,32.26,36.40,32.91,6.32%

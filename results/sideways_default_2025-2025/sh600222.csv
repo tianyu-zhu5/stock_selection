@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600222,太龙药业,2025-04-01,5.48,2.24%,0.0245,4.90%,6.12%,5.42,5.69,5.15,5.55,5.24,4.91%
-sh600222,太龙药业,2025-04-02,5.42,0.56%,0.0245,4.90%,6.12%,5.40,5.67,5.14,5.55,5.24,4.91%
-sh600222,太龙药业,2025-04-03,5.54,2.78%,0.0245,4.90%,6.12%,5.46,5.73,5.20,5.55,5.24,4.91%

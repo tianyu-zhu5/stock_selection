@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300615,欣天科技,2025-03-24,12.62,1.71%,0.0500,10.01%,12.51%,12.73,14.00,11.46,14.00,12.03,5.68%

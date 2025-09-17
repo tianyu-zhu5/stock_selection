@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600981,汇鸿集团,2025-03-26,2.59,3.00%,0.0351,7.01%,8.76%,2.63,2.81,2.45,2.75,2.53,7.93%
-sh600981,汇鸿集团,2025-03-27,2.60,0.00%,0.0351,7.01%,8.76%,2.60,2.78,2.42,2.75,2.53,7.84%
-sh600981,汇鸿集团,2025-06-18,2.67,2.69%,0.0356,7.12%,8.90%,2.63,2.82,2.45,2.78,2.48,5.32%
-sh600981,汇鸿集团,2025-06-19,2.58,2.27%,0.0355,7.10%,8.87%,2.61,2.80,2.42,2.78,2.48,5.32%
-sh600981,汇鸿集团,2025-06-23,2.60,0.76%,0.0354,7.08%,8.85%,2.61,2.79,2.43,2.78,2.48,5.32%

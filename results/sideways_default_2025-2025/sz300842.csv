@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300842,帝科股份,2025-08-01,43.62,2.73%,0.0373,7.45%,9.31%,43.04,46.25,39.83,46.24,40.72,4.36%
-sz300842,帝科股份,2025-08-05,43.47,1.92%,0.0371,7.42%,9.27%,43.06,46.25,39.87,46.24,40.72,4.36%

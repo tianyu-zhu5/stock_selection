@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600654,中安科,2025-06-12,2.94,2.00%,0.0343,6.85%,8.57%,2.97,3.17,2.77,3.16,2.88,4.11%
-sh600654,中安科,2025-07-18,3.00,2.39%,0.0334,6.68%,8.36%,2.96,3.16,2.77,3.04,2.77,4.11%

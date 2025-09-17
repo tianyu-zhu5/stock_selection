@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688733,壹石通,2025-03-13,19.46,0.92%,0.0395,7.90%,9.88%,19.55,21.10,18.00,20.49,18.38,4.85%
-sh688733,壹石通,2025-03-14,19.70,0.20%,0.0395,7.90%,9.88%,19.68,21.24,18.12,20.49,18.38,4.85%
-sh688733,壹石通,2025-03-19,19.55,0.57%,0.0393,7.85%,9.81%,19.50,21.03,17.96,20.49,18.38,4.85%
-sh688733,壹石通,2025-03-20,19.34,1.12%,0.0391,7.83%,9.78%,19.45,20.97,17.93,20.49,18.38,4.85%

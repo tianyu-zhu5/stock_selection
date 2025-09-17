@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600515,海南机场,2025-03-25,3.70,1.07%,0.0201,4.02%,5.03%,3.72,3.87,3.57,3.84,3.58,2.44%

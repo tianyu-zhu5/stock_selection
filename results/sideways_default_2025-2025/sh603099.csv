@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603099,长白山,2025-08-05,37.80,1.18%,0.0352,7.04%,8.80%,37.58,40.23,34.93,40.00,35.23,6.50%

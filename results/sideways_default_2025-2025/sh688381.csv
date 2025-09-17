@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688381,帝奥微,2025-06-30,21.66,0.79%,0.0371,7.41%,9.27%,21.57,23.17,19.98,22.93,20.04,5.33%
-sh688381,帝奥微,2025-07-10,21.42,1.47%,0.0367,7.34%,9.17%,21.58,23.16,20.00,22.61,20.04,3.01%

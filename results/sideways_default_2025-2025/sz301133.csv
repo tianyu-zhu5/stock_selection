@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301133,金钟股份,2025-06-30,22.68,2.95%,0.0343,6.85%,8.57%,22.36,23.89,20.82,23.69,20.93,3.91%
-sz301133,金钟股份,2025-07-02,22.39,0.09%,0.0342,6.85%,8.56%,22.40,23.93,20.87,23.69,20.93,3.91%
-sz301133,金钟股份,2025-07-04,22.33,0.58%,0.0340,6.80%,8.50%,22.39,23.92,20.87,23.69,20.93,3.91%

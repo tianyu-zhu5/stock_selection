@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603012,创力集团,2025-06-25,5.50,1.85%,0.0237,4.74%,5.92%,5.45,5.71,5.19,5.70,5.25,2.88%

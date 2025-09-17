@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000698,沈阳化工,2025-03-11,3.36,2.75%,0.0284,5.69%,7.11%,3.31,3.50,3.13,3.45,3.13,4.57%
-sz000698,沈阳化工,2025-03-12,3.31,1.85%,0.0280,5.60%,7.00%,3.28,3.46,3.10,3.45,3.13,4.57%
-sz000698,沈阳化工,2025-03-13,3.33,2.46%,0.0279,5.58%,6.98%,3.29,3.47,3.11,3.45,3.13,4.57%

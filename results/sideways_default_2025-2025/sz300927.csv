@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300927,江天化学,2025-08-14,27.27,2.75%,0.0523,10.47%,13.08%,27.66,30.55,24.76,29.72,26.57,5.27%
-sz300927,江天化学,2025-08-15,27.69,2.74%,0.0521,10.42%,13.02%,28.08,31.00,25.16,29.72,26.57,5.27%
-sz300927,江天化学,2025-08-18,28.28,1.98%,0.0521,10.42%,13.02%,28.57,31.54,25.59,29.72,26.57,5.27%
-sz300927,江天化学,2025-08-19,28.03,2.16%,0.0519,10.39%,12.98%,28.34,31.28,25.40,29.72,26.57,5.27%

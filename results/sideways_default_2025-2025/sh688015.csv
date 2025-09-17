@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688015,交控科技,2025-07-03,20.92,1.60%,0.0316,6.32%,7.89%,20.76,22.07,19.44,20.92,19.45,4.33%
-sh688015,交控科技,2025-07-07,20.89,1.95%,0.0312,6.23%,7.79%,20.69,21.98,19.40,20.92,19.45,3.86%
-sh688015,交控科技,2025-07-15,20.83,2.26%,0.0310,6.19%,7.74%,20.60,21.88,19.32,21.18,19.45,3.86%

@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688258,卓易信息,2025-07-02,45.72,2.89%,0.0475,9.51%,11.89%,46.40,50.81,41.99,50.00,42.41,9.53%
-sh688258,卓易信息,2025-07-04,45.20,2.04%,0.0474,9.49%,11.86%,45.67,50.00,41.34,50.00,42.41,9.53%
-sh688258,卓易信息,2025-07-08,46.10,2.54%,0.0473,9.46%,11.83%,46.70,51.12,42.28,50.00,42.41,8.70%
-sh688258,卓易信息,2025-07-09,45.76,2.01%,0.0473,9.46%,11.82%,46.23,50.60,41.86,50.00,42.41,8.70%
-sh688258,卓易信息,2025-07-11,46.15,0.87%,0.0473,9.47%,11.83%,45.95,50.30,41.60,50.00,42.41,8.70%

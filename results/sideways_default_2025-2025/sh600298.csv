@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600298,安琪酵母,2025-08-08,35.38,0.08%,0.0165,3.30%,4.12%,35.37,36.53,34.20,35.66,34.24,3.09%
-sh600298,安琪酵母,2025-08-11,35.52,0.71%,0.0165,3.30%,4.12%,35.40,36.56,34.23,35.66,34.24,3.09%
-sh600298,安琪酵母,2025-08-12,35.36,0.26%,0.0163,3.26%,4.07%,35.31,36.46,34.17,35.66,34.24,3.09%
-sh600298,安琪酵母,2025-08-14,35.62,2.36%,0.0163,3.26%,4.07%,35.21,36.36,34.06,35.95,34.24,3.09%

@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002418,康盛股份,2025-07-24,3.55,2.47%,0.0421,8.42%,10.53%,3.59,3.90,3.29,3.82,3.36,9.97%
-sz002418,康盛股份,2025-08-04,3.63,1.89%,0.0418,8.37%,10.46%,3.67,3.97,3.36,3.71,3.36,4.41%

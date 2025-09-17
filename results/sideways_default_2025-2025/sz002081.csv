@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002081,金 螳 螂,2025-04-03,3.41,2.57%,0.0206,4.13%,5.16%,3.46,3.60,3.31,3.55,3.32,2.94%

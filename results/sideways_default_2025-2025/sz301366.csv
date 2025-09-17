@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301366,一博科技,2025-08-08,39.00,1.54%,0.0533,10.67%,13.33%,38.70,42.83,34.58,41.20,36.02,7.19%
-sz301366,一博科技,2025-08-12,40.29,2.13%,0.0533,10.66%,13.33%,39.87,44.12,35.62,41.20,36.02,7.19%

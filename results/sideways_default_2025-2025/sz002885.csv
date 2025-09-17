@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002885,京泉华,2025-07-02,13.96,2.80%,0.0299,5.98%,7.48%,13.77,14.59,12.95,14.15,13.11,3.76%
-sz002885,京泉华,2025-07-03,14.03,1.89%,0.0299,5.98%,7.48%,13.90,14.73,13.07,14.15,13.11,3.76%
-sz002885,京泉华,2025-07-04,13.84,1.24%,0.0296,5.91%,7.39%,13.75,14.57,12.94,14.15,13.11,3.76%
-sz002885,京泉华,2025-07-07,13.96,0.58%,0.0296,5.91%,7.39%,13.92,14.74,13.10,14.15,13.11,3.76%

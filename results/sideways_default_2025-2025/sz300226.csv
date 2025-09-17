@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300226,上海钢联,2025-06-20,20.55,1.58%,0.0376,7.51%,9.39%,20.39,21.92,18.86,21.69,19.95,4.39%

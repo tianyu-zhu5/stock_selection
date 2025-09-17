@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600237,铜峰电子,2025-07-15,7.34,0.69%,0.0287,5.74%,7.18%,7.31,7.74,6.89,7.50,6.90,3.31%
-sh600237,铜峰电子,2025-07-16,7.27,1.39%,0.0287,5.73%,7.17%,7.22,7.63,6.81,7.50,6.90,3.31%

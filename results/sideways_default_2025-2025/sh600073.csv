@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600073,光明肉业,2025-03-13,6.50,0.62%,0.0162,3.24%,4.05%,6.48,6.69,6.27,6.67,6.28,3.01%

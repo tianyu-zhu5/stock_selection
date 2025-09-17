@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600054,黄山旅游,2025-06-24,11.47,2.55%,0.0172,3.45%,4.31%,11.62,12.02,11.22,12.01,11.30,3.16%
-sh600054,黄山旅游,2025-08-22,12.09,2.98%,0.0168,3.36%,4.20%,11.91,12.32,11.51,12.31,11.55,3.53%

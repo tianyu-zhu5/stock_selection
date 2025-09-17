@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600456,宝钛股份,2025-07-09,30.46,0.66%,0.0243,4.85%,6.07%,30.36,31.83,28.89,31.61,28.95,3.56%
-sh600456,宝钛股份,2025-07-15,30.72,2.91%,0.0242,4.84%,6.05%,30.29,31.75,28.82,31.61,28.95,3.56%

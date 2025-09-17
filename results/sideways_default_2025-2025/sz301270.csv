@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301270,汉仪股份,2025-08-05,45.90,2.66%,0.0391,7.82%,9.78%,45.30,48.85,41.76,48.20,42.35,8.31%
-sz301270,汉仪股份,2025-08-08,45.90,1.46%,0.0393,7.86%,9.82%,45.57,49.15,41.99,48.20,42.35,8.31%
-sz301270,汉仪股份,2025-08-11,45.38,0.09%,0.0393,7.86%,9.82%,45.40,48.97,41.83,48.20,42.35,8.31%
-sz301270,汉仪股份,2025-08-12,44.72,2.02%,0.0393,7.85%,9.82%,45.18,48.73,41.63,48.20,42.35,8.31%

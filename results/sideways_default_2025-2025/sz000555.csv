@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000555,神州信息,2025-08-18,13.76,0.72%,0.0356,7.12%,8.89%,13.81,14.79,12.83,14.41,12.85,3.98%

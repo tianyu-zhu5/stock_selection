@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688233,神工股份,2025-03-28,24.17,1.64%,0.0375,7.50%,9.38%,23.98,25.77,22.18,25.73,22.41,4.71%
-sh688233,神工股份,2025-04-02,24.49,2.55%,0.0375,7.51%,9.39%,24.18,26.00,22.37,25.73,22.41,4.71%

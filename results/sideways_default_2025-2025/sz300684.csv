@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300684,中石科技,2025-06-25,23.55,1.51%,0.0375,7.50%,9.38%,23.38,25.13,21.62,24.86,21.78,4.97%
-sz300684,中石科技,2025-06-26,23.51,1.82%,0.0375,7.50%,9.37%,23.30,25.05,21.55,24.86,21.78,4.97%
-sz300684,中石科技,2025-06-27,23.53,1.29%,0.0374,7.49%,9.36%,23.38,25.13,21.63,24.86,21.78,4.97%

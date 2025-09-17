@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002061,浙江交科,2025-03-24,3.98,2.84%,0.0183,3.66%,4.58%,3.92,4.07,3.78,4.05,3.81,2.60%
-sz002061,浙江交科,2025-04-03,3.96,0.25%,0.0184,3.67%,4.59%,3.96,4.10,3.81,4.05,3.86,2.60%

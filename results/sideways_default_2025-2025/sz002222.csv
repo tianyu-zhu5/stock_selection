@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002222,福晶科技,2025-06-23,33.25,2.23%,0.0306,6.12%,7.65%,33.63,35.69,31.57,35.47,31.58,4.59%
-sz002222,福晶科技,2025-07-10,32.88,1.47%,0.0297,5.94%,7.43%,33.12,35.09,31.16,34.37,31.58,4.59%
-sz002222,福晶科技,2025-07-14,33.18,0.63%,0.0297,5.94%,7.42%,33.28,35.26,31.31,34.37,31.58,4.59%
-sz002222,福晶科技,2025-07-15,32.88,1.47%,0.0297,5.94%,7.42%,33.12,35.09,31.16,34.37,31.58,4.59%
-sz002222,福晶科技,2025-07-16,33.12,0.75%,0.0296,5.92%,7.40%,33.24,35.21,31.28,34.37,31.58,4.59%

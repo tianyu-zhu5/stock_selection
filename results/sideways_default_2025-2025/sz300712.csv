@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300712,永福股份,2025-06-13,23.02,2.81%,0.0347,6.94%,8.67%,22.70,24.28,21.13,23.74,21.79,5.11%
-sz300712,永福股份,2025-06-19,22.72,2.67%,0.0346,6.92%,8.64%,22.42,23.98,20.87,23.74,21.96,5.11%
-sz300712,永福股份,2025-06-20,22.55,2.69%,0.0346,6.92%,8.64%,22.26,23.79,20.72,23.74,21.96,5.11%

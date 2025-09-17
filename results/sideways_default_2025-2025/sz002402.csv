@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002402,和而泰,2025-06-20,19.98,2.78%,0.0374,7.49%,9.36%,19.71,21.19,18.23,20.83,18.30,6.01%

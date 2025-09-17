@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300881,盛德鑫泰,2025-06-13,30.42,1.60%,0.0369,7.39%,9.23%,30.18,32.41,27.95,32.40,28.87,6.54%
-sz300881,盛德鑫泰,2025-07-01,30.64,1.12%,0.0368,7.36%,9.20%,30.47,32.71,28.23,32.40,28.67,6.54%

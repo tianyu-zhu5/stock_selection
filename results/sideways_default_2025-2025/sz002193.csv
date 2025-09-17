@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002193,如意集团,2025-08-25,6.25,1.79%,0.0367,7.34%,9.17%,6.20,6.65,5.74,6.45,6.00,5.63%
-sz002193,如意集团,2025-08-27,5.98,1.97%,0.0369,7.37%,9.21%,6.04,6.49,5.59,6.45,5.98,5.63%
-sz002193,如意集团,2025-09-08,6.02,1.47%,0.0362,7.24%,9.05%,6.06,6.50,5.63,6.45,5.70,5.63%
-sz002193,如意集团,2025-09-09,6.02,2.90%,0.0362,7.24%,9.05%,6.11,6.55,5.67,6.45,5.70,5.63%

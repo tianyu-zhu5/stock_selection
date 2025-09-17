@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300317,珈伟新能,2025-03-11,3.67,1.94%,0.0372,7.44%,9.30%,3.63,3.91,3.36,3.85,3.37,4.96%
-sz300317,珈伟新能,2025-03-13,3.68,2.79%,0.0369,7.38%,9.22%,3.63,3.90,3.36,3.85,3.37,4.76%
-sz300317,珈伟新能,2025-09-04,4.34,1.17%,0.0321,6.42%,8.03%,4.31,4.59,4.04,4.54,4.06,7.49%

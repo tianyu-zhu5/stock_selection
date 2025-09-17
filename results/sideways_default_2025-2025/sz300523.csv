@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300523,辰安科技,2025-08-12,23.80,2.94%,0.0354,7.09%,8.86%,23.46,25.12,21.80,24.22,22.05,5.88%
-sz300523,辰安科技,2025-08-13,23.63,2.52%,0.0354,7.08%,8.86%,23.34,24.99,21.69,24.22,22.05,5.88%
-sz300523,辰安科技,2025-08-15,23.32,0.34%,0.0353,7.05%,8.81%,23.36,25.01,21.71,24.22,22.05,5.88%
-sz300523,辰安科技,2025-08-18,23.98,2.87%,0.0353,7.06%,8.82%,23.64,25.31,21.98,24.22,22.05,4.02%

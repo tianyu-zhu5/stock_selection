@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688092,爱科科技,2025-06-23,20.94,0.87%,0.0346,6.92%,8.65%,20.85,22.29,19.41,22.12,19.83,3.31%

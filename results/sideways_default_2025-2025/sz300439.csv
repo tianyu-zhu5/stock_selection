@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300439,美康生物,2025-07-02,10.57,2.72%,0.0267,5.34%,6.68%,10.43,10.99,9.87,10.65,10.05,2.80%
-sz300439,美康生物,2025-07-03,10.66,2.60%,0.0267,5.35%,6.68%,10.53,11.09,9.96,10.66,10.05,2.80%
-sz300439,美康生物,2025-07-04,10.56,2.42%,0.0266,5.32%,6.65%,10.44,10.99,9.88,10.66,10.05,2.80%
-sz300439,美康生物,2025-07-07,10.59,2.02%,0.0266,5.32%,6.65%,10.48,11.04,9.93,10.66,10.05,2.80%

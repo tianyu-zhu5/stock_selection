@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301382,蜂助手,2025-07-10,38.71,1.75%,0.0479,9.58%,11.98%,39.05,42.80,35.31,40.19,35.43,6.53%
-sz301382,蜂助手,2025-07-14,38.69,1.38%,0.0479,9.59%,11.98%,38.96,42.69,35.23,39.75,35.43,6.53%
-sz301382,蜂助手,2025-07-16,39.19,2.24%,0.0478,9.55%,11.94%,38.76,42.46,35.06,39.75,35.43,6.53%

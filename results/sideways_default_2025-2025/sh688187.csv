@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688187,时代电气,2025-03-12,45.64,1.09%,0.0291,5.83%,7.28%,45.39,48.04,42.75,46.89,42.77,5.55%
-sh688187,时代电气,2025-08-04,43.80,2.03%,0.0259,5.17%,6.47%,43.36,45.61,41.12,45.44,41.16,2.48%

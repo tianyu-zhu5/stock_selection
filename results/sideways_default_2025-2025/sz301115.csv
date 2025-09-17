@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301115,建科股份,2025-04-01,14.07,2.40%,0.0303,6.06%,7.57%,13.91,14.75,13.06,14.73,13.67,3.59%
-sz301115,建科股份,2025-04-02,14.12,1.44%,0.0303,6.06%,7.57%,14.02,14.87,13.17,14.73,13.67,3.59%
-sz301115,建科股份,2025-04-03,14.20,1.43%,0.0303,6.06%,7.57%,14.10,14.95,13.25,14.73,13.67,3.59%
-sz301115,联检科技,2025-09-03,15.88,1.53%,0.0298,5.95%,7.44%,15.76,16.70,14.82,16.68,15.42,3.56%

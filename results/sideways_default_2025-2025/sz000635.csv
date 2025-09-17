@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000635,英 力 特,2025-03-19,7.95,2.98%,0.0285,5.70%,7.13%,7.83,8.28,7.39,8.05,7.42,3.16%
-sz000635,英 力 特,2025-03-24,7.82,1.56%,0.0285,5.70%,7.12%,7.76,8.20,7.32,8.05,7.42,3.16%

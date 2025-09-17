@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002643,万润股份,2025-07-02,11.39,2.43%,0.0277,5.54%,6.93%,11.25,11.88,10.63,11.51,10.71,2.26%
-sz002643,万润股份,2025-07-07,11.30,2.08%,0.0276,5.52%,6.90%,11.19,11.80,10.57,11.51,10.71,2.26%
-sz002643,万润股份,2025-07-09,11.32,2.35%,0.0275,5.50%,6.87%,11.19,11.81,10.57,11.51,10.71,2.26%

@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600285,羚锐制药,2025-08-07,23.03,2.58%,0.0222,4.44%,5.55%,23.34,24.37,22.30,24.13,22.42,4.10%
-sh600285,羚锐制药,2025-08-08,23.10,2.41%,0.0222,4.44%,5.55%,23.39,24.42,22.35,24.13,22.42,4.10%
-sh600285,羚锐制药,2025-08-11,23.22,1.15%,0.0222,4.44%,5.55%,23.35,24.39,22.32,24.13,22.42,4.10%
-sh600285,羚锐制药,2025-08-12,23.18,1.36%,0.0221,4.42%,5.52%,23.34,24.37,22.31,24.13,22.42,4.10%
-sh600285,羚锐制药,2025-08-29,23.43,0.38%,0.0219,4.37%,5.47%,23.48,24.50,22.45,24.46,22.71,3.94%

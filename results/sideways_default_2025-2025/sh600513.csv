@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600513,联环药业,2025-03-24,9.78,2.30%,0.0243,4.86%,6.08%,9.67,10.14,9.20,10.08,9.48,3.16%
-sh600513,联环药业,2025-03-25,9.83,2.29%,0.0242,4.85%,6.06%,9.72,10.19,9.25,10.08,9.48,3.16%

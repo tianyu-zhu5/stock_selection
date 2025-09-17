@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603777,来伊份,2025-08-07,13.18,0.08%,0.0394,7.88%,9.85%,13.18,14.22,12.15,13.25,12.60,2.51%
-sh603777,来伊份,2025-08-08,13.38,0.98%,0.0394,7.87%,9.84%,13.32,14.36,12.27,13.38,12.60,2.17%

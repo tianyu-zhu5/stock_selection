@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj835184,国源科技,2025-06-13,14.39,2.93%,0.0572,11.44%,14.30%,14.19,15.81,12.56,15.75,12.90,8.48%
-bj835184,国源科技,2025-06-18,14.26,0.42%,0.0571,11.42%,14.28%,14.23,15.86,12.60,15.75,12.90,8.48%
-bj835184,国源科技,2025-06-23,14.22,0.56%,0.0571,11.41%,14.26%,14.26,15.89,12.63,15.75,12.90,8.48%

@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300232,洲明科技,2025-06-19,6.92,2.82%,0.0326,6.53%,8.16%,6.83,7.27,6.38,7.20,6.60,6.15%
-sz300232,洲明科技,2025-07-10,7.10,1.57%,0.0322,6.43%,8.04%,7.04,7.50,6.59,7.28,6.62,3.78%
-sz300232,洲明科技,2025-07-11,7.13,1.86%,0.0322,6.43%,8.04%,7.06,7.52,6.61,7.28,6.62,3.78%
-sz300232,洲明科技,2025-07-14,7.11,1.14%,0.0322,6.43%,8.04%,7.07,7.52,6.62,7.28,6.62,3.78%

@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz003012,东鹏控股,2025-03-31,6.26,2.45%,0.0238,4.77%,5.96%,6.19,6.48,5.89,6.45,5.90,3.12%
-sz003012,东鹏控股,2025-05-09,6.26,0.16%,0.0237,4.75%,5.94%,6.26,6.56,5.97,6.53,6.01,3.12%
-sz003012,东鹏控股,2025-05-12,6.19,1.43%,0.0238,4.75%,5.94%,6.24,6.53,5.94,6.53,6.01,2.91%
-sz003012,东鹏控股,2025-05-13,6.17,2.06%,0.0237,4.75%,5.94%,6.23,6.53,5.94,6.53,6.01,2.91%
-sz003012,东鹏控股,2025-07-18,5.83,2.28%,0.0201,4.02%,5.03%,5.77,6.00,5.53,5.85,5.56,2.07%

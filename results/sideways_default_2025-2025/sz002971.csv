@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002971,和远气体,2025-03-19,19.06,2.58%,0.0307,6.15%,7.69%,18.82,19.98,17.66,19.63,18.00,6.57%
-sz002971,和远气体,2025-03-21,18.92,0.21%,0.0307,6.14%,7.67%,18.90,20.06,17.74,19.63,18.00,6.57%
-sz002971,和远气体,2025-03-24,18.56,1.07%,0.0304,6.07%,7.59%,18.66,19.79,17.53,19.63,18.00,6.57%
-sz002971,和远气体,2025-03-26,18.71,0.97%,0.0304,6.08%,7.60%,18.62,19.75,17.49,19.63,18.00,6.57%
-sz002971,和远气体,2025-03-28,19.05,1.06%,0.0304,6.08%,7.60%,18.95,20.10,17.80,19.63,18.00,6.57%

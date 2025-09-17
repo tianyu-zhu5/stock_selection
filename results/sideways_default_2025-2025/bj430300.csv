@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-bj430300,辰光医疗,2025-09-08,18.71,0.81%,0.0609,12.18%,15.22%,18.63,20.90,16.37,18.71,16.92,3.53%

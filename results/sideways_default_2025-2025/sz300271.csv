@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300271,华宇软件,2025-07-04,7.87,0.00%,0.0437,8.75%,10.93%,7.87,8.56,7.18,8.38,7.20,7.83%

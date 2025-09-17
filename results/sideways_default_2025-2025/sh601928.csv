@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601928,凤凰传媒,2025-06-06,11.82,2.34%,0.0193,3.86%,4.83%,11.69,12.14,11.23,12.04,11.47,3.13%
-sh601928,凤凰传媒,2025-06-09,11.62,2.02%,0.0192,3.84%,4.80%,11.74,12.19,11.29,12.04,11.47,3.13%
-sh601928,凤凰传媒,2025-06-11,11.65,2.67%,0.0192,3.83%,4.79%,11.81,12.26,11.36,12.04,11.47,3.10%
-sh601928,凤凰传媒,2025-06-12,11.93,0.42%,0.0192,3.84%,4.80%,11.91,12.36,11.45,12.04,11.47,3.10%

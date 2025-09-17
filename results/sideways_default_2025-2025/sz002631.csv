@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002631,德尔未来,2025-06-24,4.57,1.33%,0.0334,6.69%,8.36%,4.54,4.84,4.24,4.72,4.26,4.91%
-sz002631,德尔未来,2025-06-25,4.61,2.22%,0.0334,6.68%,8.35%,4.56,4.86,4.26,4.72,4.26,4.91%
-sz002631,德尔未来,2025-08-27,4.80,0.41%,0.0317,6.35%,7.94%,4.81,5.12,4.50,5.07,4.77,4.00%
-sz002631,德尔未来,2025-09-02,4.77,2.85%,0.0311,6.22%,7.78%,4.84,5.14,4.54,5.07,4.68,4.00%
-sz002631,德尔未来,2025-09-05,4.72,2.88%,0.0296,5.93%,7.41%,4.79,5.07,4.51,5.07,4.68,4.00%

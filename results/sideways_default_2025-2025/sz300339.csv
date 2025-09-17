@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300339,润和软件,2025-07-31,53.08,2.89%,0.0487,9.75%,12.18%,52.34,57.44,47.23,55.29,47.55,9.18%
-sz300339,润和软件,2025-08-01,52.65,1.76%,0.0487,9.74%,12.18%,52.20,57.28,47.11,55.29,47.55,9.18%

@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601061,中信金属,2025-03-21,7.44,2.06%,0.0197,3.95%,4.94%,7.37,7.66,7.07,7.65,7.12,3.53%

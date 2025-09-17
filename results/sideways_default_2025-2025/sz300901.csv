@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300901,中胤时尚,2025-09-05,17.17,2.20%,0.0402,8.04%,10.05%,16.98,18.35,15.62,18.17,16.38,6.01%
-sz300901,中胤时尚,2025-09-08,17.10,2.70%,0.0396,7.91%,9.89%,16.88,18.21,15.54,18.17,16.38,6.01%

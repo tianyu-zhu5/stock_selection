@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000910,大亚圣象,2025-09-02,8.04,2.55%,0.0208,4.15%,5.19%,7.94,8.27,7.61,8.11,7.72,3.14%
-sz000910,大亚圣象,2025-09-03,7.94,1.37%,0.0207,4.15%,5.18%,8.00,8.33,7.66,8.11,7.72,3.14%
-sz000910,大亚圣象,2025-09-04,8.12,2.14%,0.0208,4.15%,5.19%,8.04,8.37,7.70,8.12,7.72,3.14%
-sz000910,大亚圣象,2025-09-05,8.15,2.90%,0.0208,4.15%,5.19%,8.04,8.37,7.70,8.15,7.72,3.14%

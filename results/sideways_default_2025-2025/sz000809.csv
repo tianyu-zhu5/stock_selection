@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000809,和展能源,2025-09-08,3.01,0.33%,0.0238,4.76%,5.95%,3.01,3.16,2.87,3.07,2.90,4.79%

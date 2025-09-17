@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300430,诚益通,2025-07-25,20.23,1.35%,0.0414,8.27%,10.34%,20.09,21.76,18.43,21.02,18.46,4.56%
-sz300430,诚益通,2025-08-01,19.93,1.42%,0.0413,8.25%,10.31%,19.79,21.42,18.16,21.02,18.46,4.56%

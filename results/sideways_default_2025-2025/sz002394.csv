@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002394,联发股份,2025-04-03,7.71,2.03%,0.0205,4.09%,5.11%,7.79,8.11,7.47,7.97,7.49,2.67%

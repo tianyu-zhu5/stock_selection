@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688060,云涌科技,2025-07-03,35.85,2.55%,0.0322,6.44%,8.04%,35.41,37.68,33.13,36.59,33.48,4.04%
-sh688060,云涌科技,2025-07-07,35.68,2.50%,0.0317,6.34%,7.92%,35.25,37.48,33.01,36.59,33.48,4.04%

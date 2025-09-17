@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688535,华海诚科,2025-06-11,74.60,2.44%,0.0399,7.98%,9.97%,73.71,79.59,67.83,75.23,67.89,6.83%
-sh688535,华海诚科,2025-06-12,73.50,0.82%,0.0399,7.97%,9.97%,73.20,79.04,67.36,75.23,67.89,6.83%
-sh688535,华海诚科,2025-06-13,71.75,0.01%,0.0399,7.98%,9.97%,71.75,77.48,66.03,75.23,67.89,6.83%

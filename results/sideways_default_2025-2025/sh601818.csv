@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601818,光大银行,2025-03-28,3.82,1.29%,0.0148,2.96%,3.70%,3.84,3.96,3.73,3.90,3.74,2.67%
-sh601818,光大银行,2025-03-31,3.78,2.33%,0.0148,2.96%,3.70%,3.83,3.94,3.71,3.90,3.74,2.67%
-sh601818,光大银行,2025-04-02,3.81,1.06%,0.0149,2.97%,3.71%,3.79,3.90,3.68,3.90,3.74,2.67%

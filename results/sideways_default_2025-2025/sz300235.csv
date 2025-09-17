@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300235,方直科技,2025-07-03,10.92,1.68%,0.0379,7.58%,9.48%,10.83,11.65,10.01,11.04,10.20,3.80%

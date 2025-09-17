@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688106,金宏气体,2025-07-17,17.59,2.66%,0.0259,5.18%,6.47%,17.83,18.75,16.91,18.57,17.10,3.11%
-sh688106,金宏气体,2025-07-18,17.78,0.51%,0.0259,5.18%,6.47%,17.73,18.65,16.82,18.57,17.10,2.42%
-sh688106,金宏气体,2025-07-21,17.71,0.11%,0.0258,5.16%,6.46%,17.70,18.61,16.79,18.57,17.10,2.42%
-sh688106,金宏气体,2025-07-22,17.81,2.30%,0.0258,5.16%,6.46%,18.02,18.95,17.09,18.57,17.10,2.42%
-sh688106,金宏气体,2025-08-06,18.08,1.06%,0.0258,5.15%,6.44%,17.98,18.91,17.06,18.19,17.10,2.13%

@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688005,容百科技,2025-08-18,22.67,0.61%,0.0420,8.40%,10.50%,22.74,24.65,20.83,23.55,20.90,8.31%
-sh688005,容百科技,2025-08-21,22.33,0.36%,0.0420,8.40%,10.50%,22.37,24.25,20.49,23.55,20.90,3.81%
-sh688005,容百科技,2025-08-22,22.87,2.46%,0.0420,8.40%,10.50%,22.59,24.49,20.70,23.55,20.90,3.81%

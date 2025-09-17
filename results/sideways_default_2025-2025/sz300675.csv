@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300675,建科院,2025-04-03,14.67,1.48%,0.0423,8.46%,10.57%,14.78,16.03,13.53,15.90,14.35,5.07%
-sz300675,建科院,2025-06-19,14.00,1.52%,0.0403,8.07%,10.09%,13.89,15.02,12.77,14.85,13.52,3.14%
-sz300675,建科院,2025-06-20,14.08,0.14%,0.0403,8.07%,10.08%,14.09,15.23,12.95,14.85,13.52,3.14%
-sz300675,建科院,2025-06-23,14.35,2.06%,0.0403,8.07%,10.09%,14.21,15.35,13.06,14.85,13.52,3.14%

@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh601890,亚星锚链,2025-06-12,8.89,0.23%,0.0276,5.51%,6.89%,8.88,9.37,8.39,9.34,8.42,5.50%
-sh601890,亚星锚链,2025-06-20,8.99,2.86%,0.0275,5.49%,6.87%,8.87,9.35,8.38,9.34,8.42,4.24%

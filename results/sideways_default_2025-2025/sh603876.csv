@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603876,鼎胜新材,2025-07-07,9.00,2.74%,0.0242,4.84%,6.05%,8.88,9.31,8.45,9.22,8.51,4.44%

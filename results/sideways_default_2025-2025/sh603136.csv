@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603136,天目湖,2025-03-12,11.48,1.86%,0.0324,6.48%,8.10%,11.38,12.11,10.64,11.68,10.74,3.42%
-sh603136,天目湖,2025-03-21,11.82,2.96%,0.0321,6.41%,8.02%,11.65,12.40,10.90,11.95,11.03,3.05%
-sh603136,天目湖,2025-03-28,11.77,2.53%,0.0320,6.40%,8.00%,11.62,12.37,10.88,12.21,11.03,3.05%
-sh603136,天目湖,2025-03-31,11.71,2.09%,0.0320,6.39%,7.99%,11.59,12.33,10.85,12.21,11.03,3.05%
-sh603136,天目湖,2025-04-08,11.79,1.11%,0.0328,6.57%,8.21%,11.72,12.49,10.96,12.23,11.03,6.60%

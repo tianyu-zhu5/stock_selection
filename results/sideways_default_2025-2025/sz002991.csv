@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002991,甘源食品,2025-09-08,58.96,1.48%,0.0278,5.56%,6.96%,58.53,61.79,55.27,60.00,55.80,3.00%
-sz002991,甘源食品,2025-09-09,59.02,2.82%,0.0278,5.56%,6.94%,58.21,61.44,54.98,60.00,55.80,3.00%

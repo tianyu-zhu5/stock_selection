@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688728,格科微,2025-07-31,15.30,0.78%,0.0324,6.48%,8.10%,15.36,16.35,14.37,16.13,14.45,3.77%
-sh688728,格科微,2025-08-01,15.37,0.32%,0.0324,6.48%,8.09%,15.39,16.39,14.40,16.13,14.45,3.77%
-sh688728,格科微,2025-08-04,15.38,2.81%,0.0322,6.44%,8.06%,15.17,16.15,14.19,16.13,14.45,3.77%

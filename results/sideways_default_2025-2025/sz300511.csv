@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300511,雪榕生物,2025-08-22,6.95,2.81%,0.0471,9.42%,11.78%,6.86,7.50,6.21,7.07,6.26,5.81%
-sz300511,雪榕生物,2025-08-25,6.80,1.19%,0.0471,9.41%,11.76%,6.76,7.40,6.12,7.07,6.26,5.81%
-sz300511,雪榕生物,2025-08-26,6.73,1.20%,0.0470,9.40%,11.75%,6.69,7.32,6.06,7.07,6.26,5.81%
-sz300511,雪榕生物,2025-08-27,6.50,1.66%,0.0466,9.32%,11.65%,6.55,7.17,5.94,7.07,6.26,5.81%

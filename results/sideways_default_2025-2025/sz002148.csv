@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002148,北纬科技,2025-07-24,7.07,2.46%,0.0322,6.43%,8.04%,6.99,7.43,6.54,7.28,6.66,6.22%
-sz002148,北纬科技,2025-07-30,7.18,2.87%,0.0321,6.41%,8.02%,7.08,7.53,6.63,7.28,6.66,6.22%

@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz000570,苏常柴A,2025-09-08,5.84,1.68%,0.0250,5.00%,6.25%,5.89,6.18,5.60,6.17,5.66,3.88%

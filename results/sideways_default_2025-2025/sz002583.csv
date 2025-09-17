@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002583,海能达,2025-06-24,12.03,0.59%,0.0466,9.32%,11.65%,12.00,13.11,10.88,13.11,11.10,10.39%
-sz002583,海能达,2025-07-17,12.02,0.41%,0.0462,9.24%,11.55%,12.04,13.16,10.93,13.11,11.24,9.93%
-sz002583,海能达,2025-08-13,12.34,2.66%,0.0459,9.19%,11.48%,12.18,13.30,11.06,12.34,11.62,3.92%
-sz002583,海能达,2025-08-15,12.24,2.60%,0.0458,9.16%,11.45%,12.09,13.19,10.98,12.34,11.62,3.01%
-sz002583,海能达,2025-08-19,12.60,2.86%,0.0458,9.16%,11.45%,12.43,13.56,11.29,12.60,11.62,3.01%

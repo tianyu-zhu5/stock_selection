@@ -1,6 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz002608,江苏国信,2025-03-11,7.19,1.51%,0.0176,3.52%,4.39%,7.25,7.50,6.99,7.46,7.11,2.92%
-sz002608,江苏国信,2025-03-12,7.40,1.51%,0.0177,3.53%,4.42%,7.35,7.60,7.09,7.46,7.11,2.92%
-sz002608,江苏国信,2025-03-18,7.44,2.62%,0.0175,3.50%,4.38%,7.35,7.60,7.09,7.50,7.14,2.92%
-sz002608,江苏国信,2025-09-03,7.58,1.69%,0.0164,3.29%,4.11%,7.64,7.90,7.39,7.81,7.41,2.55%
-sz002608,江苏国信,2025-09-04,7.57,1.17%,0.0164,3.29%,4.11%,7.62,7.87,7.36,7.81,7.41,2.55%

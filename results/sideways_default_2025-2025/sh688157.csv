@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh688157,松井股份,2025-07-14,39.80,0.80%,0.0290,5.80%,7.25%,39.96,42.28,37.64,40.79,37.65,4.30%

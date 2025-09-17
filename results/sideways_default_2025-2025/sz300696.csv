@@ -1,4 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300696,爱乐达,2025-07-04,21.26,1.07%,0.0434,8.68%,10.85%,21.38,23.23,19.52,22.97,19.93,6.41%
-sz300696,爱乐达,2025-07-09,20.93,2.33%,0.0423,8.46%,10.57%,21.18,22.97,19.39,22.58,19.93,6.41%
-sz300696,爱乐达,2025-07-16,21.20,1.97%,0.0419,8.37%,10.47%,20.99,22.75,19.24,22.58,19.93,6.41%

@@ -1,7 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300076,GQY视讯,2025-06-09,6.78,0.15%,0.0458,9.15%,11.44%,6.78,7.40,6.15,7.23,6.29,5.19%
-sz300076,GQY视讯,2025-08-04,6.50,1.22%,0.0444,8.89%,11.11%,6.54,7.12,5.96,6.72,6.15,4.30%
-sz300076,GQY视讯,2025-08-05,6.60,1.79%,0.0444,8.89%,11.11%,6.66,7.25,6.07,6.72,6.15,4.30%
-sz300076,GQY视讯,2025-08-06,6.71,0.45%,0.0444,8.89%,11.11%,6.70,7.29,6.10,6.71,6.15,4.30%
-sz300076,GQY视讯,2025-09-02,6.38,1.92%,0.0441,8.82%,11.03%,6.32,6.88,5.76,6.87,6.24,4.16%
-sz300076,GQY视讯,2025-09-09,6.31,0.47%,0.0438,8.75%,10.94%,6.32,6.88,5.77,6.87,6.10,4.39%

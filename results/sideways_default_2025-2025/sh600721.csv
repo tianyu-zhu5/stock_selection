@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh600721,百花医药,2025-03-27,6.69,2.76%,0.0343,6.87%,8.59%,6.60,7.05,6.15,7.05,6.43,3.28%

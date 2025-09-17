@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz301088,戎美股份,2025-03-24,13.38,1.52%,0.0305,6.11%,7.63%,13.28,14.09,12.47,14.03,12.76,3.47%
-sz301088,戎美股份,2025-03-25,13.41,2.68%,0.0305,6.11%,7.63%,13.23,14.04,12.43,14.03,12.76,3.47%
-sz301088,戎美股份,2025-09-05,14.42,1.98%,0.0304,6.08%,7.60%,14.28,15.15,13.41,15.08,13.99,4.30%
-sz301088,戎美股份,2025-09-09,14.37,1.91%,0.0304,6.08%,7.60%,14.23,15.10,13.37,15.08,14.07,4.30%

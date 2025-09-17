@@ -1,3 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603893,瑞芯微,2025-07-16,153.81,1.98%,0.0378,7.55%,9.44%,152.32,163.82,140.82,155.09,141.79,4.64%
-sh603893,瑞芯微,2025-07-17,150.99,0.03%,0.0378,7.56%,9.44%,150.97,162.38,139.56,155.09,141.79,4.64%

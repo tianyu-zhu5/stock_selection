@@ -1,5 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sh603128,华贸物流,2025-07-21,6.28,1.41%,0.0269,5.38%,6.72%,6.33,6.67,5.98,6.63,6.00,3.11%
-sh603128,华贸物流,2025-07-31,6.28,0.95%,0.0268,5.37%,6.71%,6.31,6.65,5.97,6.64,6.00,2.69%
-sh603128,华贸物流,2025-08-11,6.37,2.08%,0.0267,5.33%,6.67%,6.30,6.64,5.97,6.64,6.00,2.69%
-sh603128,华贸物流,2025-08-21,6.38,2.41%,0.0266,5.32%,6.65%,6.30,6.64,5.97,6.64,6.12,2.69%

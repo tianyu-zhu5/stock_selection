@@ -1,2 +1,0 @@
-﻿code,name,buy_date,buy_price,endpoint_proximity_ratio,historical_vol_basis,dynamic_band_threshold,dynamic_body_threshold,volatility_band_mean,volatility_band_upper,volatility_band_lower,max_close_in_window,min_close_in_window,max_daily_body_ratio
-sz300967,晓鸣股份,2025-07-17,19.23,1.69%,0.0415,8.30%,10.38%,19.39,21.01,17.78,20.73,17.80,5.77%
